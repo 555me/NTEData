@@ -2320,8 +2320,8 @@
           "Description": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Rare_Biodiversity_Desc",
-            "SourceString": "结算时，<Emphasis>自然</>建筑每影响1种不同类别的<Emphasis>非自然计分建筑</>，提供<red>+0.3加算倍率</>",
-            "LocalizedString": "结算时，<Emphasis>自然</>建筑每影响1种不同类别的<Emphasis>非自然计分建筑</>，提供<red>+0.3加算倍率</>"
+            "SourceString": "结算时，每种<Emphasis>光环</>每影响1种主题的<Emphasis>非自然计分建筑</>，提供<red>+0.5倍率</>",
+            "LocalizedString": "结算时，每种<Emphasis>光环</>每影响1种主题的<Emphasis>非自然计分建筑</>，提供<red>+0.5倍率</>"
           },
           "UnlockConditionText": {
             "CultureInvariantString": null
@@ -2334,7 +2334,7 @@
             "LocalizedString": "生物多样性"
           },
           "Rarity": "EHTCardRarity::Rare",
-          "ShopPrice": 6,
+          "ShopPrice": 7,
           "Effects": [
             {
               "Trigger": "EHTBalatroEffectTrigger::OnSettlement",
@@ -2342,7 +2342,7 @@
               "ConditionParam": "None",
               "ConditionThreshold": 0,
               "Op": "EHTBalatroEffectOp::AddMult",
-              "Value": 0.3,
+              "Value": 0.5,
               "PerUnit": 1,
               "bScaleValueWithUnitCount": true,
               "bAddBaseOneForXMult": false,
@@ -2795,8 +2795,8 @@
           "Description": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Rare_WelcomeBack_Desc",
-            "SourceString": "每次商店刷新，这张牌<green>获得</><red>+0.2倍率</>",
-            "LocalizedString": "每次商店刷新，这张牌<green>获得</><red>+0.2倍率</>"
+            "SourceString": "每次商店刷新，这张牌<green>获得</><red>+0.3倍率</>",
+            "LocalizedString": "每次商店刷新，这张牌<green>获得</><red>+0.3倍率</>"
           },
           "UnlockConditionText": {
             "CultureInvariantString": null
@@ -2817,7 +2817,7 @@
               "ConditionParam": "None",
               "ConditionThreshold": 1,
               "Op": "EHTBalatroEffectOp::GrowMult",
-              "Value": 0.2,
+              "Value": 0.3,
               "PerUnit": 1,
               "bScaleValueWithUnitCount": false,
               "bAddBaseOneForXMult": false,
@@ -3264,8 +3264,8 @@
           "Description": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Rare_MembershipPass_Desc",
-            "SourceString": "规则：<Emphasis>娱乐</>建筑触发<Emphasis>【重复结算】</>所需<Emphasis>客流-5</>",
-            "LocalizedString": "规则：<Emphasis>娱乐</>建筑触发<Emphasis>【重复结算】</>所需<Emphasis>客流-5</>"
+            "SourceString": "规则：<Emphasis>娱乐</>建筑触发<Emphasis>「重复结算」</>所需<Emphasis>客流-5</>",
+            "LocalizedString": "规则：<Emphasis>娱乐</>建筑触发<Emphasis>「重复结算」</>所需<Emphasis>客流-5</>"
           },
           "UnlockConditionText": {
             "CultureInvariantString": null
@@ -4149,14 +4149,14 @@
           "Description": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Rare_HologramProjection_Desc",
-            "SourceString": "每向牌库增加一张建筑牌，这张牌<green>获得</><red>×0.1倍率</>",
-            "LocalizedString": "每向牌库增加一张建筑牌，这张牌<green>获得</><red>×0.1倍率</>"
+            "SourceString": "每向牌堆增加一张建筑牌，这张牌<green>获得</><red>×0.1倍率</>",
+            "LocalizedString": "每向牌堆增加一张建筑牌，这张牌<green>获得</><red>×0.1倍率</>"
           },
           "UnlockConditionText": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Rare_HologramProjection_Unlock_Desc",
-            "SourceString": "游戏结束时，牌库中至少有20张建筑牌",
-            "LocalizedString": "游戏结束时，牌库中至少有20张建筑牌"
+            "SourceString": "游戏结束时，牌堆中至少有20张建筑牌",
+            "LocalizedString": "游戏结束时，牌堆中至少有20张建筑牌"
           },
           "DescriptionTags": [],
           "DisplayName": {
@@ -4641,8 +4641,8 @@
           "UnlockConditionText": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Rare_EmpowerDna_Unlock_Desc",
-            "SourceString": "游戏结束时，牌库中至少有5张功能牌",
-            "LocalizedString": "游戏结束时，牌库中至少有5张功能牌"
+            "SourceString": "游戏结束时，牌堆中至少有5张功能牌",
+            "LocalizedString": "游戏结束时，牌堆中至少有5张功能牌"
           },
           "DescriptionTags": [],
           "DisplayName": {
@@ -4823,8 +4823,8 @@
           "Description": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Rare_RefinedLifestyle_Desc",
-            "SourceString": "结算时，牌库中每有1张带有<Emphasis>正面附加效果</>的建筑牌，本牌提供的<red>乘算倍率</>增加<red>0.2</>",
-            "LocalizedString": "结算时，牌库中每有1张带有<Emphasis>正面附加效果</>的建筑牌，本牌提供的<red>乘算倍率</>增加<red>0.2</>"
+            "SourceString": "结算时，牌堆中每有1张带有<Emphasis>正面附加效果</>的建筑牌，本牌提供的<red>乘算倍率</>增加<red>0.2</>",
+            "LocalizedString": "结算时，牌堆中每有1张带有<Emphasis>正面附加效果</>的建筑牌，本牌提供的<red>乘算倍率</>增加<red>0.2</>"
           },
           "UnlockConditionText": {
             "CultureInvariantString": null
@@ -5536,8 +5536,8 @@
           "Description": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Common_GourmetFrenzy_Desc",
-            "SourceString": "结算时，场上每存在1栋<Emphasis>餐饮</>建筑，提供<red>+0.2倍率</>",
-            "LocalizedString": "结算时，场上每存在1栋<Emphasis>餐饮</>建筑，提供<red>+0.2倍率</>"
+            "SourceString": "结算时，场上每存在1栋<Emphasis>餐饮</>建筑，提供<red>+0.3倍率</>",
+            "LocalizedString": "结算时，场上每存在1栋<Emphasis>餐饮</>建筑，提供<red>+0.3倍率</>"
           },
           "UnlockConditionText": {
             "CultureInvariantString": null
@@ -5558,7 +5558,7 @@
               "ConditionParam": "Dining",
               "ConditionThreshold": 0,
               "Op": "EHTBalatroEffectOp::AddMult",
-              "Value": 0.2,
+              "Value": 0.3,
               "PerUnit": 1,
               "bScaleValueWithUnitCount": true,
               "bAddBaseOneForXMult": false,
@@ -9097,8 +9097,8 @@
           "Description": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Common_ToolkitJoker_Desc",
-            "SourceString": "结算时，完整牌库中每有一张<Emphasis>功能牌</>，提供<blue>+40积分</>",
-            "LocalizedString": "结算时，完整牌库中每有一张<Emphasis>功能牌</>，提供<blue>+40积分</>"
+            "SourceString": "结算时，完整牌堆中每有一张<Emphasis>功能牌</>，提供<blue>+40积分</>",
+            "LocalizedString": "结算时，完整牌堆中每有一张<Emphasis>功能牌</>，提供<blue>+40积分</>"
           },
           "UnlockConditionText": {
             "CultureInvariantString": null
@@ -9221,8 +9221,8 @@
           "Description": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Common_TransitKing_Desc",
-            "SourceString": "结算时，场上<Emphasis>交通</>建筑每为其他建筑提供<Emphasis>50客流</>，提供<red>+0.4倍率</>",
-            "LocalizedString": "结算时，场上<Emphasis>交通</>建筑每为其他建筑提供<Emphasis>50客流</>，提供<red>+0.4倍率</>"
+            "SourceString": "结算时，场上<Emphasis>交通</>建筑每为其他建筑提供<Emphasis>50客流</>，提供<red>+0.5倍率</>",
+            "LocalizedString": "结算时，场上<Emphasis>交通</>建筑每为其他建筑提供<Emphasis>50客流</>，提供<red>+0.5倍率</>"
           },
           "UnlockConditionText": {
             "CultureInvariantString": null
@@ -9243,7 +9243,7 @@
               "ConditionParam": "None",
               "ConditionThreshold": 0,
               "Op": "EHTBalatroEffectOp::AddMult",
-              "Value": 0.4,
+              "Value": 0.5,
               "PerUnit": 50,
               "bScaleValueWithUnitCount": true,
               "bAddBaseOneForXMult": false,
@@ -9345,8 +9345,8 @@
           "Description": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Common_StationPartnership_Desc",
-            "SourceString": "结算时，每有1栋提供客流的<Emphasis>交通</>建筑，提供<red>+0.6加算倍率</>",
-            "LocalizedString": "结算时，每有1栋提供客流的<Emphasis>交通</>建筑，提供<red>+0.6加算倍率</>"
+            "SourceString": "结算时，每有1栋提供客流的<Emphasis>交通</>建筑，提供<red>+0.6倍率</>",
+            "LocalizedString": "结算时，每有1栋提供客流的<Emphasis>交通</>建筑，提供<red>+0.6倍率</>"
           },
           "UnlockConditionText": {
             "CultureInvariantString": null
@@ -9873,8 +9873,8 @@
           "Description": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Epic_Tycoon_Desc",
-            "SourceString": "结算时，每持有<img id=\"Coin\"/><Yellow>10</>，这张牌提供<red>+0.7加算倍率</>",
-            "LocalizedString": "结算时，每持有<img id=\"Coin\"/><Yellow>10</>，这张牌提供<red>+0.7加算倍率</>"
+            "SourceString": "结算时，每持有<img id=\"Coin\"/><Yellow>10</>，这张牌提供<red>+0.7倍率</>",
+            "LocalizedString": "结算时，每持有<img id=\"Coin\"/><Yellow>10</>，这张牌提供<red>+0.7倍率</>"
           },
           "UnlockConditionText": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -10000,8 +10000,8 @@
           "Description": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Epic_BoxOfficeChampion_Desc",
-            "SourceString": "结算时，取本次<Emphasis>结算次数最高</>的<Emphasis>娱乐</>建筑，该建筑每结算1次，提供<red>+0.4倍率</>",
-            "LocalizedString": "结算时，取本次<Emphasis>结算次数最高</>的<Emphasis>娱乐</>建筑，该建筑每结算1次，提供<red>+0.4倍率</>"
+            "SourceString": "结算时，取本次<Emphasis>结算次数最高</>的<Emphasis>娱乐</>建筑，该建筑每结算1次，提供<red>+0.5倍率</>",
+            "LocalizedString": "结算时，取本次<Emphasis>结算次数最高</>的<Emphasis>娱乐</>建筑，该建筑每结算1次，提供<red>+0.5倍率</>"
           },
           "UnlockConditionText": {
             "CultureInvariantString": null
@@ -10064,7 +10064,7 @@
         "bCopyFirstEffectCard": false,
         "SettlementLimitPerBlind": 0,
         "ExtraHandSize": 0,
-        "HighestSettlementEntertainmentMult": 0.4,
+        "HighestSettlementEntertainmentMult": 0.5,
         "BlindRandomThemePool": [],
         "BlindThemeDiscardMoney": 0,
         "BlindThemePlacementMoney": 0,
@@ -10224,8 +10224,8 @@
           "UnlockConditionText": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Epic_Environmentalist_Unlock_Desc",
-            "SourceString": "玩家累计使用【修缮】功能牌5次",
-            "LocalizedString": "玩家累计使用【修缮】功能牌5次"
+            "SourceString": "玩家累计使用「修缮」功能牌5次",
+            "LocalizedString": "玩家累计使用「修缮」功能牌5次"
           },
           "DescriptionTags": [],
           "DisplayName": {
@@ -12738,8 +12738,8 @@
           "Description": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Rare_BrandExpansion_Desc",
-            "SourceString": "每张主题为<Emphasis>消费</>的建筑牌加入牌库时，本牌<green>获得</><red>+0.4倍率</>",
-            "LocalizedString": "每张主题为<Emphasis>消费</>的建筑牌加入牌库时，本牌<green>获得</><red>+0.4倍率</>"
+            "SourceString": "每张主题为<Emphasis>消费</>的建筑牌加入牌堆时，本牌<green>获得</><red>+0.6倍率</>",
+            "LocalizedString": "每张主题为<Emphasis>消费</>的建筑牌加入牌堆时，本牌<green>获得</><red>+0.6倍率</>"
           },
           "UnlockConditionText": {
             "CultureInvariantString": null
@@ -12760,7 +12760,7 @@
               "ConditionParam": "Consumption",
               "ConditionThreshold": 1,
               "Op": "EHTBalatroEffectOp::GrowMult",
-              "Value": 0.4,
+              "Value": 0.6,
               "PerUnit": 1,
               "bScaleValueWithUnitCount": false,
               "bAddBaseOneForXMult": false,
@@ -12862,8 +12862,8 @@
           "Description": {
             "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
             "Key": "JokerCard_Rare_Greenway_Desc",
-            "SourceString": "结算时，<Emphasis>计分建筑</>相邻每有一栋<Emphasis>自然</>建筑，<blue>积分转化率+20%</>",
-            "LocalizedString": "结算时，<Emphasis>计分建筑</>相邻每有一栋<Emphasis>自然</>建筑，<blue>积分转化率+20%</>"
+            "SourceString": "结算时，<Emphasis>计分建筑</>相邻每有一栋<Emphasis>自然</>建筑，<blue>积分转化率+30%</>",
+            "LocalizedString": "结算时，<Emphasis>计分建筑</>相邻每有一栋<Emphasis>自然</>建筑，<blue>积分转化率+30%</>"
           },
           "UnlockConditionText": {
             "CultureInvariantString": null
@@ -12941,7 +12941,7 @@
         "BuildingNameFlowNameLimit": 0,
         "AdjacentConversionTargetType": "EHTBalatroBuildingType::Max",
         "AdjacentConversionSourceType": "EHTBalatroBuildingType::Nature",
-        "ConversionRatePerAdjacentBuilding": 0.2,
+        "ConversionRatePerAdjacentBuilding": 0.3,
         "DebtLimit": 0,
         "FailureSaveScoreRatio": 0.0,
         "BlindStartConsumeRightSellValueMult": 0.0,

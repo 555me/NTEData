@@ -7,8 +7,8 @@
     "Package": "/Game/DataAssets/DataAssetSet/BalatroLike/DA_BalatroLike",
     "Properties": {
       "ScoreBurnExcessPercentThresholds": [
-        100.0,
-        300.0,
+        0.0,
+        200.0,
         500.0
       ],
       "ShopPlotDisplay": [
@@ -18,8 +18,8 @@
             "DisplayName": {
               "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
               "Key": "Plot_Riverside",
-              "SourceString": "河景",
-              "LocalizedString": "河景"
+              "SourceString": "河景地块",
+              "LocalizedString": "河景地块"
             },
             "Category": {
               "CultureInvariantString": null
@@ -27,8 +27,8 @@
             "Description": {
               "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
               "Key": "Plot_Riverside_Desc",
-              "SourceString": "结算时，接收相邻建筑的溢出客流，最多80点并在下一次结算产流前释放给相邻未超载建筑",
-              "LocalizedString": "结算时，接收相邻建筑的溢出客流，最多80点并在下一次结算产流前释放给相邻未超载建筑"
+              "SourceString": "城市中的景观水域，不可放置建筑\r\n结算时，存储最多80点相邻建筑的溢出客流，并在下一次结算时溢流给相邻未超载建筑",
+              "LocalizedString": "城市中的景观水域，不可放置建筑\r\n结算时，存储最多80点相邻建筑的溢出客流，并在下一次结算时溢流给相邻未超载建筑"
             },
             "IconTexture": {
               "AssetPathName": "",
@@ -42,8 +42,8 @@
             "DisplayName": {
               "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
               "Key": "Plot_HighValue",
-              "SourceString": "高价值",
-              "LocalizedString": "高价值"
+              "SourceString": "高价值地块",
+              "LocalizedString": "高价值地块"
             },
             "Category": {
               "CultureInvariantString": null
@@ -51,8 +51,8 @@
             "Description": {
               "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
               "Key": "Plot_HighValue_Desc",
-              "SourceString": "计分建筑每覆盖一格高价值地块，获得＋15客流、＋15%积分转化率",
-              "LocalizedString": "计分建筑每覆盖一格高价值地块，获得＋15客流、＋15%积分转化率"
+              "SourceString": "地段优越的地块，可放置建筑\r\n计分建筑每覆盖一格高价值地块，获得＋15客流、＋15%积分转化率",
+              "LocalizedString": "地段优越的地块，可放置建筑\r\n计分建筑每覆盖一格高价值地块，获得＋15客流、＋15%积分转化率"
             },
             "IconTexture": {
               "AssetPathName": "",
@@ -75,8 +75,8 @@
             "Description": {
               "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
               "Key": "Plot_Monument_Desc",
-              "SourceString": "结算后，记录相邻建筑得分结算时，获得25%记录积分的额外积分",
-              "LocalizedString": "结算后，记录相邻建筑得分结算时，获得25%记录积分的额外积分"
+              "SourceString": "立有纪念碑的地块，不可放置建筑\r\n结算后，记录相邻建筑得分。结算时，获得25%记录积分的额外积分",
+              "LocalizedString": "立有纪念碑的地块，不可放置建筑\r\n结算后，记录相邻建筑得分。结算时，获得25%记录积分的额外积分"
             },
             "IconTexture": {
               "AssetPathName": "",
@@ -367,7 +367,10 @@
               "ObjectName": "MaterialInstanceConstant'MM_BalatroRecoverable_Inst'",
               "ObjectPath": "/Game/UI/UI_Material/Balatro/UIInstance/MM_BalatroRecoverable_Inst.0"
             },
-            "BuildingBaseMaterial": null,
+            "BuildingBaseMaterial": {
+              "ObjectName": "MaterialInstanceConstant'MM_BalatroRecoverable_Mesh_Inst'",
+              "ObjectPath": "/Game/UI/UI_Material/Balatro/MeshInstance/MM_BalatroRecoverable_Mesh_Inst.0"
+            },
             "CollectionIconTexture": {
               "AssetPathName": "",
               "SubPathString": ""
@@ -411,8 +414,8 @@
             "DisplayName": {
               "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
               "Key": "balatrolike_enum_ehtbalatroattacheffect_digital",
-              "SourceString": "数字/万用",
-              "LocalizedString": "数字/万用"
+              "SourceString": "数字",
+              "LocalizedString": "数字"
             },
             "Tint": {
               "R": 1.0,
@@ -422,8 +425,14 @@
               "Hex": "FFFFFF"
             },
             "icon": null,
-            "HandMaterial": null,
-            "BuildingBaseMaterial": null,
+            "HandMaterial": {
+              "ObjectName": "MaterialInstanceConstant'MM_BalatroDigital_Inst'",
+              "ObjectPath": "/Game/UI/UI_Material/Balatro/UIInstance/MM_BalatroDigital_Inst.0"
+            },
+            "BuildingBaseMaterial": {
+              "ObjectName": "Material'MM_BalatroDigitalScan_Mesh'",
+              "ObjectPath": "/Game/UI/UI_Material/Balatro/Material/MeshMaterial/MM_BalatroDigitalScan_Mesh.0"
+            },
             "CollectionIconTexture": {
               "AssetPathName": "",
               "SubPathString": ""
@@ -666,6 +675,37 @@
               "SubPathString": ""
             }
           }
+        },
+        {
+          "Key": "EHTBalatroAttachEffect::Shiny",
+          "Value": {
+            "DisplayName": {
+              "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
+              "Key": "CardModifier_Shining",
+              "SourceString": "闪亮",
+              "LocalizedString": "闪亮"
+            },
+            "Tint": {
+              "R": 1.0,
+              "G": 1.0,
+              "B": 1.0,
+              "A": 1.0,
+              "Hex": "FFFFFF"
+            },
+            "icon": null,
+            "HandMaterial": {
+              "ObjectName": "MaterialInstanceConstant'MI_BalatroTrigle_Inst'",
+              "ObjectPath": "/Game/UI/UI_Material/Balatro/UIInstance/MI_BalatroTrigle_Inst.0"
+            },
+            "BuildingBaseMaterial": {
+              "ObjectName": "MaterialInstanceConstant'MM_BalatroTrigle_Mesh_Inst'",
+              "ObjectPath": "/Game/UI/UI_Material/Balatro/MeshInstance/MM_BalatroTrigle_Mesh_Inst.0"
+            },
+            "CollectionIconTexture": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            }
+          }
         }
       ],
       "BuildingVFXByFootprint": [
@@ -717,7 +757,10 @@
               "MaxLifetime": 0.0
             },
             "Size1x2": {
-              "System": null,
+              "System": {
+                "ObjectName": "NiagaraSystem'NS_Balatro_chain_1x2'",
+                "ObjectPath": "/Game/FX/Nia/Scene/Balatro/NS_Balatro_chain_1x2.27"
+              },
               "Location": {
                 "X": 0.0,
                 "Y": 0.0,
@@ -736,7 +779,10 @@
               "MaxLifetime": 0.0
             },
             "Size1x3": {
-              "System": null,
+              "System": {
+                "ObjectName": "NiagaraSystem'NS_Balatro_chain_2x3'",
+                "ObjectPath": "/Game/FX/Nia/Scene/Balatro/NS_Balatro_chain_2x3.27"
+              },
               "Location": {
                 "X": 0.0,
                 "Y": 0.0,
@@ -744,7 +790,7 @@
               },
               "Rotation": {
                 "Pitch": 0.0,
-                "Yaw": 0.0,
+                "Yaw": 90.0,
                 "Roll": 0.0
               },
               "Scale": {
@@ -885,7 +931,10 @@
               "MaxLifetime": 10.0
             },
             "Size1x2": {
-              "System": null,
+              "System": {
+                "ObjectName": "NiagaraSystem'NS_Balatro_uparrow_1x2'",
+                "ObjectPath": "/Game/FX/Nia/Scene/Balatro/NS_Balatro_uparrow_1x2.31"
+              },
               "Location": {
                 "X": 0.0,
                 "Y": 0.0,
@@ -904,7 +953,10 @@
               "MaxLifetime": 10.0
             },
             "Size1x3": {
-              "System": null,
+              "System": {
+                "ObjectName": "NiagaraSystem'NS_Balatro_uparrow_2x3'",
+                "ObjectPath": "/Game/FX/Nia/Scene/Balatro/NS_Balatro_uparrow_2x3.31"
+              },
               "Location": {
                 "X": 0.0,
                 "Y": 0.0,
@@ -912,7 +964,7 @@
               },
               "Rotation": {
                 "Pitch": 0.0,
-                "Yaw": 0.0,
+                "Yaw": 90.0,
                 "Roll": 0.0
               },
               "Scale": {
@@ -972,7 +1024,10 @@
               "MaxLifetime": 10.0
             },
             "Size1x2": {
-              "System": null,
+              "System": {
+                "ObjectName": "NiagaraSystem'NS_Balatro_Warning_1x2'",
+                "ObjectPath": "/Game/FX/Nia/Scene/Balatro/NS_Balatro_Warning_1x2.31"
+              },
               "Location": {
                 "X": 0.0,
                 "Y": 0.0,
@@ -991,7 +1046,10 @@
               "MaxLifetime": 10.0
             },
             "Size1x3": {
-              "System": null,
+              "System": {
+                "ObjectName": "NiagaraSystem'NS_Balatro_Warning_2x3'",
+                "ObjectPath": "/Game/FX/Nia/Scene/Balatro/NS_Balatro_Warning_2x3.31"
+              },
               "Location": {
                 "X": 0.0,
                 "Y": 0.0,
@@ -999,7 +1057,7 @@
               },
               "Rotation": {
                 "Pitch": 0.0,
-                "Yaw": 0.0,
+                "Yaw": 90.0,
                 "Roll": 0.0
               },
               "Scale": {
@@ -1261,62 +1319,58 @@
       },
       "ShopBuildingAttachWeights": [
         {
-          "Key": "EHTBalatroAttachEffect::Laser",
-          "Value": 1.0
-        },
-        {
           "Key": "EHTBalatroAttachEffect::Silver",
-          "Value": 1.0
+          "Value": 12.0
         },
         {
           "Key": "EHTBalatroAttachEffect::Hologram",
-          "Value": 1.0
+          "Value": 12.0
         },
         {
           "Key": "EHTBalatroAttachEffect::Shiny",
-          "Value": 1.0
+          "Value": 10.0
         },
         {
           "Key": "EHTBalatroAttachEffect::Recyclable",
-          "Value": 1.0
+          "Value": 10.0
         },
         {
           "Key": "EHTBalatroAttachEffect::Energy",
-          "Value": 1.0
+          "Value": 10.0
         },
         {
           "Key": "EHTBalatroAttachEffect::Glass",
-          "Value": 1.0
+          "Value": 8.0
         },
         {
           "Key": "EHTBalatroAttachEffect::Digital",
-          "Value": 1.0
+          "Value": 6.0
         },
         {
           "Key": "EHTBalatroAttachEffect::Steel",
-          "Value": 1.0
+          "Value": 6.0
         }
       ],
       "ShopJokerAttachWeights": [
         {
           "Key": "EHTBalatroAttachEffect::NegativeFilm",
-          "Value": 1.0
+          "Value": 10.0
         },
         {
           "Key": "EHTBalatroAttachEffect::Galaxy",
-          "Value": 1.0
+          "Value": 10.0
         },
         {
           "Key": "EHTBalatroAttachEffect::Hologram",
-          "Value": 2.0
+          "Value": 35.0
         },
         {
           "Key": "EHTBalatroAttachEffect::Silver",
-          "Value": 2.0
+          "Value": 30.0
         },
         {
           "Key": "EHTBalatroAttachEffect::GalaxyRetrigger",
-          "Value": 1.0
+          "Value": 15.0
         }
       ],
       "BuildingAttachEffectPriceDeltas": [
@@ -1338,7 +1392,7 @@
         },
         {
           "Key": "EHTBalatroAttachEffect::Recyclable",
-          "Value": 2
+          "Value": 3
         },
         {
           "Key": "EHTBalatroAttachEffect::Energy",
@@ -1364,11 +1418,11 @@
         },
         {
           "Key": "EHTBalatroAttachEffect::Hologram",
-          "Value": 3
+          "Value": 2
         },
         {
           "Key": "EHTBalatroAttachEffect::Silver",
-          "Value": 3
+          "Value": 2
         },
         {
           "Key": "EHTBalatroAttachEffect::Galaxy",
@@ -1376,14 +1430,14 @@
         },
         {
           "Key": "EHTBalatroAttachEffect::GalaxyRetrigger",
-          "Value": 5
+          "Value": 3
         }
       ],
       "GameLevelInstance": {
         "AssetPathName": "/Game/Maps/Map_DLC/DLC_BalatroLike/DLC_BalatroLike.DLC_BalatroLike",
         "SubPathString": ""
       },
-      "LevelLoadZPos": -30000.0,
+      "LevelLoadZPos": -400000.0,
       "DT_BuildingCards": {
         "ObjectName": "DataTable'DT_BuildingCards'",
         "ObjectPath": "/Game/DataAssets/DataAssetSet/BalatroLike/DT_BuildingCards.0"

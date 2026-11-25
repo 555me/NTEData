@@ -16,8 +16,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_MunicipalRepairs",
-          "SourceString": "【市政大修】",
-          "LocalizedString": "【市政大修】"
+          "SourceString": "市政大修",
+          "LocalizedString": "市政大修"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -26,7 +26,7 @@
           "LocalizedString": "随机4个当前可用地块临时失效，无法放置建筑"
         },
         "Type": "EHTBalatroBossDebuff::BanTiles",
-        "MinAnte": 5,
+        "MinAnte": 6,
         "Weight": 1.0,
         "bEnabled": true,
         "TargetScoreFactor": 2.0,
@@ -36,8 +36,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_LicenseInspection",
-          "SourceString": "【资质抽查】",
-          "LocalizedString": "【资质抽查】"
+          "SourceString": "资质抽查",
+          "LocalizedString": "资质抽查"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -46,7 +46,7 @@
           "LocalizedString": "随机1张策略牌被封印失效；拖拽调整位置不会改变被封印目标"
         },
         "Type": "EHTBalatroBossDebuff::DisableJoker",
-        "MinAnte": 5,
+        "MinAnte": 6,
         "Weight": 1.0,
         "bEnabled": true,
         "TargetScoreFactor": 2.0,
@@ -56,8 +56,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_OuterDecay",
-          "SourceString": "【外环衰退】",
-          "LocalizedString": "【外环衰退】"
+          "SourceString": "外环衰退",
+          "LocalizedString": "外环衰退"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -66,7 +66,7 @@
           "LocalizedString": "占用棋盘最外圈地块的建筑，结算时积分减少50%"
         },
         "Type": "EHTBalatroBossDebuff::EdgeDecay",
-        "MinAnte": 5,
+        "MinAnte": 3,
         "Weight": 1.0,
         "bEnabled": true,
         "TargetScoreFactor": 2.0,
@@ -76,8 +76,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_AnomalySurge",
-          "SourceString": "【异象侵扰】",
-          "LocalizedString": "【异象侵扰】"
+          "SourceString": "异象侵扰",
+          "LocalizedString": "异象侵扰"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -86,7 +86,7 @@
           "LocalizedString": "结算后，随机摧毁场上一栋建筑"
         },
         "Type": "EHTBalatroBossDebuff::Anomaly",
-        "MinAnte": 5,
+        "MinAnte": 3,
         "Weight": 1.0,
         "bEnabled": true,
         "TargetScoreFactor": 2.0,
@@ -96,8 +96,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_FixedSupply",
-          "SourceString": "【定额补给】",
-          "LocalizedString": "【定额补给】"
+          "SourceString": "定额补给",
+          "LocalizedString": "定额补给"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -116,17 +116,17 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_SectorRivalry",
-          "SourceString": "【同业内卷】",
-          "LocalizedString": "【同业内卷】"
+          "SourceString": "同业内卷",
+          "LocalizedString": "同业内卷"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_SectorRivalry_desc",
-          "SourceString": "建筑结算时，场上每有一种同主题建筑，结算积分-8%",
-          "LocalizedString": "建筑结算时，场上每有一种同主题建筑，结算积分-8%"
+          "SourceString": "建筑结算时，场上每有1种同主题建筑，该建筑结算积分-8%",
+          "LocalizedString": "建筑结算时，场上每有1种同主题建筑，该建筑结算积分-8%"
         },
         "Type": "EHTBalatroBossDebuff::ThemeDecay",
-        "MinAnte": 1,
+        "MinAnte": 3,
         "Weight": 1.0,
         "bEnabled": true,
         "TargetScoreFactor": 2.0,
@@ -136,8 +136,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_TargetHike",
-          "SourceString": "【指标加码】",
-          "LocalizedString": "【指标加码】"
+          "SourceString": "指标加码",
+          "LocalizedString": "指标加码"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -146,7 +146,7 @@
           "LocalizedString": "分数要求进一步提高"
         },
         "Type": "EHTBalatroBossDebuff::Wall",
-        "MinAnte": 5,
+        "MinAnte": 6,
         "Weight": 1.0,
         "bEnabled": true,
         "TargetScoreFactor": 1.5,
@@ -156,17 +156,17 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_BusinessSuspension",
-          "SourceString": "【停业整顿】",
-          "LocalizedString": "【停业整顿】"
+          "SourceString": "停业整顿",
+          "LocalizedString": "停业整顿"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_BusinessSuspension_desc",
-          "SourceString": "每栋建筑正常结算后，附加一回合【封锁】效果",
-          "LocalizedString": "每栋建筑正常结算后，附加一回合【封锁】效果"
+          "SourceString": "每栋建筑正常结算后，附加一回合「封锁」效果",
+          "LocalizedString": "每栋建筑正常结算后，附加一回合「封锁」效果"
         },
         "Type": "EHTBalatroBossDebuff::SettlementBlock",
-        "MinAnte": 5,
+        "MinAnte": 3,
         "Weight": 1.0,
         "bEnabled": true,
         "TargetScoreFactor": 2.0,
@@ -176,8 +176,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_TightDeadline",
-          "SourceString": "【工期压缩】",
-          "LocalizedString": "【工期压缩】"
+          "SourceString": "工期压缩",
+          "LocalizedString": "工期压缩"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -186,7 +186,7 @@
           "LocalizedString": "结算次数-1"
         },
         "Type": "EHTBalatroBossDebuff::Needle",
-        "MinAnte": 5,
+        "MinAnte": 6,
         "Weight": 1.0,
         "bEnabled": true,
         "TargetScoreFactor": 2.0,
@@ -196,8 +196,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_HeightLimit",
-          "SourceString": "【限高令】",
-          "LocalizedString": "【限高令】"
+          "SourceString": "限高令",
+          "LocalizedString": "限高令"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -206,7 +206,7 @@
           "LocalizedString": "占地2格及以上建筑的自身基础倍率与附加效果减半"
         },
         "Type": "EHTBalatroBossDebuff::HighRiseLimit",
-        "MinAnte": 5,
+        "MinAnte": 3,
         "Weight": 1.0,
         "bEnabled": true,
         "TargetScoreFactor": 2.0,
@@ -216,8 +216,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_BusinessTax",
-          "SourceString": "【经营税】",
-          "LocalizedString": "【经营税】"
+          "SourceString": "经营税",
+          "LocalizedString": "经营税"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -236,8 +236,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_DisposalFee",
-          "SourceString": "【清运收费】",
-          "LocalizedString": "【清运收费】"
+          "SourceString": "清运收费",
+          "LocalizedString": "清运收费"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -256,8 +256,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_CongestionPenalty",
-          "SourceString": "【拥堵问责】",
-          "LocalizedString": "【拥堵问责】"
+          "SourceString": "拥堵问责",
+          "LocalizedString": "拥堵问责"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -276,14 +276,14 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_RelocationBan",
-          "SourceString": "【迁改禁令】",
-          "LocalizedString": "【迁改禁令】"
+          "SourceString": "迁改禁令",
+          "LocalizedString": "迁改禁令"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_RelocationBan_desc",
-          "SourceString": "本关卡内所有建筑附加【钉子】效果",
-          "LocalizedString": "本关卡内所有建筑附加【钉子】效果"
+          "SourceString": "本关卡内所有建筑附加「钉子」效果",
+          "LocalizedString": "本关卡内所有建筑附加「钉子」效果"
         },
         "Type": "EHTBalatroBossDebuff::NailAll",
         "MinAnte": 1,
@@ -296,14 +296,14 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_PollutionIncident",
-          "SourceString": "【污染事件】",
-          "LocalizedString": "【污染事件】"
+          "SourceString": "污染事件",
+          "LocalizedString": "污染事件"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_PollutionIncident_desc",
-          "SourceString": "本关卡内所有建筑附加【污染】效果",
-          "LocalizedString": "本关卡内所有建筑附加【污染】效果"
+          "SourceString": "本关卡内所有建筑附加「污染」效果",
+          "LocalizedString": "本关卡内所有建筑附加「污染」效果"
         },
         "Type": "EHTBalatroBossDebuff::PollutionAll",
         "MinAnte": 1,
@@ -316,14 +316,14 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_SectorDebt",
-          "SourceString": "【行业欠款】",
-          "LocalizedString": "【行业欠款】"
+          "SourceString": "行业欠款",
+          "LocalizedString": "行业欠款"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_SectorDebt_desc",
-          "SourceString": "牌库内数量最多的主题建筑附加【欠款】效果",
-          "LocalizedString": "牌库内数量最多的主题建筑附加【欠款】效果"
+          "SourceString": "牌堆内数量最多的主题建筑附加「欠款」效果",
+          "LocalizedString": "牌堆内数量最多的主题建筑附加「欠款」效果"
         },
         "Type": "EHTBalatroBossDebuff::DebtDominant",
         "MinAnte": 1,
@@ -336,14 +336,14 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_SectorDebt",
-          "SourceString": "【行业欠款】",
-          "LocalizedString": "【行业欠款】"
+          "SourceString": "行业欠款",
+          "LocalizedString": "行业欠款"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_SectorDebt_desc",
-          "SourceString": "牌库内数量最多的主题建筑附加【欠款】效果",
-          "LocalizedString": "牌库内数量最多的主题建筑附加【欠款】效果"
+          "SourceString": "牌堆内数量最多的主题建筑附加「欠款」效果",
+          "LocalizedString": "牌堆内数量最多的主题建筑附加「欠款」效果"
         },
         "Type": "EHTBalatroBossDebuff::DebtDominant",
         "MinAnte": 1,
@@ -356,8 +356,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_DisposalFee",
-          "SourceString": "【清运收费】",
-          "LocalizedString": "【清运收费】"
+          "SourceString": "清运收费",
+          "LocalizedString": "清运收费"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -376,14 +376,14 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_SectorDebt",
-          "SourceString": "【行业欠款】",
-          "LocalizedString": "【行业欠款】"
+          "SourceString": "行业欠款",
+          "LocalizedString": "行业欠款"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_SectorDebt_desc",
-          "SourceString": "牌库内数量最多的主题建筑附加【欠款】效果",
-          "LocalizedString": "牌库内数量最多的主题建筑附加【欠款】效果"
+          "SourceString": "牌堆内数量最多的主题建筑附加「欠款」效果",
+          "LocalizedString": "牌堆内数量最多的主题建筑附加「欠款」效果"
         },
         "Type": "EHTBalatroBossDebuff::DebtDominant",
         "MinAnte": 1,
@@ -396,14 +396,14 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_PollutionIncident",
-          "SourceString": "【污染事件】",
-          "LocalizedString": "【污染事件】"
+          "SourceString": "污染事件",
+          "LocalizedString": "污染事件"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_PollutionIncident_desc",
-          "SourceString": "本关卡内所有建筑附加【污染】效果",
-          "LocalizedString": "本关卡内所有建筑附加【污染】效果"
+          "SourceString": "本关卡内所有建筑附加「污染」效果",
+          "LocalizedString": "本关卡内所有建筑附加「污染」效果"
         },
         "Type": "EHTBalatroBossDebuff::PollutionAll",
         "MinAnte": 2,
@@ -416,8 +416,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_HeightLimit",
-          "SourceString": "【限高令】",
-          "LocalizedString": "【限高令】"
+          "SourceString": "限高令",
+          "LocalizedString": "限高令"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -436,14 +436,14 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_PollutionIncident",
-          "SourceString": "【污染事件】",
-          "LocalizedString": "【污染事件】"
+          "SourceString": "污染事件",
+          "LocalizedString": "污染事件"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_PollutionIncident_desc",
-          "SourceString": "本关卡内所有建筑附加【污染】效果",
-          "LocalizedString": "本关卡内所有建筑附加【污染】效果"
+          "SourceString": "本关卡内所有建筑附加「污染」效果",
+          "LocalizedString": "本关卡内所有建筑附加「污染」效果"
         },
         "Type": "EHTBalatroBossDebuff::PollutionAll",
         "MinAnte": 2,
@@ -456,14 +456,14 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_RelocationBan",
-          "SourceString": "【迁改禁令】",
-          "LocalizedString": "【迁改禁令】"
+          "SourceString": "迁改禁令",
+          "LocalizedString": "迁改禁令"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_RelocationBan_desc",
-          "SourceString": "本关卡内所有建筑附加【钉子】效果",
-          "LocalizedString": "本关卡内所有建筑附加【钉子】效果"
+          "SourceString": "本关卡内所有建筑附加「钉子」效果",
+          "LocalizedString": "本关卡内所有建筑附加「钉子」效果"
         },
         "Type": "EHTBalatroBossDebuff::NailAll",
         "MinAnte": 1,
@@ -476,8 +476,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_DisposalFee",
-          "SourceString": "【清运收费】",
-          "LocalizedString": "【清运收费】"
+          "SourceString": "清运收费",
+          "LocalizedString": "清运收费"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -496,8 +496,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_HeightLimit",
-          "SourceString": "【限高令】",
-          "LocalizedString": "【限高令】"
+          "SourceString": "限高令",
+          "LocalizedString": "限高令"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -516,14 +516,14 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_RelocationBan",
-          "SourceString": "【迁改禁令】",
-          "LocalizedString": "【迁改禁令】"
+          "SourceString": "迁改禁令",
+          "LocalizedString": "迁改禁令"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_RelocationBan_desc",
-          "SourceString": "本关卡内所有建筑附加【钉子】效果",
-          "LocalizedString": "本关卡内所有建筑附加【钉子】效果"
+          "SourceString": "本关卡内所有建筑附加「钉子」效果",
+          "LocalizedString": "本关卡内所有建筑附加「钉子」效果"
         },
         "Type": "EHTBalatroBossDebuff::NailAll",
         "MinAnte": 2,
@@ -536,14 +536,14 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_PollutionIncident",
-          "SourceString": "【污染事件】",
-          "LocalizedString": "【污染事件】"
+          "SourceString": "污染事件",
+          "LocalizedString": "污染事件"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_PollutionIncident_desc",
-          "SourceString": "本关卡内所有建筑附加【污染】效果",
-          "LocalizedString": "本关卡内所有建筑附加【污染】效果"
+          "SourceString": "本关卡内所有建筑附加「污染」效果",
+          "LocalizedString": "本关卡内所有建筑附加「污染」效果"
         },
         "Type": "EHTBalatroBossDebuff::PollutionAll",
         "MinAnte": 1,
@@ -556,8 +556,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_CongestionPenalty",
-          "SourceString": "【拥堵问责】",
-          "LocalizedString": "【拥堵问责】"
+          "SourceString": "拥堵问责",
+          "LocalizedString": "拥堵问责"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -576,8 +576,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_BusinessTax",
-          "SourceString": "【经营税】",
-          "LocalizedString": "【经营税】"
+          "SourceString": "经营税",
+          "LocalizedString": "经营税"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -596,14 +596,14 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_SectorDebt",
-          "SourceString": "【行业欠款】",
-          "LocalizedString": "【行业欠款】"
+          "SourceString": "行业欠款",
+          "LocalizedString": "行业欠款"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_SectorDebt_desc",
-          "SourceString": "牌库内数量最多的主题建筑附加【欠款】效果",
-          "LocalizedString": "牌库内数量最多的主题建筑附加【欠款】效果"
+          "SourceString": "牌堆内数量最多的主题建筑附加「欠款」效果",
+          "LocalizedString": "牌堆内数量最多的主题建筑附加「欠款」效果"
         },
         "Type": "EHTBalatroBossDebuff::DebtDominant",
         "MinAnte": 2,
@@ -616,8 +616,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_BusinessTax",
-          "SourceString": "【经营税】",
-          "LocalizedString": "【经营税】"
+          "SourceString": "经营税",
+          "LocalizedString": "经营税"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
@@ -636,8 +636,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_CongestionPenalty",
-          "SourceString": "【拥堵问责】",
-          "LocalizedString": "【拥堵问责】"
+          "SourceString": "拥堵问责",
+          "LocalizedString": "拥堵问责"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",

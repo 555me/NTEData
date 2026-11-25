@@ -12,13 +12,94 @@
       }
     },
     "Rows": {
-      "S113000": {
-        "QuestId": "S111300",
+      "--钨丝3接取--": {
+        "QuestId": "None",
         "QuestName": {
-          "TableId": "/Game/Text/ST_SideQuest.ST_SideQuest",
-          "Key": "S111300_QuestName",
-          "SourceString": "展厅维护中",
-          "LocalizedString": "展厅维护中"
+          "CultureInvariantString": null
+        },
+        "ChapterID": "None",
+        "ChapterProgress": -1.0,
+        "DisplayMapName": "None",
+        "TrackMapName": "None",
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0,
+        "bNeedCrossBox": false,
+        "bProgressNeedTrack": false,
+        "bAllowPukalandCancelTracking": true,
+        "ObjectivesInfo": [],
+        "QuestType": "EQuestType::EQT_MAX",
+        "bNeedRedpoint": false,
+        "bLoop": false,
+        "ObjectiveType": "EQuestProcessType::EQPT_SEQUENCE",
+        "bMainQuestAutoSpeak": true,
+        "bShowQuestAcceptTips": false,
+        "bShowQuestCompleteTip": false,
+        "HideOrShowMainFormWidgets": null,
+        "bHideQuestMark": false,
+        "bHideTrackMark": false,
+        "ShowAcceptMsg": false,
+        "ShowSubmitMsg": false,
+        "bNeedPlayAnimation": true,
+        "bUseSpecialQuestSettleUI": false,
+        "bForceHybridQuest": false,
+        "PanelDescription": {
+          "CultureInvariantString": null
+        },
+        "UnlockTeleportID": "None",
+        "BuffInfo": null,
+        "TrackQuestConditionRange": null,
+        "TrackConditionList": [],
+        "PreQuests": [],
+        "PreQuestConditionType": "EQuestConditionType::And",
+        "NeedLevel": 0,
+        "NeedYahahaID": "None",
+        "NeedVisionID": "None",
+        "NeedTycoonLevel": 0,
+        "AcceptQuestConditionRange": null,
+        "NeedConditionType": "EQuestConditionType::And",
+        "bNotSatisfyCanNotAccept": false,
+        "SatisfyData": null,
+        "LimitMapName": "None",
+        "QuestResetTime": null,
+        "FailedData": null,
+        "NextQuests": [],
+        "bAutoNext": true,
+        "NeedSubmit": false,
+        "PatcherTag": "None",
+        "QuestSubmitDescription": {
+          "CultureInvariantString": null
+        },
+        "SubmitConsume": null,
+        "UIParamString": "",
+        "bFreezeSinPoint": false,
+        "bNeedTmporaryTrack": true,
+        "bForceTrack": false,
+        "bForceTrackExceptMain": false,
+        "NeedIgnoreFavorabilityNPCWhenTracking": false,
+        "bCanMainQuestChangeTrack": false,
+        "LikeabilityData": null,
+        "QuestAward": null,
+        "QuestTimeLock": null,
+        "QuestWeatherLock": null,
+        "ReloadLocation": null,
+        "TrialCharacterID": "None",
+        "ActivateYahahaID": "None",
+        "SubmitActivateYahahaIDs": [],
+        "AcceptActivateYahahaIDs": [],
+        "ActivateFogID": "None",
+        "bChangeTrackAnim": false,
+        "CustomTrackText": {
+          "CultureInvariantString": null
+        }
+      },
+      "S113000": {
+        "QuestId": "S113000",
+        "QuestName": {
+          "Namespace": "",
+          "Key": "C0E2573F444DB89EB53398A909C1BC1D",
+          "SourceString": "<!>展厅维护中",
+          "LocalizedString": "<!>展厅维护中"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": -1.0,
@@ -50,10 +131,10 @@
             "TargetTag": "None",
             "Optional": false,
             "Description": {
-              "TableId": "/Game/Text/ST_SideQuest.ST_SideQuest",
-              "Key": "S111300_ObjDes_1",
-              "SourceString": "等待到<blue>第二天</>",
-              "LocalizedString": "等待到<blue>第二天</>"
+              "Namespace": "",
+              "Key": "505DA4A340059340380C82856EC003A9",
+              "SourceString": "等待到第二天",
+              "LocalizedString": "等待到第二天"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -86,10 +167,7 @@
         "bUseSpecialQuestSettleUI": false,
         "bForceHybridQuest": false,
         "PanelDescription": {
-          "TableId": "/Game/Text/ST_SideQuest.ST_SideQuest",
-          "Key": "S111300_QuestPanel",
-          "SourceString": "钨丝先生说故事是需要等待的，耐心点再等等吧。",
-          "LocalizedString": "钨丝先生说故事是需要等待的，耐心点再等等吧。"
+          "CultureInvariantString": null
         },
         "UnlockTeleportID": "None",
         "BuffInfo": null,
@@ -113,7 +191,9 @@
         "LimitMapName": "None",
         "QuestResetTime": null,
         "FailedData": null,
-        "NextQuests": [],
+        "NextQuests": [
+          "S113000_1"
+        ],
         "bAutoNext": true,
         "NeedSubmit": false,
         "PatcherTag": "None",
@@ -150,13 +230,146 @@
           "LocalizedString": "按下以调整时间"
         }
       },
+      "S113000_1": {
+        "QuestId": "S113000_1",
+        "QuestName": {
+          "Namespace": "",
+          "Key": "68F703FD467C04585466B98FE7D61AFD",
+          "SourceString": "<!>钨丝3预热短信1",
+          "LocalizedString": "<!>钨丝3预热短信1"
+        },
+        "ChapterID": "SU020_02",
+        "ChapterProgress": -1.0,
+        "DisplayMapName": "None",
+        "TrackMapName": "XL_map_bigworld_test",
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0,
+        "bNeedCrossBox": false,
+        "bProgressNeedTrack": false,
+        "bAllowPukalandCancelTracking": true,
+        "ObjectivesInfo": [
+          {
+            "ConvoyProtectTime": 10.0,
+            "ConvoyLocation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "bBindOnTracking": true,
+            "ObjectiveID": "1",
+            "ObjectiveTips": "",
+            "ObjectiveType": "EObjectiveType::EOT_CONVOY",
+            "Amount": 1,
+            "TargetType": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "MonsterTrackIcon": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "TargetTag": "None",
+            "Optional": false,
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "CompletedDescription": {
+              "CultureInvariantString": null
+            },
+            "NeedShowProgress": false,
+            "bHideTrackIndicatorInFightState": true,
+            "IntroduceInfo": null,
+            "bOnlyInClient": false,
+            "TrackInfo": null,
+            "CompleteTeleportID": "None",
+            "CompleteTeleport": null,
+            "CompleteCameraRotation": null,
+            "CompleteDistance": null,
+            "ShortcutJumpData": null
+          }
+        ],
+        "QuestType": "EQuestType::EQT_EASTER_EGG",
+        "bNeedRedpoint": false,
+        "bLoop": false,
+        "ObjectiveType": "EQuestProcessType::EQPT_SEQUENCE",
+        "bMainQuestAutoSpeak": true,
+        "bShowQuestAcceptTips": false,
+        "bShowQuestCompleteTip": false,
+        "HideOrShowMainFormWidgets": null,
+        "bHideQuestMark": false,
+        "bHideTrackMark": false,
+        "ShowAcceptMsg": false,
+        "ShowSubmitMsg": false,
+        "bNeedPlayAnimation": true,
+        "bUseSpecialQuestSettleUI": false,
+        "bForceHybridQuest": false,
+        "PanelDescription": {
+          "CultureInvariantString": null
+        },
+        "UnlockTeleportID": "None",
+        "BuffInfo": null,
+        "TrackQuestConditionRange": null,
+        "TrackConditionList": [],
+        "PreQuests": [
+          {
+            "PreQuestName": "S113000",
+            "ObjectiveID": "1"
+          }
+        ],
+        "PreQuestConditionType": "EQuestConditionType::And",
+        "NeedLevel": 0,
+        "NeedYahahaID": "None",
+        "NeedVisionID": "None",
+        "NeedTycoonLevel": 0,
+        "AcceptQuestConditionRange": null,
+        "NeedConditionType": "EQuestConditionType::And",
+        "bNotSatisfyCanNotAccept": false,
+        "SatisfyData": null,
+        "LimitMapName": "None",
+        "QuestResetTime": null,
+        "FailedData": null,
+        "NextQuests": [],
+        "bAutoNext": true,
+        "NeedSubmit": false,
+        "PatcherTag": "None",
+        "QuestSubmitDescription": {
+          "CultureInvariantString": null
+        },
+        "SubmitConsume": null,
+        "UIParamString": "",
+        "bFreezeSinPoint": false,
+        "bNeedTmporaryTrack": true,
+        "bForceTrack": false,
+        "bForceTrackExceptMain": false,
+        "NeedIgnoreFavorabilityNPCWhenTracking": false,
+        "bCanMainQuestChangeTrack": false,
+        "LikeabilityData": {
+          "ActiveChatItemID": "NPC_1004_1_1",
+          "AcceptChatItemID": "None",
+          "PushChatItemIDs": []
+        },
+        "QuestAward": null,
+        "QuestTimeLock": null,
+        "QuestWeatherLock": null,
+        "ReloadLocation": null,
+        "TrialCharacterID": "None",
+        "ActivateYahahaID": "None",
+        "SubmitActivateYahahaIDs": [],
+        "AcceptActivateYahahaIDs": [],
+        "ActivateFogID": "None",
+        "bChangeTrackAnim": false,
+        "CustomTrackText": {
+          "CultureInvariantString": null
+        }
+      },
       "S1130001": {
         "QuestId": "S1130001",
         "QuestName": {
           "Namespace": "",
-          "Key": "B432FED34859E40E9CD206A50AC42BF1",
-          "SourceString": "去金苹果展馆",
-          "LocalizedString": "去金苹果展馆"
+          "Key": "AA45056A47B563D59D1B52A0CBF6EE3A",
+          "SourceString": "<!>去金苹果展馆",
+          "LocalizedString": "<!>去金苹果展馆"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": -1.0,
@@ -197,17 +410,7 @@
             },
             "NeedShowProgress": false,
             "bHideTrackIndicatorInFightState": true,
-            "IntroduceInfo": {
-              "bNeedBeginIntroduce": true,
-              "BeginIntroduceArray": [
-                {
-                  "TableId": "/Game/Text/IntroduceMsg/ST_IntroduceMsg_Side.ST_IntroduceMsg_Side",
-                  "Key": "SU031_Player_001",
-                  "SourceString": "（不知道钨丝先生准备的怎么样了，有时间过去看看吧。）",
-                  "LocalizedString": "（不知道钨丝先生准备的怎么样了，有时间过去看看吧。）"
-                }
-              ]
-            },
+            "IntroduceInfo": null,
             "bOnlyInClient": false,
             "TrackInfo": {
               "bForceTrackLocation": true,
@@ -255,10 +458,7 @@
         "bUseSpecialQuestSettleUI": false,
         "bForceHybridQuest": false,
         "PanelDescription": {
-          "TableId": "/Game/Text/ST_SideQuest.ST_SideQuest",
-          "Key": "S1113001_QuestPanel",
-          "SourceString": "不知道钨丝先生准备的怎么样了，去金苹果藏馆找他吧。",
-          "LocalizedString": "不知道钨丝先生准备的怎么样了，去金苹果藏馆找他吧。"
+          "CultureInvariantString": null
         },
         "UnlockTeleportID": "None",
         "BuffInfo": null,
@@ -311,9 +511,9 @@
         "QuestId": "S1130002",
         "QuestName": {
           "Namespace": "",
-          "Key": "D440AD8149559E736A6CB8B83160ED25",
-          "SourceString": "第三盏灯",
-          "LocalizedString": "第三盏灯"
+          "Key": "6906128C4E02DF8235E3448F7DA6C8A3",
+          "SourceString": "<!>第三盏灯",
+          "LocalizedString": "<!>第三盏灯"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 0.5,
@@ -327,7 +527,7 @@
         "bAllowPukalandCancelTracking": true,
         "ObjectivesInfo": [
           {
-            "NeedArriveMapName": "DLC_Museum_Lamp_Story2",
+            "NeedArriveMapName": "DLC_Lamp_Story3",
             "bNeedTrack": true,
             "ObjectiveID": "1",
             "ObjectiveTips": "【交互】和灯交互进入副本",
@@ -402,21 +602,13 @@
         "bUseSpecialQuestSettleUI": false,
         "bForceHybridQuest": false,
         "PanelDescription": {
-          "TableId": "/Game/Text/ST_SideQuest.ST_SideQuest",
-          "Key": "S111301_QuestPanel",
-          "SourceString": "一盏小小的灯里竟然有一个这么大的异象空间，就算是第二次进入也觉得很奇妙啊。",
-          "LocalizedString": "一盏小小的灯里竟然有一个这么大的异象空间，就算是第二次进入也觉得很奇妙啊。"
+          "CultureInvariantString": null
         },
         "UnlockTeleportID": "None",
         "BuffInfo": null,
         "TrackQuestConditionRange": null,
         "TrackConditionList": [],
-        "PreQuests": [
-          {
-            "PreQuestName": "S111300",
-            "ObjectiveID": "1"
-          }
-        ],
+        "PreQuests": [],
         "PreQuestConditionType": "EQuestConditionType::And",
         "NeedLevel": 0,
         "NeedYahahaID": "None",
@@ -461,13 +653,94 @@
           "CultureInvariantString": null
         }
       },
+      "--进地图--": {
+        "QuestId": "None",
+        "QuestName": {
+          "CultureInvariantString": null
+        },
+        "ChapterID": "None",
+        "ChapterProgress": -1.0,
+        "DisplayMapName": "None",
+        "TrackMapName": "None",
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0,
+        "bNeedCrossBox": false,
+        "bProgressNeedTrack": false,
+        "bAllowPukalandCancelTracking": true,
+        "ObjectivesInfo": [],
+        "QuestType": "EQuestType::EQT_MAX",
+        "bNeedRedpoint": false,
+        "bLoop": false,
+        "ObjectiveType": "EQuestProcessType::EQPT_SEQUENCE",
+        "bMainQuestAutoSpeak": true,
+        "bShowQuestAcceptTips": false,
+        "bShowQuestCompleteTip": false,
+        "HideOrShowMainFormWidgets": null,
+        "bHideQuestMark": false,
+        "bHideTrackMark": false,
+        "ShowAcceptMsg": false,
+        "ShowSubmitMsg": false,
+        "bNeedPlayAnimation": true,
+        "bUseSpecialQuestSettleUI": false,
+        "bForceHybridQuest": false,
+        "PanelDescription": {
+          "CultureInvariantString": null
+        },
+        "UnlockTeleportID": "None",
+        "BuffInfo": null,
+        "TrackQuestConditionRange": null,
+        "TrackConditionList": [],
+        "PreQuests": [],
+        "PreQuestConditionType": "EQuestConditionType::And",
+        "NeedLevel": 0,
+        "NeedYahahaID": "None",
+        "NeedVisionID": "None",
+        "NeedTycoonLevel": 0,
+        "AcceptQuestConditionRange": null,
+        "NeedConditionType": "EQuestConditionType::And",
+        "bNotSatisfyCanNotAccept": false,
+        "SatisfyData": null,
+        "LimitMapName": "None",
+        "QuestResetTime": null,
+        "FailedData": null,
+        "NextQuests": [],
+        "bAutoNext": true,
+        "NeedSubmit": false,
+        "PatcherTag": "None",
+        "QuestSubmitDescription": {
+          "CultureInvariantString": null
+        },
+        "SubmitConsume": null,
+        "UIParamString": "",
+        "bFreezeSinPoint": false,
+        "bNeedTmporaryTrack": true,
+        "bForceTrack": false,
+        "bForceTrackExceptMain": false,
+        "NeedIgnoreFavorabilityNPCWhenTracking": false,
+        "bCanMainQuestChangeTrack": false,
+        "LikeabilityData": null,
+        "QuestAward": null,
+        "QuestTimeLock": null,
+        "QuestWeatherLock": null,
+        "ReloadLocation": null,
+        "TrialCharacterID": "None",
+        "ActivateYahahaID": "None",
+        "SubmitActivateYahahaIDs": [],
+        "AcceptActivateYahahaIDs": [],
+        "ActivateFogID": "None",
+        "bChangeTrackAnim": false,
+        "CustomTrackText": {
+          "CultureInvariantString": null
+        }
+      },
       "S113001": {
         "QuestId": "S113001",
         "QuestName": {
           "Namespace": "",
-          "Key": "E23609234DA7AC88E66EEFB987E68A8C",
-          "SourceString": "和钨丝对话",
-          "LocalizedString": "和钨丝对话"
+          "Key": "5808D87D4EE5BA7D0BE3BBAD7F2557B7",
+          "SourceString": "<!>和钨丝对话",
+          "LocalizedString": "<!>和钨丝对话"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 1.0,
@@ -502,9 +775,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "D9C92EC0481AD86741680183E6C8DC94",
-              "SourceString": "与钨丝交谈",
-              "LocalizedString": "与钨丝交谈"
+              "Key": "152115FF406A7383575FE183995FA48B",
+              "SourceString": "<!>与钨丝交谈",
+              "LocalizedString": "<!>与钨丝交谈"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -565,12 +838,7 @@
         "BuffInfo": null,
         "TrackQuestConditionRange": null,
         "TrackConditionList": [],
-        "PreQuests": [
-          {
-            "PreQuestName": "S113000",
-            "ObjectiveID": "1"
-          }
-        ],
+        "PreQuests": [],
         "PreQuestConditionType": "EQuestConditionType::And",
         "NeedLevel": 0,
         "NeedYahahaID": "None",
@@ -631,9 +899,9 @@
         "QuestId": "S113002",
         "QuestName": {
           "Namespace": "",
-          "Key": "8DB67C7047E17775675E5E8E2F2A0E9D",
-          "SourceString": "信箱前对话",
-          "LocalizedString": "信箱前对话"
+          "Key": "55B7F4214FE5CC47EA183A9371DD966B",
+          "SourceString": "<!>信箱前对话",
+          "LocalizedString": "<!>信箱前对话"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 2.0,
@@ -668,9 +936,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "57F865B8452AECE921154F8A8F0294A9",
-              "SourceString": "出门找找",
-              "LocalizedString": "出门找找"
+              "Key": "AB88FF1B4FD428F6BCD8B497A723F284",
+              "SourceString": "<!>出门找找",
+              "LocalizedString": "<!>出门找找"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -682,9 +950,9 @@
             "TrackInfo": {
               "bForceTrackLocation": false,
               "TrackLocation": {
-                "X": -6038.0,
-                "Y": 8980.0,
-                "Z": -1024.0
+                "X": -3774.0,
+                "Y": 8061.9365,
+                "Z": -983.10864
               },
               "fRange": 0.0,
               "ShowCenter": false,
@@ -726,9 +994,9 @@
         "bForceHybridQuest": false,
         "PanelDescription": {
           "Namespace": "",
-          "Key": "C08948EB4E6817494C26C79552CA565B",
-          "SourceString": "找个信箱把信投了",
-          "LocalizedString": "找个信箱把信投了"
+          "Key": "07200D1B482DF1FDDDCBB28A5DD99644",
+          "SourceString": "<!>找个信箱把信投了",
+          "LocalizedString": "<!>找个信箱把信投了"
         },
         "UnlockTeleportID": "None",
         "BuffInfo": null,
@@ -800,9 +1068,9 @@
         "QuestId": "s113003",
         "QuestName": {
           "Namespace": "",
-          "Key": "A519EA044A5644F4985E198F59708579",
-          "SourceString": "和小林一起一起前往别墅",
-          "LocalizedString": "和小林一起一起前往别墅"
+          "Key": "E8C3AF7E40DD6640587C11B54DC90E32",
+          "SourceString": "<!>和小林一起一起前往别墅",
+          "LocalizedString": "<!>和小林一起一起前往别墅"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 3.0,
@@ -816,7 +1084,7 @@
         "bAllowPukalandCancelTracking": true,
         "ObjectivesInfo": [
           {
-            "ConvoyProtectTime": 22.0,
+            "ConvoyProtectTime": 40.0,
             "ConvoyLocation": {
               "X": 0.0,
               "Y": 0.0,
@@ -839,16 +1107,92 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "7FF6558246E88610B2E9FC8ED886BDC0",
-              "SourceString": "和小林一起前往别墅吧",
-              "LocalizedString": "和小林一起前往别墅吧"
+              "Key": "C65AF4E74D3A3A5740C658AAEEE42EDC",
+              "SourceString": "<!>和小林一起前往别墅吧",
+              "LocalizedString": "<!>和小林一起前往别墅吧"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
             },
             "NeedShowProgress": false,
             "bHideTrackIndicatorInFightState": true,
-            "IntroduceInfo": null,
+            "IntroduceInfo": {
+              "bNeedBeginIntroduce": true,
+              "BeginIntroduceArray": [
+                {
+                  "TableId": "/Game/Text/ST_SideQuest_Wusi3.ST_SideQuest_Wusi3",
+                  "Key": "ST141_NPC10309_001",
+                  "SourceString": "刚刚忘了说，我叫小林，你怎么称呼？",
+                  "LocalizedString": "刚刚忘了说，我叫小林，你怎么称呼？"
+                },
+                {
+                  "TableId": "/Game/Text/ST_SideQuest_Wusi3.ST_SideQuest_Wusi3",
+                  "Key": "ST141_Player_002",
+                  "SourceString": "鉴定师",
+                  "LocalizedString": "鉴定师"
+                },
+                {
+                  "TableId": "/Game/Text/ST_SideQuest_Wusi3.ST_SideQuest_Wusi3",
+                  "Key": "ST141_NPC10309_002",
+                  "SourceString": "嗯嗯！",
+                  "LocalizedString": "嗯嗯！"
+                },
+                {
+                  "TableId": "/Game/Text/ST_SideQuest_Wusi3.ST_SideQuest_Wusi3",
+                  "Key": "ST141_NPC10309_003",
+                  "SourceString": "路娜是我女朋友，我们是同学，她……和家里关系不太好，所以听到她说要回家给弟弟过生日，我还有点很惊讶，不过她和弟弟关系似乎还可以，我就没多想。",
+                  "LocalizedString": "路娜是我女朋友，我们是同学，她……和家里关系不太好，所以听到她说要回家给弟弟过生日，我还有点很惊讶，不过她和弟弟关系似乎还可以，我就没多想。"
+                },
+                {
+                  "TableId": "/Game/Text/ST_SideQuest_Wusi3.ST_SideQuest_Wusi3",
+                  "Key": "ST141_NPC10309_004",
+                  "SourceString": "可谁知道这一去就联系不上了，我连她家在哪里都不知道……",
+                  "LocalizedString": "可谁知道这一去就联系不上了，我连她家在哪里都不知道……"
+                },
+                {
+                  "TableId": "/Game/Text/ST_SideQuest_Wusi3.ST_SideQuest_Wusi3",
+                  "Key": "ST141_Player_003",
+                  "SourceString": "或许只是有事耽搁了。",
+                  "LocalizedString": "或许只是有事耽搁了。"
+                },
+                {
+                  "TableId": "/Game/Text/ST_SideQuest_Wusi3.ST_SideQuest_Wusi3",
+                  "Key": "ST141_NPC10309_005",
+                  "SourceString": "希望吧。",
+                  "LocalizedString": "希望吧。"
+                },
+                {
+                  "TableId": "/Game/Text/ST_SideQuest_Wusi3.ST_SideQuest_Wusi3",
+                  "Key": "ST141_NPC10309_006",
+                  "SourceString": "除了寻人启事，我在呗果上面也发了消息，很多人都在帮我转发，说不定很快就能找到线索……",
+                  "LocalizedString": "除了寻人启事，我在呗果上面也发了消息，很多人都在帮我转发，说不定很快就能找到线索……"
+                },
+                {
+                  "TableId": "/Game/Text/ST_SideQuest_Wusi3.ST_SideQuest_Wusi3",
+                  "Key": "ST141_Player_004",
+                  "SourceString": "怎么了？",
+                  "LocalizedString": "怎么了？"
+                },
+                {
+                  "TableId": "/Game/Text/ST_SideQuest_Wusi3.ST_SideQuest_Wusi3",
+                  "Key": "ST141_NPC10309_007",
+                  "SourceString": "山间别墅惨案，现场发现多名死者，生日宴会……",
+                  "LocalizedString": "山间别墅惨案，现场发现多名死者，生日宴会……"
+                },
+                {
+                  "TableId": "/Game/Text/ST_SideQuest_Wusi3.ST_SideQuest_Wusi3",
+                  "Key": "ST141_NPC10309_008",
+                  "SourceString": "不、不对！这不对！怎么会……怎么会这样！",
+                  "LocalizedString": "不、不对！这不对！怎么会……怎么会这样！"
+                },
+                {
+                  "TableId": "/Game/Text/ST_SideQuest_Wusi3.ST_SideQuest_Wusi3",
+                  "Key": "ST141_Player_005",
+                  "SourceString": "等等！",
+                  "LocalizedString": "等等！"
+                }
+              ]
+            },
             "bOnlyInClient": false,
             "TrackInfo": {
               "bForceTrackLocation": false,
@@ -968,9 +1312,9 @@
         "QuestId": "S113004",
         "QuestName": {
           "Namespace": "",
-          "Key": "8AE95F8F43AA8EC87D4BF6B57DB50839",
-          "SourceString": "追上小林",
-          "LocalizedString": "追上小林"
+          "Key": "9FE319A941CBEEC3BBC6A892DB91ACC6",
+          "SourceString": "<!>追上小林",
+          "LocalizedString": "<!>追上小林"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 4.0,
@@ -1002,9 +1346,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "C34F30A44B3BC7AC4268A6B6DA323EC5",
-              "SourceString": "快点追上小林",
-              "LocalizedString": "快点追上小林"
+              "Key": "B407E7064BB2FF96200518AB3642C5E5",
+              "SourceString": "<!>快点追上小林",
+              "LocalizedString": "<!>快点追上小林"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -1016,9 +1360,9 @@
             "TrackInfo": {
               "bForceTrackLocation": false,
               "TrackLocation": {
-                "X": -1259.0,
-                "Y": 21239.0,
-                "Z": -1600.0
+                "X": -20.0449,
+                "Y": 18720.104,
+                "Z": -732.8181
               },
               "fRange": 0.0,
               "ShowCenter": false,
@@ -1119,9 +1463,9 @@
         "QuestId": "s113005",
         "QuestName": {
           "Namespace": "",
-          "Key": "A5D6F35E41C58B5247716F8EADE6E13A",
-          "SourceString": "门口对话",
-          "LocalizedString": "门口对话"
+          "Key": "0DBC88D44E631DA0894C1B9917D242EF",
+          "SourceString": "<!>门口对话",
+          "LocalizedString": "<!>门口对话"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 5.0,
@@ -1156,9 +1500,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "55766D3B4CA066F7E525409746C3A62C",
-              "SourceString": "在门口和小林聊聊",
-              "LocalizedString": "在门口和小林聊聊"
+              "Key": "00C2964D47C633676F0D42A74EA2F8EB",
+              "SourceString": "<!>在门口和小林聊聊",
+              "LocalizedString": "<!>在门口和小林聊聊"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -1170,9 +1514,9 @@
             "TrackInfo": {
               "bForceTrackLocation": false,
               "TrackLocation": {
-                "X": -1043.0,
-                "Y": 21193.0,
-                "Z": -1590.0
+                "X": -20.0449,
+                "Y": 18720.104,
+                "Z": -732.8181
               },
               "fRange": 0.0,
               "ShowCenter": false,
@@ -1273,9 +1617,9 @@
         "QuestId": "s113006",
         "QuestName": {
           "Namespace": "",
-          "Key": "98B8FAD1450EA56DF1E5CA81CE66DEA9",
-          "SourceString": "门口至前庭",
-          "LocalizedString": "门口至前庭"
+          "Key": "D3180FDB4F7E09262B3181A5477A4E9F",
+          "SourceString": "<!>门口至前庭",
+          "LocalizedString": "<!>门口至前庭"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 6.0,
@@ -1289,7 +1633,7 @@
         "bAllowPukalandCancelTracking": true,
         "ObjectivesInfo": [
           {
-            "StorySequenceID": "q111070",
+            "StorySequenceID": "TempVedio",
             "bNeedPlaySequenceEnd": true,
             "bCanAddProgress": true,
             "bReloadReplay": false,
@@ -1420,13 +1764,13 @@
           "CultureInvariantString": null
         }
       },
-      "s113007": {
-        "QuestId": "s113007",
+      "S1130061": {
+        "QuestId": "S1130061",
         "QuestName": {
           "Namespace": "",
-          "Key": "4F608241490AD2B67CDF2B8DD18A9F63",
-          "SourceString": "房屋入户",
-          "LocalizedString": "房屋入户"
+          "Key": "1AE98B9E4BF2265CFCC473A90EA1CD4F",
+          "SourceString": "<!>房屋入户",
+          "LocalizedString": "<!>房屋入户"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 7.0,
@@ -1461,9 +1805,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "20D8D6B44B16A0DECA1E12A2F2388225",
-              "SourceString": "门开了，进去看看",
-              "LocalizedString": "门开了，进去看看"
+              "Key": "8B3319C74658F2C82ADEEC8A44B197CE",
+              "SourceString": "<!>门开了，进去看看",
+              "LocalizedString": "<!>门开了，进去看看"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -1475,9 +1819,9 @@
             "TrackInfo": {
               "bForceTrackLocation": false,
               "TrackLocation": {
-                "X": -39.0,
-                "Y": 266667.0,
-                "Z": -714.0
+                "X": -39.09325,
+                "Y": 26667.514,
+                "Z": -714.74243
               },
               "fRange": 0.0,
               "ShowCenter": false,
@@ -1546,6 +1890,163 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
+          "S113007"
+        ],
+        "bAutoNext": true,
+        "NeedSubmit": false,
+        "PatcherTag": "None",
+        "QuestSubmitDescription": {
+          "CultureInvariantString": null
+        },
+        "SubmitConsume": null,
+        "UIParamString": "",
+        "bFreezeSinPoint": false,
+        "bNeedTmporaryTrack": true,
+        "bForceTrack": false,
+        "bForceTrackExceptMain": false,
+        "NeedIgnoreFavorabilityNPCWhenTracking": false,
+        "bCanMainQuestChangeTrack": false,
+        "LikeabilityData": null,
+        "QuestAward": null,
+        "QuestTimeLock": null,
+        "QuestWeatherLock": null,
+        "ReloadLocation": null,
+        "TrialCharacterID": "None",
+        "ActivateYahahaID": "None",
+        "SubmitActivateYahahaIDs": [],
+        "AcceptActivateYahahaIDs": [],
+        "ActivateFogID": "None",
+        "bChangeTrackAnim": false,
+        "CustomTrackText": {
+          "CultureInvariantString": null
+        }
+      },
+      "s113007": {
+        "QuestId": "s113007",
+        "QuestName": {
+          "Namespace": "",
+          "Key": "241A9EE84BFD6B3A664276949A2D8148",
+          "SourceString": "<!>房屋入户",
+          "LocalizedString": "<!>房屋入户"
+        },
+        "ChapterID": "SU020_02",
+        "ChapterProgress": 7.0,
+        "DisplayMapName": "None",
+        "TrackMapName": "DLC_Lamp_Story3",
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0,
+        "bNeedCrossBox": false,
+        "bProgressNeedTrack": false,
+        "bAllowPukalandCancelTracking": true,
+        "ObjectivesInfo": [
+          {
+            "bMainQuestAutoSpeak": true,
+            "SpecialDialog": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "ObjectiveID": "1",
+            "ObjectiveTips": "",
+            "ObjectiveType": "EObjectiveType::EOT_TALK",
+            "Amount": 1,
+            "TargetType": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "MonsterTrackIcon": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "TargetTag": "None",
+            "Optional": false,
+            "Description": {
+              "Namespace": "",
+              "Key": "C24EBDB6412C4398B2B761ACD66B0F6E",
+              "SourceString": "<!>门开了，进去看看",
+              "LocalizedString": "<!>门开了，进去看看"
+            },
+            "CompletedDescription": {
+              "CultureInvariantString": null
+            },
+            "NeedShowProgress": false,
+            "bHideTrackIndicatorInFightState": true,
+            "IntroduceInfo": null,
+            "bOnlyInClient": false,
+            "TrackInfo": {
+              "bForceTrackLocation": false,
+              "TrackLocation": {
+                "X": -39.09325,
+                "Y": 26667.514,
+                "Z": -714.74243
+              },
+              "fRange": 0.0,
+              "ShowCenter": false,
+              "MulTrackLocationArray": [],
+              "TrackOffLocation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "TrackMapName": "DLC_Lamp_Story3",
+              "bNeedCrossBox": false,
+              "bTrackGoalEnable": true,
+              "bNeedPassParking": false,
+              "VehicleParkingArray": [],
+              "AzimuthIndicatorable": true,
+              "bShowNavigationPath": true
+            },
+            "CompleteTeleportID": "None",
+            "CompleteTeleport": null,
+            "CompleteCameraRotation": null,
+            "CompleteDistance": null,
+            "ShortcutJumpData": null
+          }
+        ],
+        "QuestType": "EQuestType::EQT_SIDE",
+        "bNeedRedpoint": false,
+        "bLoop": false,
+        "ObjectiveType": "EQuestProcessType::EQPT_SEQUENCE",
+        "bMainQuestAutoSpeak": true,
+        "bShowQuestAcceptTips": false,
+        "bShowQuestCompleteTip": false,
+        "HideOrShowMainFormWidgets": null,
+        "bHideQuestMark": false,
+        "bHideTrackMark": false,
+        "ShowAcceptMsg": false,
+        "ShowSubmitMsg": false,
+        "bNeedPlayAnimation": true,
+        "bUseSpecialQuestSettleUI": false,
+        "bForceHybridQuest": false,
+        "PanelDescription": {
+          "Namespace": "",
+          "Key": "4691EE214CEC90DF83C46C865CFB9E8C",
+          "SourceString": "门开了，进去探索一下",
+          "LocalizedString": "门开了，进去探索一下"
+        },
+        "UnlockTeleportID": "None",
+        "BuffInfo": null,
+        "TrackQuestConditionRange": null,
+        "TrackConditionList": [],
+        "PreQuests": [
+          {
+            "PreQuestName": "s1130061",
+            "ObjectiveID": "1"
+          }
+        ],
+        "PreQuestConditionType": "EQuestConditionType::And",
+        "NeedLevel": 0,
+        "NeedYahahaID": "None",
+        "NeedVisionID": "None",
+        "NeedTycoonLevel": 0,
+        "AcceptQuestConditionRange": null,
+        "NeedConditionType": "EQuestConditionType::And",
+        "bNotSatisfyCanNotAccept": false,
+        "SatisfyData": null,
+        "LimitMapName": "None",
+        "QuestResetTime": null,
+        "FailedData": null,
+        "NextQuests": [
           "S113008"
         ],
         "bAutoNext": true,
@@ -1581,9 +2082,9 @@
         "QuestId": "S113008",
         "QuestName": {
           "Namespace": "",
-          "Key": "E88BFC184D8E67DF51FD9BBA4F6A7B00",
-          "SourceString": "获得合照",
-          "LocalizedString": "获得合照"
+          "Key": "D80424E44F0F286EBD809794459FF4E8",
+          "SourceString": "<!>获得合照",
+          "LocalizedString": "<!>获得合照"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 8.0,
@@ -1618,9 +2119,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "E705E528491DC80566CA1B8C7E401595",
-              "SourceString": "去找小林看看他发现了什么",
-              "LocalizedString": "去找小林看看他发现了什么"
+              "Key": "A8B44C974CE1DB0C8F915088F9B79E4A",
+              "SourceString": "<!>去找小林看看他发现了什么",
+              "LocalizedString": "<!>去找小林看看他发现了什么"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -1632,9 +2133,9 @@
             "TrackInfo": {
               "bForceTrackLocation": false,
               "TrackLocation": {
-                "X": -6.3,
-                "Y": 27439.0,
-                "Z": -714.0
+                "X": -6.334699,
+                "Y": 27438.932,
+                "Z": -700.00104
               },
               "fRange": 0.0,
               "ShowCenter": false,
@@ -1738,9 +2239,9 @@
         "QuestId": "s113009",
         "QuestName": {
           "Namespace": "",
-          "Key": "37A7AC4B4F01E8DAC5A40F9BA06FA3C6",
-          "SourceString": "宴会厅对话",
-          "LocalizedString": "宴会厅对话"
+          "Key": "66A901A24B93250B66012C9E98EC451E",
+          "SourceString": "<!>宴会厅对话",
+          "LocalizedString": "<!>宴会厅对话"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 9.0,
@@ -1764,7 +2265,7 @@
             "ObjectiveType": "EObjectiveType::EOT_TALK",
             "Amount": 1,
             "TargetType": {
-              "AssetPathName": "",
+              "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_Sub/NPC_Sub_103/NPC_10310/BP_NPC_10310.BP_NPC_10310_C",
               "SubPathString": ""
             },
             "MonsterTrackIcon": {
@@ -1775,9 +2276,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "2D2F284F4EBA35C09AE41D8EE21A24CB",
-              "SourceString": "向内探索",
-              "LocalizedString": "向内探索"
+              "Key": "EF5AE2E84359AA98D7F1EE93F8DF62F3",
+              "SourceString": "<!>和小林一起向内探索",
+              "LocalizedString": "<!>和小林一起向内探索"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -1789,9 +2290,9 @@
             "TrackInfo": {
               "bForceTrackLocation": false,
               "TrackLocation": {
-                "X": 24.0,
-                "Y": 28110.0,
-                "Z": -780.0
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
               },
               "fRange": 0.0,
               "ShowCenter": false,
@@ -1801,7 +2302,7 @@
                 "Y": 0.0,
                 "Z": 0.0
               },
-              "TrackMapName": "DLC_Lamp_Story3",
+              "TrackMapName": "",
               "bNeedCrossBox": false,
               "bTrackGoalEnable": true,
               "bNeedPassParking": false,
@@ -1895,9 +2396,9 @@
         "QuestId": "s113010",
         "QuestName": {
           "Namespace": "",
-          "Key": "23CA286B42C2EE5F14C0CFAA2F25ACF5",
-          "SourceString": "第一轮自由探索",
-          "LocalizedString": "第一轮自由探索"
+          "Key": "C52115EF4739166BCDB395B00A9B4763",
+          "SourceString": "<!>第一轮自由探索",
+          "LocalizedString": "<!>第一轮自由探索"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 10.0,
@@ -1916,7 +2417,7 @@
               "AssetPathName": "",
               "SubPathString": ""
             },
-            "ObjectiveID": "1",
+            "ObjectiveID": "5",
             "ObjectiveTips": "",
             "ObjectiveType": "EObjectiveType::EOT_TALK",
             "Amount": 1,
@@ -1932,30 +2433,191 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "6ABECDD34A6F39AE01146D91FB695D5F",
-              "SourceString": "四处找找线索",
-              "LocalizedString": "四处找找线索"
+              "Key": "F343078D44DC0593994B52B60F1C5AC7",
+              "SourceString": "<!>第一轮自由探索",
+              "LocalizedString": "<!>第一轮自由探索"
             },
             "CompletedDescription": {
-              "Namespace": "",
-              "Key": "42A749C54451FBA06C25D88DB91B561D",
-              "SourceString": "线索集齐了，在笔记本里总结一下吧",
-              "LocalizedString": "线索集齐了，在笔记本里总结一下吧"
+              "CultureInvariantString": null
             },
             "NeedShowProgress": false,
             "bHideTrackIndicatorInFightState": true,
-            "IntroduceInfo": {
-              "bNeedBeginIntroduce": true,
-              "BeginIntroduceArray": [
-                {
-                  "Namespace": "",
-                  "Key": "4083B6414E5EA1DB6BEA7CA8F23867CE",
-                  "SourceString": "找找看吧，有没有别的可以调查的线索",
-                  "LocalizedString": "找找看吧，有没有别的可以调查的线索"
-                }
-              ]
+            "IntroduceInfo": null,
+            "bOnlyInClient": false,
+            "TrackInfo": null,
+            "CompleteTeleportID": "None",
+            "CompleteTeleport": null,
+            "CompleteCameraRotation": null,
+            "CompleteDistance": null,
+            "ShortcutJumpData": null
+          }
+        ],
+        "QuestType": "EQuestType::EQT_SIDE",
+        "bNeedRedpoint": false,
+        "bLoop": false,
+        "ObjectiveType": "EQuestProcessType::EQPT_SEQUENCE",
+        "bMainQuestAutoSpeak": true,
+        "bShowQuestAcceptTips": false,
+        "bShowQuestCompleteTip": false,
+        "HideOrShowMainFormWidgets": null,
+        "bHideQuestMark": false,
+        "bHideTrackMark": false,
+        "ShowAcceptMsg": false,
+        "ShowSubmitMsg": false,
+        "bNeedPlayAnimation": true,
+        "bUseSpecialQuestSettleUI": false,
+        "bForceHybridQuest": false,
+        "PanelDescription": {
+          "CultureInvariantString": null
+        },
+        "UnlockTeleportID": "None",
+        "BuffInfo": null,
+        "TrackQuestConditionRange": null,
+        "TrackConditionList": [],
+        "PreQuests": [
+          {
+            "PreQuestName": "s113009",
+            "ObjectiveID": "1"
+          }
+        ],
+        "PreQuestConditionType": "EQuestConditionType::And",
+        "NeedLevel": 0,
+        "NeedYahahaID": "None",
+        "NeedVisionID": "None",
+        "NeedTycoonLevel": 0,
+        "AcceptQuestConditionRange": null,
+        "NeedConditionType": "EQuestConditionType::And",
+        "bNotSatisfyCanNotAccept": false,
+        "SatisfyData": null,
+        "LimitMapName": "None",
+        "QuestResetTime": null,
+        "FailedData": null,
+        "NextQuests": [
+          "s113011"
+        ],
+        "bAutoNext": true,
+        "NeedSubmit": false,
+        "PatcherTag": "None",
+        "QuestSubmitDescription": {
+          "CultureInvariantString": null
+        },
+        "SubmitConsume": null,
+        "UIParamString": "",
+        "bFreezeSinPoint": false,
+        "bNeedTmporaryTrack": true,
+        "bForceTrack": false,
+        "bForceTrackExceptMain": false,
+        "NeedIgnoreFavorabilityNPCWhenTracking": false,
+        "bCanMainQuestChangeTrack": false,
+        "LikeabilityData": null,
+        "QuestAward": null,
+        "QuestTimeLock": null,
+        "QuestWeatherLock": null,
+        "ReloadLocation": null,
+        "TrialCharacterID": "None",
+        "ActivateYahahaID": "None",
+        "SubmitActivateYahahaIDs": [],
+        "AcceptActivateYahahaIDs": [],
+        "ActivateFogID": "None",
+        "bChangeTrackAnim": false,
+        "CustomTrackText": {
+          "CultureInvariantString": null
+        }
+      },
+      "S1130101": {
+        "QuestId": "S1130101",
+        "QuestName": {
+          "Namespace": "",
+          "Key": "A54D59254E9EC224903F8FB80786A5EE",
+          "SourceString": "<!>第一轮自由探索",
+          "LocalizedString": "<!>第一轮自由探索"
+        },
+        "ChapterID": "SU020_02",
+        "ChapterProgress": 10.0,
+        "DisplayMapName": "None",
+        "TrackMapName": "DLC_Lamp_Story3",
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0,
+        "bNeedCrossBox": false,
+        "bProgressNeedTrack": false,
+        "bAllowPukalandCancelTracking": true,
+        "ObjectivesInfo": [
+          {
+            "ConvoyProtectTime": 240.0,
+            "ConvoyLocation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
             },
-            "bOnlyInClient": true,
+            "bBindOnTracking": true,
+            "ObjectiveID": "1",
+            "ObjectiveTips": "",
+            "ObjectiveType": "EObjectiveType::EOT_CONVOY",
+            "Amount": 1,
+            "TargetType": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "MonsterTrackIcon": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "TargetTag": "None",
+            "Optional": true,
+            "Description": {
+              "Namespace": "",
+              "Key": "7ABD2BDB478F98BE2FE7648E5B07D9EF",
+              "SourceString": "<!>第一轮自由探索",
+              "LocalizedString": "<!>第一轮自由探索"
+            },
+            "CompletedDescription": {
+              "CultureInvariantString": null
+            },
+            "NeedShowProgress": false,
+            "bHideTrackIndicatorInFightState": true,
+            "IntroduceInfo": null,
+            "bOnlyInClient": false,
+            "TrackInfo": null,
+            "CompleteTeleportID": "None",
+            "CompleteTeleport": null,
+            "CompleteCameraRotation": null,
+            "CompleteDistance": null,
+            "ShortcutJumpData": null
+          },
+          {
+            "bMainQuestAutoSpeak": true,
+            "SpecialDialog": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "ObjectiveID": "2",
+            "ObjectiveTips": "",
+            "ObjectiveType": "EObjectiveType::EOT_TALK",
+            "Amount": 5,
+            "TargetType": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "MonsterTrackIcon": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "TargetTag": "None",
+            "Optional": true,
+            "Description": {
+              "Namespace": "",
+              "Key": "A87D80A947A100F06E27C9B25651DD6D",
+              "SourceString": "第一轮自由探索",
+              "LocalizedString": "第一轮自由探索"
+            },
+            "CompletedDescription": {
+              "CultureInvariantString": null
+            },
+            "NeedShowProgress": false,
+            "bHideTrackIndicatorInFightState": true,
+            "IntroduceInfo": null,
+            "bOnlyInClient": false,
             "TrackInfo": null,
             "CompleteTeleportID": "None",
             "CompleteTeleport": null,
@@ -2040,12 +2702,12 @@
         "QuestId": "s113011",
         "QuestName": {
           "Namespace": "",
-          "Key": "F14FA0A742C806B0450AB5A34E15B7EC",
-          "SourceString": "一轮复盘",
-          "LocalizedString": "一轮复盘"
+          "Key": "A5AFF6B54FE20A6A1A712BAAFAF5E014",
+          "SourceString": "<!>一轮复盘",
+          "LocalizedString": "<!>一轮复盘"
         },
         "ChapterID": "SU020_02",
-        "ChapterProgress": 13.0,
+        "ChapterProgress": 11.0,
         "DisplayMapName": "None",
         "TrackMapName": "DLC_Lamp_Story3",
         "BelongsGameplayAreaID": "None",
@@ -2056,14 +2718,10 @@
         "bAllowPukalandCancelTracking": true,
         "ObjectivesInfo": [
           {
-            "bMainQuestAutoSpeak": true,
-            "SpecialDialog": {
-              "AssetPathName": "",
-              "SubPathString": ""
-            },
+            "LoopId": "Loop1",
             "ObjectiveID": "1",
             "ObjectiveTips": "",
-            "ObjectiveType": "EObjectiveType::EOT_TALK",
+            "ObjectiveType": "EObjectiveType::EOT_MUSEUM_DETECTIVE_SETTLE",
             "Amount": 1,
             "TargetType": {
               "AssetPathName": "",
@@ -2077,9 +2735,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "DECAEED3445ABA53BBEA03AECCA99F2F",
-              "SourceString": "复盘一下",
-              "LocalizedString": "复盘一下"
+              "Key": "45CBCBCD4F49CDD5F2769785E4EC3CC2",
+              "SourceString": "<!>提交收集到的线索",
+              "LocalizedString": "<!>提交收集到的线索"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -2090,7 +2748,25 @@
             "bOnlyInClient": false,
             "TrackInfo": null,
             "CompleteTeleportID": "None",
-            "CompleteTeleport": null,
+            "CompleteTeleport": {
+              "CompletedTeleportPosition": {
+                "X": -16.0,
+                "Y": 27770.0,
+                "Z": -780.0
+              },
+              "CompletedRotation": {
+                "Pitch": 0.0,
+                "Yaw": 0.0,
+                "Roll": 0.0
+              },
+              "LoadingUIType": "ETransferLoadingUIType::ForceTransfer_FadeOut",
+              "CameraRotation": {
+                "Pitch": 0.0,
+                "Yaw": 0.0,
+                "Roll": 0.0
+              },
+              "bKeepPlayerRotation": true
+            },
             "CompleteCameraRotation": null,
             "CompleteDistance": null,
             "ShortcutJumpData": null
@@ -2137,7 +2813,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s113012"
+          "s1130111"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -2168,16 +2844,16 @@
           "CultureInvariantString": null
         }
       },
-      "s113012": {
-        "QuestId": "s113012",
+      "s1130111": {
+        "QuestId": "s1130111",
         "QuestName": {
           "Namespace": "",
-          "Key": "CE4531F44953B9145C69E686D8571213",
-          "SourceString": "第二轮自由探索",
-          "LocalizedString": "第二轮自由探索"
+          "Key": "B4527E9C450E3C14801F998963AA2B47",
+          "SourceString": "<!>一轮后对话",
+          "LocalizedString": "<!>一轮后对话"
         },
         "ChapterID": "SU020_02",
-        "ChapterProgress": 14.0,
+        "ChapterProgress": 12.0,
         "DisplayMapName": "None",
         "TrackMapName": "DLC_Lamp_Story3",
         "BelongsGameplayAreaID": "None",
@@ -2208,10 +2884,7 @@
             "TargetTag": "None",
             "Optional": false,
             "Description": {
-              "Namespace": "",
-              "Key": "8A70EA224367BCA888139ABFD6F5E8F0",
-              "SourceString": "四处找找遗漏的线索（二轮",
-              "LocalizedString": "四处找找遗漏的线索（二轮"
+              "CultureInvariantString": null
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -2269,6 +2942,138 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
+          "S113012"
+        ],
+        "bAutoNext": true,
+        "NeedSubmit": false,
+        "PatcherTag": "None",
+        "QuestSubmitDescription": {
+          "CultureInvariantString": null
+        },
+        "SubmitConsume": null,
+        "UIParamString": "",
+        "bFreezeSinPoint": false,
+        "bNeedTmporaryTrack": true,
+        "bForceTrack": false,
+        "bForceTrackExceptMain": false,
+        "NeedIgnoreFavorabilityNPCWhenTracking": false,
+        "bCanMainQuestChangeTrack": false,
+        "LikeabilityData": null,
+        "QuestAward": null,
+        "QuestTimeLock": null,
+        "QuestWeatherLock": null,
+        "ReloadLocation": null,
+        "TrialCharacterID": "None",
+        "ActivateYahahaID": "None",
+        "SubmitActivateYahahaIDs": [],
+        "AcceptActivateYahahaIDs": [],
+        "ActivateFogID": "None",
+        "bChangeTrackAnim": false,
+        "CustomTrackText": {
+          "CultureInvariantString": null
+        }
+      },
+      "S113012": {
+        "QuestId": "S113012",
+        "QuestName": {
+          "Namespace": "",
+          "Key": "77381B5C4CE1CA7D9D88C089A277C2A8",
+          "SourceString": "<!>第二轮自由探索",
+          "LocalizedString": "<!>第二轮自由探索"
+        },
+        "ChapterID": "SU020_02",
+        "ChapterProgress": 13.0,
+        "DisplayMapName": "None",
+        "TrackMapName": "DLC_Lamp_Story3",
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0,
+        "bNeedCrossBox": false,
+        "bProgressNeedTrack": false,
+        "bAllowPukalandCancelTracking": true,
+        "ObjectivesInfo": [
+          {
+            "bMainQuestAutoSpeak": true,
+            "SpecialDialog": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "ObjectiveID": "1",
+            "ObjectiveTips": "",
+            "ObjectiveType": "EObjectiveType::EOT_TALK",
+            "Amount": 1,
+            "TargetType": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "MonsterTrackIcon": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "TargetTag": "None",
+            "Optional": false,
+            "Description": {
+              "Namespace": "",
+              "Key": "9EED5C434233669229416CBD125B13FE",
+              "SourceString": "<!>第二轮自由探索",
+              "LocalizedString": "<!>第二轮自由探索"
+            },
+            "CompletedDescription": {
+              "CultureInvariantString": null
+            },
+            "NeedShowProgress": false,
+            "bHideTrackIndicatorInFightState": true,
+            "IntroduceInfo": null,
+            "bOnlyInClient": false,
+            "TrackInfo": null,
+            "CompleteTeleportID": "None",
+            "CompleteTeleport": null,
+            "CompleteCameraRotation": null,
+            "CompleteDistance": null,
+            "ShortcutJumpData": null
+          }
+        ],
+        "QuestType": "EQuestType::EQT_SIDE",
+        "bNeedRedpoint": false,
+        "bLoop": false,
+        "ObjectiveType": "EQuestProcessType::EQPT_SEQUENCE",
+        "bMainQuestAutoSpeak": true,
+        "bShowQuestAcceptTips": false,
+        "bShowQuestCompleteTip": false,
+        "HideOrShowMainFormWidgets": null,
+        "bHideQuestMark": false,
+        "bHideTrackMark": false,
+        "ShowAcceptMsg": false,
+        "ShowSubmitMsg": false,
+        "bNeedPlayAnimation": true,
+        "bUseSpecialQuestSettleUI": false,
+        "bForceHybridQuest": false,
+        "PanelDescription": {
+          "CultureInvariantString": null
+        },
+        "UnlockTeleportID": "None",
+        "BuffInfo": null,
+        "TrackQuestConditionRange": null,
+        "TrackConditionList": [],
+        "PreQuests": [
+          {
+            "PreQuestName": "s1130111",
+            "ObjectiveID": "1"
+          }
+        ],
+        "PreQuestConditionType": "EQuestConditionType::And",
+        "NeedLevel": 0,
+        "NeedYahahaID": "None",
+        "NeedVisionID": "None",
+        "NeedTycoonLevel": 0,
+        "AcceptQuestConditionRange": null,
+        "NeedConditionType": "EQuestConditionType::And",
+        "bNotSatisfyCanNotAccept": false,
+        "SatisfyData": null,
+        "LimitMapName": "None",
+        "QuestResetTime": null,
+        "FailedData": null,
+        "NextQuests": [
           "s1130121"
         ],
         "bAutoNext": true,
@@ -2304,12 +3109,12 @@
         "QuestId": "s1130121",
         "QuestName": {
           "Namespace": "",
-          "Key": "6598F03A4545BB75C26157A8354EC21D",
-          "SourceString": "二轮复盘",
-          "LocalizedString": "二轮复盘"
+          "Key": "262F88094D1D182A09FB13B3AD44282F",
+          "SourceString": "<!>二轮复盘",
+          "LocalizedString": "<!>二轮复盘"
         },
         "ChapterID": "SU020_02",
-        "ChapterProgress": 15.0,
+        "ChapterProgress": 14.0,
         "DisplayMapName": "None",
         "TrackMapName": "DLC_Lamp_Story3",
         "BelongsGameplayAreaID": "None",
@@ -2318,7 +3123,44 @@
         "bNeedCrossBox": false,
         "bProgressNeedTrack": false,
         "bAllowPukalandCancelTracking": true,
-        "ObjectivesInfo": [],
+        "ObjectivesInfo": [
+          {
+            "LoopId": "Loop2",
+            "ObjectiveID": "1",
+            "ObjectiveTips": "",
+            "ObjectiveType": "EObjectiveType::EOT_MUSEUM_DETECTIVE_SETTLE",
+            "Amount": 1,
+            "TargetType": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "MonsterTrackIcon": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "TargetTag": "None",
+            "Optional": false,
+            "Description": {
+              "Namespace": "",
+              "Key": "F481B9104F9A155A145524B857A50EF7",
+              "SourceString": "<!>提交收集到的线索（二轮",
+              "LocalizedString": "<!>提交收集到的线索（二轮"
+            },
+            "CompletedDescription": {
+              "CultureInvariantString": null
+            },
+            "NeedShowProgress": false,
+            "bHideTrackIndicatorInFightState": true,
+            "IntroduceInfo": null,
+            "bOnlyInClient": false,
+            "TrackInfo": null,
+            "CompleteTeleportID": "None",
+            "CompleteTeleport": null,
+            "CompleteCameraRotation": null,
+            "CompleteDistance": null,
+            "ShortcutJumpData": null
+          }
+        ],
         "QuestType": "EQuestType::EQT_SIDE",
         "bNeedRedpoint": false,
         "bLoop": false,
@@ -2343,7 +3185,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s113012",
+            "PreQuestName": "S113012",
             "ObjectiveID": "1"
           }
         ],
@@ -2395,12 +3237,12 @@
         "QuestId": "S113013",
         "QuestName": {
           "Namespace": "",
-          "Key": "09F467504E35BEAFD81B5CAACDE7197F",
-          "SourceString": "二轮seq",
-          "LocalizedString": "二轮seq"
+          "Key": "E5A30B0143279CE8A4D935870BB7CFA5",
+          "SourceString": "<!>二轮seq",
+          "LocalizedString": "<!>二轮seq"
         },
         "ChapterID": "SU020_02",
-        "ChapterProgress": 16.0,
+        "ChapterProgress": 15.0,
         "DisplayMapName": "None",
         "TrackMapName": "DLC_Lamp_Story3",
         "BelongsGameplayAreaID": "None",
@@ -2411,7 +3253,7 @@
         "bAllowPukalandCancelTracking": true,
         "ObjectivesInfo": [
           {
-            "StorySequenceID": "q111070",
+            "StorySequenceID": "TempVedio",
             "bNeedPlaySequenceEnd": true,
             "bCanAddProgress": true,
             "bReloadReplay": false,
@@ -2445,9 +3287,9 @@
             "CompleteTeleportID": "None",
             "CompleteTeleport": {
               "CompletedTeleportPosition": {
-                "X": -2312.0,
-                "Y": 22582.0,
-                "Z": -1600.0
+                "X": -16.0,
+                "Y": 27770.0,
+                "Z": -780.0
               },
               "CompletedRotation": {
                 "Pitch": -6.0,
@@ -2543,12 +3385,12 @@
         "QuestId": "s113014",
         "QuestName": {
           "Namespace": "",
-          "Key": "8F4784CA427C7DE0196EED9480D211A0",
-          "SourceString": "前往楼梯间",
-          "LocalizedString": "前往楼梯间"
+          "Key": "CD478E5748AAE7BB95E7B589A8C9D2BB",
+          "SourceString": "<!>前往楼梯间",
+          "LocalizedString": "<!>前往楼梯间"
         },
         "ChapterID": "SU020_02",
-        "ChapterProgress": 17.0,
+        "ChapterProgress": 16.0,
         "DisplayMapName": "None",
         "TrackMapName": "DLC_Lamp_Story3",
         "BelongsGameplayAreaID": "None",
@@ -2559,14 +3401,11 @@
         "bAllowPukalandCancelTracking": true,
         "ObjectivesInfo": [
           {
-            "bMainQuestAutoSpeak": true,
-            "SpecialDialog": {
-              "AssetPathName": "",
-              "SubPathString": ""
-            },
+            "NeedArriveMapName": "",
+            "bNeedTrack": true,
             "ObjectiveID": "1",
             "ObjectiveTips": "",
-            "ObjectiveType": "EObjectiveType::EOT_TALK",
+            "ObjectiveType": "EObjectiveType::EOT_ARRIVE_AREA",
             "Amount": 1,
             "TargetType": {
               "AssetPathName": "",
@@ -2580,9 +3419,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "22F671014D73CC73EF85EF9465791DA7",
-              "SourceString": "前往楼梯间",
-              "LocalizedString": "前往楼梯间"
+              "Key": "FF6F22944748581D9246B1A063B9366B",
+              "SourceString": "<!>根据提示前往楼梯间",
+              "LocalizedString": "<!>根据提示前往楼梯间"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -2675,12 +3514,12 @@
         "QuestId": "S113015",
         "QuestName": {
           "Namespace": "",
-          "Key": "F4BF8F554476AF405AD158A8334BCCB1",
-          "SourceString": "交互机关",
-          "LocalizedString": "交互机关"
+          "Key": "69CE25B2460144C0D373AF8E0A11F903",
+          "SourceString": "<!>交互机关",
+          "LocalizedString": "<!>交互机关"
         },
         "ChapterID": "SU020_02",
-        "ChapterProgress": 18.0,
+        "ChapterProgress": 17.0,
         "DisplayMapName": "None",
         "TrackMapName": "DLC_Lamp_Story3",
         "BelongsGameplayAreaID": "None",
@@ -2712,9 +3551,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "38EF29A54F90BAEAC909CBA8B6715379",
-              "SourceString": "启动机关",
-              "LocalizedString": "启动机关"
+              "Key": "F40465224C2ED2291C55BC900B37049F",
+              "SourceString": "<!>寻找并启动机关",
+              "LocalizedString": "<!>寻找并启动机关"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -2807,12 +3646,12 @@
         "QuestId": "s113016",
         "QuestName": {
           "Namespace": "",
-          "Key": "D84F52814E078FE601E242874A50AD68",
-          "SourceString": "探索隐藏楼梯",
-          "LocalizedString": "探索隐藏楼梯"
+          "Key": "46DBC2394CFD2F423EBFF987CD00CACD",
+          "SourceString": "<!>探索隐藏楼梯",
+          "LocalizedString": "<!>探索隐藏楼梯"
         },
         "ChapterID": "SU020_02",
-        "ChapterProgress": 19.0,
+        "ChapterProgress": 18.0,
         "DisplayMapName": "None",
         "TrackMapName": "DLC_Lamp_Story3",
         "BelongsGameplayAreaID": "None",
@@ -2841,9 +3680,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "A38FCA004B18682A8659739521B12B4F",
-              "SourceString": "探索一下楼梯",
-              "LocalizedString": "探索一下楼梯"
+              "Key": "62E7EFD040DDB5CE414B6B9744B5874C",
+              "SourceString": "<!>探索一下隐藏楼梯",
+              "LocalizedString": "<!>探索一下隐藏楼梯"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -2876,7 +3715,25 @@
               "bShowNavigationPath": true
             },
             "CompleteTeleportID": "None",
-            "CompleteTeleport": null,
+            "CompleteTeleport": {
+              "CompletedTeleportPosition": {
+                "X": -2086.0,
+                "Y": 12098.0,
+                "Z": -38697.0
+              },
+              "CompletedRotation": {
+                "Pitch": 0.0,
+                "Yaw": 0.0,
+                "Roll": 0.0
+              },
+              "LoadingUIType": "ETransferLoadingUIType::AutoWaitLoading_FadeOut",
+              "CameraRotation": {
+                "Pitch": 0.0,
+                "Yaw": 0.0,
+                "Roll": 0.0
+              },
+              "bKeepPlayerRotation": true
+            },
             "CompleteCameraRotation": null,
             "CompleteDistance": null,
             "ShortcutJumpData": null
@@ -2958,12 +3815,12 @@
         "QuestId": "s113017",
         "QuestName": {
           "Namespace": "",
-          "Key": "57917E1F4E3EDBEBFC98C3B4B926C7E4",
-          "SourceString": "黑幕动画",
-          "LocalizedString": "黑幕动画"
+          "Key": "9E68445B46B09D833B69FDA509F2CB43",
+          "SourceString": "<!>黑幕动画",
+          "LocalizedString": "<!>黑幕动画"
         },
         "ChapterID": "SU020_02",
-        "ChapterProgress": 20.0,
+        "ChapterProgress": 19.0,
         "DisplayMapName": "None",
         "TrackMapName": "DLC_Lamp_Story3",
         "BelongsGameplayAreaID": "None",
@@ -3006,25 +3863,7 @@
             "bOnlyInClient": false,
             "TrackInfo": null,
             "CompleteTeleportID": "None",
-            "CompleteTeleport": {
-              "CompletedTeleportPosition": {
-                "X": -5232.0,
-                "Y": 21113.0,
-                "Z": -1300.0
-              },
-              "CompletedRotation": {
-                "Pitch": -0.44,
-                "Yaw": 95.0,
-                "Roll": 0.0
-              },
-              "LoadingUIType": "ETransferLoadingUIType::AutoWaitLoading_FadeOut",
-              "CameraRotation": {
-                "Pitch": 0.0,
-                "Yaw": 0.0,
-                "Roll": 0.0
-              },
-              "bKeepPlayerRotation": true
-            },
+            "CompleteTeleport": null,
             "CompleteCameraRotation": null,
             "CompleteDistance": null,
             "ShortcutJumpData": null
@@ -3102,13 +3941,161 @@
           "CultureInvariantString": null
         }
       },
+      "S1130171": {
+        "QuestId": "S1130171",
+        "QuestName": {
+          "Namespace": "",
+          "Key": "4BDB6ED946D23FDCCC680EB9C93629B6",
+          "SourceString": "<!>记忆宫殿转场seq",
+          "LocalizedString": "<!>记忆宫殿转场seq"
+        },
+        "ChapterID": "SU020_02",
+        "ChapterProgress": 20.0,
+        "DisplayMapName": "None",
+        "TrackMapName": "DLC_Lamp_Story3",
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0,
+        "bNeedCrossBox": false,
+        "bProgressNeedTrack": false,
+        "bAllowPukalandCancelTracking": true,
+        "ObjectivesInfo": [
+          {
+            "StorySequenceID": "TempVedio",
+            "bNeedPlaySequenceEnd": true,
+            "bCanAddProgress": true,
+            "bReloadReplay": false,
+            "bNeedInTargetMap": false,
+            "TargetMap": "",
+            "ObjectiveID": "None",
+            "ObjectiveTips": "",
+            "ObjectiveType": "EObjectiveType::EOT_SEQUENCE",
+            "Amount": 1,
+            "TargetType": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "MonsterTrackIcon": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "TargetTag": "None",
+            "Optional": false,
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "CompletedDescription": {
+              "CultureInvariantString": null
+            },
+            "NeedShowProgress": false,
+            "bHideTrackIndicatorInFightState": true,
+            "IntroduceInfo": null,
+            "bOnlyInClient": false,
+            "TrackInfo": null,
+            "CompleteTeleportID": "None",
+            "CompleteTeleport": {
+              "CompletedTeleportPosition": {
+                "X": -2086.0,
+                "Y": 12098.0,
+                "Z": -14498.0
+              },
+              "CompletedRotation": {
+                "Pitch": 0.0,
+                "Yaw": 0.0,
+                "Roll": 0.0
+              },
+              "LoadingUIType": "ETransferLoadingUIType::AutoWaitLoading_FadeOut",
+              "CameraRotation": {
+                "Pitch": 0.0,
+                "Yaw": 0.0,
+                "Roll": 0.0
+              },
+              "bKeepPlayerRotation": true
+            },
+            "CompleteCameraRotation": null,
+            "CompleteDistance": null,
+            "ShortcutJumpData": null
+          }
+        ],
+        "QuestType": "EQuestType::EQT_SIDE",
+        "bNeedRedpoint": false,
+        "bLoop": false,
+        "ObjectiveType": "EQuestProcessType::EQPT_SEQUENCE",
+        "bMainQuestAutoSpeak": true,
+        "bShowQuestAcceptTips": false,
+        "bShowQuestCompleteTip": false,
+        "HideOrShowMainFormWidgets": null,
+        "bHideQuestMark": false,
+        "bHideTrackMark": false,
+        "ShowAcceptMsg": false,
+        "ShowSubmitMsg": false,
+        "bNeedPlayAnimation": true,
+        "bUseSpecialQuestSettleUI": false,
+        "bForceHybridQuest": false,
+        "PanelDescription": {
+          "CultureInvariantString": null
+        },
+        "UnlockTeleportID": "None",
+        "BuffInfo": null,
+        "TrackQuestConditionRange": null,
+        "TrackConditionList": [],
+        "PreQuests": [
+          {
+            "PreQuestName": "S1130171",
+            "ObjectiveID": "1"
+          }
+        ],
+        "PreQuestConditionType": "EQuestConditionType::And",
+        "NeedLevel": 0,
+        "NeedYahahaID": "None",
+        "NeedVisionID": "None",
+        "NeedTycoonLevel": 0,
+        "AcceptQuestConditionRange": null,
+        "NeedConditionType": "EQuestConditionType::And",
+        "bNotSatisfyCanNotAccept": false,
+        "SatisfyData": null,
+        "LimitMapName": "None",
+        "QuestResetTime": null,
+        "FailedData": null,
+        "NextQuests": [
+          "s113018"
+        ],
+        "bAutoNext": true,
+        "NeedSubmit": false,
+        "PatcherTag": "None",
+        "QuestSubmitDescription": {
+          "CultureInvariantString": null
+        },
+        "SubmitConsume": null,
+        "UIParamString": "",
+        "bFreezeSinPoint": false,
+        "bNeedTmporaryTrack": true,
+        "bForceTrack": false,
+        "bForceTrackExceptMain": false,
+        "NeedIgnoreFavorabilityNPCWhenTracking": false,
+        "bCanMainQuestChangeTrack": false,
+        "LikeabilityData": null,
+        "QuestAward": null,
+        "QuestTimeLock": null,
+        "QuestWeatherLock": null,
+        "ReloadLocation": null,
+        "TrialCharacterID": "None",
+        "ActivateYahahaID": "None",
+        "SubmitActivateYahahaIDs": [],
+        "AcceptActivateYahahaIDs": [],
+        "ActivateFogID": "None",
+        "bChangeTrackAnim": false,
+        "CustomTrackText": {
+          "CultureInvariantString": null
+        }
+      },
       "s113018": {
         "QuestId": "s113018",
         "QuestName": {
           "Namespace": "",
-          "Key": "AAB4E2674FCD66DBD93E78960798EE7B",
-          "SourceString": "记忆空间对话",
-          "LocalizedString": "记忆空间对话"
+          "Key": "8893D2BC4387BCE6FE36F9975B7AC0CE",
+          "SourceString": "<!>记忆空间对话",
+          "LocalizedString": "<!>记忆空间对话"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 21.0,
@@ -3142,7 +4129,10 @@
             "TargetTag": "None",
             "Optional": false,
             "Description": {
-              "CultureInvariantString": null
+              "Namespace": "",
+              "Key": "662DDED342BB4BBDA10BB492517B4785",
+              "SourceString": "<!>传送到记忆空间对话，探索未做",
+              "LocalizedString": "<!>传送到记忆空间对话，探索未做"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -3153,7 +4143,25 @@
             "bOnlyInClient": false,
             "TrackInfo": null,
             "CompleteTeleportID": "None",
-            "CompleteTeleport": null,
+            "CompleteTeleport": {
+              "CompletedTeleportPosition": {
+                "X": -16.0,
+                "Y": 27770.0,
+                "Z": -780.0
+              },
+              "CompletedRotation": {
+                "Pitch": 0.0,
+                "Yaw": 0.0,
+                "Roll": 0.0
+              },
+              "LoadingUIType": "ETransferLoadingUIType::ForceTransfer_FadeOut",
+              "CameraRotation": {
+                "Pitch": 0.0,
+                "Yaw": 0.0,
+                "Roll": 0.0
+              },
+              "bKeepPlayerRotation": true
+            },
             "CompleteCameraRotation": null,
             "CompleteDistance": null,
             "ShortcutJumpData": null
@@ -3235,9 +4243,9 @@
         "QuestId": "s1130181",
         "QuestName": {
           "Namespace": "",
-          "Key": "EF1F65F94C971F8ED588BDAE7B1E79AF",
-          "SourceString": "返回表世界",
-          "LocalizedString": "返回表世界"
+          "Key": "4993C61949052D7C48C40FA9141BAA91",
+          "SourceString": "<!>返回表世界对话",
+          "LocalizedString": "<!>返回表世界对话"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 22.0,
@@ -3251,11 +4259,14 @@
         "bAllowPukalandCancelTracking": true,
         "ObjectivesInfo": [
           {
-            "NeedArriveMapName": "",
-            "bNeedTrack": false,
+            "bMainQuestAutoSpeak": true,
+            "SpecialDialog": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
             "ObjectiveID": "1",
             "ObjectiveTips": "",
-            "ObjectiveType": "EObjectiveType::EOT_ARRIVE_AREA",
+            "ObjectiveType": "EObjectiveType::EOT_TALK",
             "Amount": 1,
             "TargetType": {
               "AssetPathName": "",
@@ -3269,9 +4280,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "2B90500A4324B3E1D8DA9FAAA519C156",
-              "SourceString": "回到表世界，没做呢",
-              "LocalizedString": "回到表世界，没做呢"
+              "Key": "100BB44B4C43F28488DE2686A7EC36C8",
+              "SourceString": "<!>传送回表世界，过对话",
+              "LocalizedString": "<!>传送回表世界，过对话"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -3364,9 +4375,9 @@
         "QuestId": "S113019",
         "QuestName": {
           "Namespace": "",
-          "Key": "441B31934D90C900A81355ABE9B2D434",
-          "SourceString": "第三轮自由探索",
-          "LocalizedString": "第三轮自由探索"
+          "Key": "A62633E04DC666B9E545ABABF6FF0734",
+          "SourceString": "<!>第三轮自由探索",
+          "LocalizedString": "<!>第三轮自由探索"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 23.0,
@@ -3401,9 +4412,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "F3AE8612483A58AE1A5D0898390B964C",
-              "SourceString": "集齐最后线索",
-              "LocalizedString": "集齐最后线索"
+              "Key": "65418E404109AC29FD9D98B73D736EF0",
+              "SourceString": "<!>最终轮自由探索",
+              "LocalizedString": "<!>最终轮自由探索"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -3496,14 +4507,14 @@
         "QuestId": "s113020",
         "QuestName": {
           "Namespace": "",
-          "Key": "EB5272CC46C064A41D838B868B7F96DB",
-          "SourceString": "开门",
-          "LocalizedString": "开门"
+          "Key": "102735DC423A39FF23887CABD2A39D3B",
+          "SourceString": "<!>打开小男孩房间的门",
+          "LocalizedString": "<!>打开小男孩房间的门"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 24.0,
         "DisplayMapName": "None",
-        "TrackMapName": "DLC_Lamp_Story3",
+        "TrackMapName": "None",
         "BelongsGameplayAreaID": "None",
         "BelongsFloorArea": "None",
         "floor": 0,
@@ -3533,9 +4544,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "BC3AAF4A4AF810BC1817D1BBC3EC3BA5",
-              "SourceString": "真相就在门后",
-              "LocalizedString": "真相就在门后"
+              "Key": "D56991FD4FDF5E1CF75072920D6B7970",
+              "SourceString": "<!>真相就在门后",
+              "LocalizedString": "<!>真相就在门后"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -3628,21 +4639,58 @@
         "QuestId": "s1130201",
         "QuestName": {
           "Namespace": "",
-          "Key": "F25200D54181D34E28680DA31B1132F2",
-          "SourceString": "最终复盘",
-          "LocalizedString": "最终复盘"
+          "Key": "3B91922346E4C13D88DF24ADCD69F4FA",
+          "SourceString": "<!>最终复盘",
+          "LocalizedString": "<!>最终复盘"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 25.0,
         "DisplayMapName": "None",
-        "TrackMapName": "None",
+        "TrackMapName": "DLC_Lamp_Story3",
         "BelongsGameplayAreaID": "None",
         "BelongsFloorArea": "None",
         "floor": 0,
         "bNeedCrossBox": false,
         "bProgressNeedTrack": false,
         "bAllowPukalandCancelTracking": true,
-        "ObjectivesInfo": [],
+        "ObjectivesInfo": [
+          {
+            "LoopId": "Loop3",
+            "ObjectiveID": "1",
+            "ObjectiveTips": "",
+            "ObjectiveType": "EObjectiveType::EOT_MUSEUM_DETECTIVE_SETTLE",
+            "Amount": 1,
+            "TargetType": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "MonsterTrackIcon": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "TargetTag": "None",
+            "Optional": false,
+            "Description": {
+              "Namespace": "",
+              "Key": "DA2D55C44E968E2B065CE6BB4F9B1A22",
+              "SourceString": "<!>进行最终提交",
+              "LocalizedString": "<!>进行最终提交"
+            },
+            "CompletedDescription": {
+              "CultureInvariantString": null
+            },
+            "NeedShowProgress": false,
+            "bHideTrackIndicatorInFightState": true,
+            "IntroduceInfo": null,
+            "bOnlyInClient": false,
+            "TrackInfo": null,
+            "CompleteTeleportID": "None",
+            "CompleteTeleport": null,
+            "CompleteCameraRotation": null,
+            "CompleteDistance": null,
+            "ShortcutJumpData": null
+          }
+        ],
         "QuestType": "EQuestType::EQT_SIDE",
         "bNeedRedpoint": false,
         "bLoop": false,
@@ -3684,7 +4732,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "None"
+          "s113021"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -3715,13 +4763,13 @@
           "CultureInvariantString": null
         }
       },
-      "S113021": {
-        "QuestId": "S113021",
+      "s113021": {
+        "QuestId": "s113021",
         "QuestName": {
           "Namespace": "",
-          "Key": "A312ACE54BA3ABA46C52A9ADDA2C768D",
-          "SourceString": "真相揭露",
-          "LocalizedString": "真相揭露"
+          "Key": "FA15C2ED4ABF496563D0AE878A706685",
+          "SourceString": "<!>真相揭露",
+          "LocalizedString": "<!>真相揭露"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 26.0,
@@ -3756,9 +4804,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "B395413B44CFD515FBB099BBAF1D02DE",
-              "SourceString": "对话，揭露真相",
-              "LocalizedString": "对话，揭露真相"
+              "Key": "E20C650A40E99D420D7889A53BD82FB9",
+              "SourceString": "<!>对话，揭露真相",
+              "LocalizedString": "<!>对话，揭露真相"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -3793,9 +4841,9 @@
             "CompleteTeleportID": "None",
             "CompleteTeleport": {
               "CompletedTeleportPosition": {
-                "X": -6244.0,
-                "Y": 8322.0,
-                "Z": -652.0
+                "X": -7018.2354,
+                "Y": 8120.9756,
+                "Z": -1700.6194
               },
               "CompletedRotation": {
                 "Pitch": -28.0,
@@ -3839,7 +4887,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s113020",
+            "PreQuestName": "s1130201",
             "ObjectiveID": "1"
           }
         ],
@@ -3891,9 +4939,9 @@
         "QuestId": "S113022",
         "QuestName": {
           "Namespace": "",
-          "Key": "F1DA984747A5EA6E4F87B68D3BC05B84",
-          "SourceString": "分道扬镳",
-          "LocalizedString": "分道扬镳"
+          "Key": "D9CEDFB342A5C40ECAAF4D9436821678",
+          "SourceString": "<!>分道扬镳",
+          "LocalizedString": "<!>分道扬镳"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 27.0,
@@ -3928,9 +4976,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "ADD83ED5420DECAB457B71A2FD225524",
-              "SourceString": "三人就此分别",
-              "LocalizedString": "三人就此分别"
+              "Key": "7E78616944B2530C2BBA1F9FADF25F92",
+              "SourceString": "<!>三人就此分别",
+              "LocalizedString": "<!>三人就此分别"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -3993,7 +5041,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "S113021",
+            "PreQuestName": "s113021",
             "ObjectiveID": "1"
           }
         ],
@@ -4045,9 +5093,9 @@
         "QuestId": "S113023",
         "QuestName": {
           "Namespace": "",
-          "Key": "E886FCF04798A41ECDCDA48096A1B4C8",
-          "SourceString": "回到钨丝商店",
-          "LocalizedString": "回到钨丝商店"
+          "Key": "B0E95E9E4B0280A3923E86BDF22D5852",
+          "SourceString": "<!>回到钨丝商店",
+          "LocalizedString": "<!>回到钨丝商店"
         },
         "ChapterID": "SU020_02",
         "ChapterProgress": 28.0,
@@ -4082,9 +5130,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "005C77FA464FF9EE83D90E9ACA1C0343",
-              "SourceString": "回去和钨丝先生聊聊吧",
-              "LocalizedString": "回去和钨丝先生聊聊吧"
+              "Key": "CBC88BED48BD1337A8D5408F335BD641",
+              "SourceString": "<!>回去和钨丝先生聊聊吧",
+              "LocalizedString": "<!>回去和钨丝先生聊聊吧"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -5069,6 +6117,131 @@
         "NeedIgnoreFavorabilityNPCWhenTracking": false,
         "bCanMainQuestChangeTrack": false,
         "LikeabilityData": null,
+        "QuestAward": null,
+        "QuestTimeLock": null,
+        "QuestWeatherLock": null,
+        "ReloadLocation": null,
+        "TrialCharacterID": "None",
+        "ActivateYahahaID": "None",
+        "SubmitActivateYahahaIDs": [],
+        "AcceptActivateYahahaIDs": [],
+        "ActivateFogID": "None",
+        "bChangeTrackAnim": false,
+        "CustomTrackText": {
+          "CultureInvariantString": null
+        }
+      },
+      "NewRow_1": {
+        "QuestId": "None",
+        "QuestName": {
+          "CultureInvariantString": null
+        },
+        "ChapterID": "None",
+        "ChapterProgress": -1.0,
+        "DisplayMapName": "None",
+        "TrackMapName": "None",
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0,
+        "bNeedCrossBox": false,
+        "bProgressNeedTrack": false,
+        "bAllowPukalandCancelTracking": true,
+        "ObjectivesInfo": [
+          {
+            "ConvoyProtectTime": 10.0,
+            "ConvoyLocation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "bBindOnTracking": true,
+            "ObjectiveID": "None",
+            "ObjectiveTips": "",
+            "ObjectiveType": "EObjectiveType::EOT_CONVOY",
+            "Amount": 1,
+            "TargetType": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "MonsterTrackIcon": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "TargetTag": "None",
+            "Optional": false,
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "CompletedDescription": {
+              "CultureInvariantString": null
+            },
+            "NeedShowProgress": false,
+            "bHideTrackIndicatorInFightState": true,
+            "IntroduceInfo": null,
+            "bOnlyInClient": false,
+            "TrackInfo": null,
+            "CompleteTeleportID": "None",
+            "CompleteTeleport": null,
+            "CompleteCameraRotation": null,
+            "CompleteDistance": null,
+            "ShortcutJumpData": null
+          }
+        ],
+        "QuestType": "EQuestType::EQT_EASTER_EGG",
+        "bNeedRedpoint": false,
+        "bLoop": false,
+        "ObjectiveType": "EQuestProcessType::EQPT_SEQUENCE",
+        "bMainQuestAutoSpeak": true,
+        "bShowQuestAcceptTips": false,
+        "bShowQuestCompleteTip": false,
+        "HideOrShowMainFormWidgets": null,
+        "bHideQuestMark": false,
+        "bHideTrackMark": false,
+        "ShowAcceptMsg": false,
+        "ShowSubmitMsg": false,
+        "bNeedPlayAnimation": true,
+        "bUseSpecialQuestSettleUI": false,
+        "bForceHybridQuest": false,
+        "PanelDescription": {
+          "CultureInvariantString": null
+        },
+        "UnlockTeleportID": "None",
+        "BuffInfo": null,
+        "TrackQuestConditionRange": null,
+        "TrackConditionList": [],
+        "PreQuests": [],
+        "PreQuestConditionType": "EQuestConditionType::And",
+        "NeedLevel": 0,
+        "NeedYahahaID": "None",
+        "NeedVisionID": "None",
+        "NeedTycoonLevel": 0,
+        "AcceptQuestConditionRange": null,
+        "NeedConditionType": "EQuestConditionType::And",
+        "bNotSatisfyCanNotAccept": false,
+        "SatisfyData": null,
+        "LimitMapName": "None",
+        "QuestResetTime": null,
+        "FailedData": null,
+        "NextQuests": [],
+        "bAutoNext": true,
+        "NeedSubmit": false,
+        "PatcherTag": "None",
+        "QuestSubmitDescription": {
+          "CultureInvariantString": null
+        },
+        "SubmitConsume": null,
+        "UIParamString": "",
+        "bFreezeSinPoint": false,
+        "bNeedTmporaryTrack": true,
+        "bForceTrack": false,
+        "bForceTrackExceptMain": false,
+        "NeedIgnoreFavorabilityNPCWhenTracking": false,
+        "bCanMainQuestChangeTrack": false,
+        "LikeabilityData": {
+          "ActiveChatItemID": "None",
+          "AcceptChatItemID": "None",
+          "PushChatItemIDs": []
+        },
         "QuestAward": null,
         "QuestTimeLock": null,
         "QuestWeatherLock": null,

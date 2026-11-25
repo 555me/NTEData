@@ -5589,316 +5589,7 @@
             "DisplayName": {
               "CultureInvariantString": "小关"
             },
-            "TargetScore": 400,
-            "RewardChips": 15,
-            "SkipChips": 0,
-            "bCanSkip": false,
-            "SkipTagID": "None",
-            "BossEffectID": "None",
-            "ShopTheme": "None"
-          },
-          {
-            "Act": 1,
-            "BlindType": "EHTBalatroBlindType::Big",
-            "DisplayName": {
-              "CultureInvariantString": "大关"
-            },
-            "TargetScore": 600,
-            "RewardChips": 15,
-            "SkipChips": 0,
-            "bCanSkip": false,
-            "SkipTagID": "None",
-            "BossEffectID": "None",
-            "ShopTheme": "None"
-          },
-          {
-            "Act": 1,
-            "BlindType": "EHTBalatroBlindType::Boss",
-            "DisplayName": {
-              "CultureInvariantString": "BOSS"
-            },
-            "TargetScore": 1000,
-            "RewardChips": 15,
-            "SkipChips": 0,
-            "bCanSkip": false,
-            "SkipTagID": "None",
-            "BossEffectID": "NpcChallenge01BossAct1",
-            "ShopTheme": "None"
-          },
-          {
-            "Act": 2,
-            "BlindType": "EHTBalatroBlindType::Small",
-            "DisplayName": {
-              "CultureInvariantString": "小关"
-            },
-            "TargetScore": 2000,
-            "RewardChips": 15,
-            "SkipChips": 0,
-            "bCanSkip": false,
-            "SkipTagID": "None",
-            "BossEffectID": "None",
-            "ShopTheme": "None"
-          },
-          {
-            "Act": 2,
-            "BlindType": "EHTBalatroBlindType::Big",
-            "DisplayName": {
-              "CultureInvariantString": "大关"
-            },
-            "TargetScore": 4000,
-            "RewardChips": 15,
-            "SkipChips": 0,
-            "bCanSkip": false,
-            "SkipTagID": "None",
-            "BossEffectID": "None",
-            "ShopTheme": "None"
-          },
-          {
-            "Act": 2,
-            "BlindType": "EHTBalatroBlindType::Boss",
-            "DisplayName": {
-              "CultureInvariantString": "BOSS"
-            },
-            "TargetScore": 8000,
-            "RewardChips": 15,
-            "SkipChips": 0,
-            "bCanSkip": false,
-            "SkipTagID": "None",
-            "BossEffectID": "NpcChallenge01BossAct2",
-            "ShopTheme": "None"
-          }
-        ],
-        "BuildingNegativeAttachChance": 0.0,
-        "BuildingNegativeAttachEffects": [],
-        "AllowedBossIDs": [
-          "NpcChallenge01BossAct1",
-          "NpcChallenge01BossAct2"
-        ],
-        "bEnableNPCUnlockTrial": true,
-        "bUseFixedNPCShop": false,
-        "FixedShopCards": [],
-        "FixedShopCouponIDs": [],
-        "FixedShopPackIDs": [],
-        "RarityWeights": {
-          "WeightCommon": 40.0,
-          "WeightRare": 40.0,
-          "WeightEpic": 20.0,
-          "WeightLegendary": 0.0
-        },
-        "ShopStageRules": [
-          {
-            "RuleId": "Challenge_01_Act1",
-            "bFilterDifficulty": false,
-            "Difficulty": "EHTBalatroLikeDifficulty::Normal",
-            "FromAct": 1,
-            "ThroughAct": 1,
-            "BlindTypes": [],
-            "CardMinCount": 5,
-            "CardMaxCount": 5,
-            "CouponCount": 1,
-            "PackCount": 1,
-            "bOverrideCardWeights": true,
-            "CardWeights": {
-              "WeightCommon": 40.0,
-              "WeightRare": 40.0,
-              "WeightEpic": 20.0,
-              "WeightLegendary": 0.0
-            },
-            "bUsePackRarityWeights": false,
-            "PackWeights": {
-              "WeightCommon": 60.0,
-              "WeightRare": 30.0,
-              "WeightEpic": 9.0,
-              "WeightLegendary": 1.0
-            },
-            "bOverridePackTypeWeights": false,
-            "PackTypeWeights": [],
-            "CardCategories": [
-              "EHTBalatroCardCategory::Building",
-              "EHTBalatroCardCategory::Joker"
-            ],
-            "FixedCardSlotCategories": [
-              {
-                "Key": "0",
-                "Value": "EHTBalatroCardCategory::Building"
-              },
-              {
-                "Key": "1",
-                "Value": "EHTBalatroCardCategory::Building"
-              },
-              {
-                "Key": "2",
-                "Value": "EHTBalatroCardCategory::Joker"
-              },
-              {
-                "Key": "3",
-                "Value": "EHTBalatroCardCategory::Joker"
-              },
-              {
-                "Key": "4",
-                "Value": "EHTBalatroCardCategory::Joker"
-              }
-            ],
-            "RandomCardCategoryWeights": [],
-            "CardIDs": [
-              "StreetShop",
-              "Konbini",
-              "LargeStore",
-              "LuxuryHall",
-              "InvestCenter",
-              "BikeStation",
-              "Metro",
-              "RainGarden",
-              "GreenHall",
-              "Bread",
-              "WelcomeBack",
-              "Tycoon",
-              "BigSpender",
-              "CommercialEmpire",
-              "Consumerism",
-              "HologramProjection",
-              "NightEconomy",
-              "BrandExpansion",
-              "WorkingCapital",
-              "WrathfulJoker",
-              "GoldenJoker",
-              "CityObserver"
-            ],
-            "CouponIDs": [
-              "CouponReroll",
-              "CouponInterest"
-            ],
-            "PackIDs": [
-              "PackEmpowerStandard",
-              "PackEmpowerLarge"
-            ]
-          },
-          {
-            "RuleId": "Challenge_01_Act2",
-            "bFilterDifficulty": false,
-            "Difficulty": "EHTBalatroLikeDifficulty::Normal",
-            "FromAct": 2,
-            "ThroughAct": 2,
-            "BlindTypes": [],
-            "CardMinCount": 5,
-            "CardMaxCount": 5,
-            "CouponCount": 1,
-            "PackCount": 1,
-            "bOverrideCardWeights": true,
-            "CardWeights": {
-              "WeightCommon": 40.0,
-              "WeightRare": 40.0,
-              "WeightEpic": 20.0,
-              "WeightLegendary": 0.0
-            },
-            "bUsePackRarityWeights": false,
-            "PackWeights": {
-              "WeightCommon": 60.0,
-              "WeightRare": 30.0,
-              "WeightEpic": 9.0,
-              "WeightLegendary": 1.0
-            },
-            "bOverridePackTypeWeights": false,
-            "PackTypeWeights": [],
-            "CardCategories": [
-              "EHTBalatroCardCategory::Building",
-              "EHTBalatroCardCategory::Joker"
-            ],
-            "FixedCardSlotCategories": [
-              {
-                "Key": "0",
-                "Value": "EHTBalatroCardCategory::Building"
-              },
-              {
-                "Key": "1",
-                "Value": "EHTBalatroCardCategory::Building"
-              },
-              {
-                "Key": "2",
-                "Value": "EHTBalatroCardCategory::Joker"
-              },
-              {
-                "Key": "3",
-                "Value": "EHTBalatroCardCategory::Joker"
-              },
-              {
-                "Key": "4",
-                "Value": "EHTBalatroCardCategory::Joker"
-              }
-            ],
-            "RandomCardCategoryWeights": [],
-            "CardIDs": [
-              "StreetShop",
-              "Konbini",
-              "LargeStore",
-              "LuxuryHall",
-              "InvestCenter",
-              "BikeStation",
-              "Metro",
-              "RainGarden",
-              "GreenHall",
-              "Bread",
-              "WelcomeBack",
-              "Tycoon",
-              "BigSpender",
-              "CommercialEmpire",
-              "Consumerism",
-              "HologramProjection",
-              "NightEconomy",
-              "BrandExpansion",
-              "WorkingCapital",
-              "WrathfulJoker",
-              "GoldenJoker",
-              "CityObserver"
-            ],
-            "CouponIDs": [
-              "CouponReroll",
-              "CouponInterest",
-              "CouponRerollPlus",
-              "CouponInterestPlus"
-            ],
-            "PackIDs": [
-              "PackEmpowerStandard",
-              "PackEmpowerLarge"
-            ]
-          }
-        ],
-        "bEnableInterest": true,
-        "bSaveCheckpoint": false,
-        "TerrainConfigID": "None"
-      },
-      "Challenge_02": {
-        "bIsTutorialFlow": false,
-        "Description": {
-          "CultureInvariantString": null
-        },
-        "SkipRewardMode": "EHTBalatroSkipRewardMode::Coins",
-        "DisplayName": {
-          "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
-          "Key": "Character_05",
-          "SourceString": "黑羽",
-          "LocalizedString": "黑羽"
-        },
-        "FlowType": "EHTBalatroFlowType::NPC",
-        "Difficulty": "EHTBalatroLikeDifficulty::Normal",
-        "TotalBlinds": 2,
-        "StartMoney": 10,
-        "StartHandSize": 5,
-        "HandsPerRound": 3,
-        "DiscardsPerRound": 3,
-        "MaxJokers": 6,
-        "BoardSize": 7,
-        "StartGridWidth": 5,
-        "StartGridHeight": 5,
-        "EndlessTargetGrowRate": 2.0,
-        "Blinds": [
-          {
-            "Act": 1,
-            "BlindType": "EHTBalatroBlindType::Small",
-            "DisplayName": {
-              "CultureInvariantString": "小关"
-            },
-            "TargetScore": 400,
+            "TargetScore": 200,
             "RewardChips": 15,
             "SkipChips": 0,
             "bCanSkip": false,
@@ -6055,23 +5746,16 @@
               "Mcdonald",
               "Bread",
               "BrandHotel",
-              "BikeStation",
-              "DeskGame",
               "RainGarden",
               "GreenHall",
-              "LargeStore",
               "RefinedLifestyle",
               "FlagshipStore",
               "Blueprint",
-              "SmallThingsAddUp",
               "CityLightShow",
               "BrandFranchise",
               "FoodStreet",
-              "HologramProjection",
               "TurnoverSpecialist",
-              "ComboMeal",
-              "GluttonJoker",
-              "CityObserver"
+              "GluttonJoker"
             ],
             "CouponIDs": [
               "CouponBonus",
@@ -6142,29 +5826,317 @@
               "Mcdonald",
               "Bread",
               "BrandHotel",
-              "BikeStation",
-              "DeskGame",
               "RainGarden",
               "GreenHall",
-              "LargeStore",
               "RefinedLifestyle",
               "FlagshipStore",
               "Blueprint",
-              "SmallThingsAddUp",
               "CityLightShow",
               "BrandFranchise",
               "FoodStreet",
-              "HologramProjection",
               "TurnoverSpecialist",
-              "ComboMeal",
-              "GluttonJoker",
-              "CityObserver"
+              "GluttonJoker"
             ],
             "CouponIDs": [
               "CouponBonus",
               "CouponSlot",
               "CouponBonusPlus",
               "CouponSlotPlus"
+            ],
+            "PackIDs": [
+              "PackEmpowerStandard",
+              "PackEmpowerLarge"
+            ]
+          }
+        ],
+        "bEnableInterest": true,
+        "bSaveCheckpoint": false,
+        "TerrainConfigID": "None"
+      },
+      "Challenge_02": {
+        "bIsTutorialFlow": false,
+        "Description": {
+          "CultureInvariantString": null
+        },
+        "SkipRewardMode": "EHTBalatroSkipRewardMode::Coins",
+        "DisplayName": {
+          "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
+          "Key": "Character_05",
+          "SourceString": "黑羽",
+          "LocalizedString": "黑羽"
+        },
+        "FlowType": "EHTBalatroFlowType::NPC",
+        "Difficulty": "EHTBalatroLikeDifficulty::Normal",
+        "TotalBlinds": 2,
+        "StartMoney": 10,
+        "StartHandSize": 5,
+        "HandsPerRound": 3,
+        "DiscardsPerRound": 3,
+        "MaxJokers": 6,
+        "BoardSize": 7,
+        "StartGridWidth": 5,
+        "StartGridHeight": 5,
+        "EndlessTargetGrowRate": 2.0,
+        "Blinds": [
+          {
+            "Act": 1,
+            "BlindType": "EHTBalatroBlindType::Small",
+            "DisplayName": {
+              "CultureInvariantString": "小关"
+            },
+            "TargetScore": 200,
+            "RewardChips": 15,
+            "SkipChips": 0,
+            "bCanSkip": false,
+            "SkipTagID": "None",
+            "BossEffectID": "None",
+            "ShopTheme": "None"
+          },
+          {
+            "Act": 1,
+            "BlindType": "EHTBalatroBlindType::Big",
+            "DisplayName": {
+              "CultureInvariantString": "大关"
+            },
+            "TargetScore": 600,
+            "RewardChips": 15,
+            "SkipChips": 0,
+            "bCanSkip": false,
+            "SkipTagID": "None",
+            "BossEffectID": "None",
+            "ShopTheme": "None"
+          },
+          {
+            "Act": 1,
+            "BlindType": "EHTBalatroBlindType::Boss",
+            "DisplayName": {
+              "CultureInvariantString": "BOSS"
+            },
+            "TargetScore": 1000,
+            "RewardChips": 15,
+            "SkipChips": 0,
+            "bCanSkip": false,
+            "SkipTagID": "None",
+            "BossEffectID": "NpcChallenge01BossAct1",
+            "ShopTheme": "None"
+          },
+          {
+            "Act": 2,
+            "BlindType": "EHTBalatroBlindType::Small",
+            "DisplayName": {
+              "CultureInvariantString": "小关"
+            },
+            "TargetScore": 2000,
+            "RewardChips": 15,
+            "SkipChips": 0,
+            "bCanSkip": false,
+            "SkipTagID": "None",
+            "BossEffectID": "None",
+            "ShopTheme": "None"
+          },
+          {
+            "Act": 2,
+            "BlindType": "EHTBalatroBlindType::Big",
+            "DisplayName": {
+              "CultureInvariantString": "大关"
+            },
+            "TargetScore": 4000,
+            "RewardChips": 15,
+            "SkipChips": 0,
+            "bCanSkip": false,
+            "SkipTagID": "None",
+            "BossEffectID": "None",
+            "ShopTheme": "None"
+          },
+          {
+            "Act": 2,
+            "BlindType": "EHTBalatroBlindType::Boss",
+            "DisplayName": {
+              "CultureInvariantString": "BOSS"
+            },
+            "TargetScore": 8000,
+            "RewardChips": 15,
+            "SkipChips": 0,
+            "bCanSkip": false,
+            "SkipTagID": "None",
+            "BossEffectID": "NpcChallenge01BossAct2",
+            "ShopTheme": "None"
+          }
+        ],
+        "BuildingNegativeAttachChance": 0.0,
+        "BuildingNegativeAttachEffects": [],
+        "AllowedBossIDs": [
+          "NpcChallenge01BossAct1",
+          "NpcChallenge01BossAct2"
+        ],
+        "bEnableNPCUnlockTrial": true,
+        "bUseFixedNPCShop": false,
+        "FixedShopCards": [],
+        "FixedShopCouponIDs": [],
+        "FixedShopPackIDs": [],
+        "RarityWeights": {
+          "WeightCommon": 40.0,
+          "WeightRare": 40.0,
+          "WeightEpic": 20.0,
+          "WeightLegendary": 0.0
+        },
+        "ShopStageRules": [
+          {
+            "RuleId": "Challenge_01_Act1",
+            "bFilterDifficulty": false,
+            "Difficulty": "EHTBalatroLikeDifficulty::Normal",
+            "FromAct": 1,
+            "ThroughAct": 1,
+            "BlindTypes": [],
+            "CardMinCount": 5,
+            "CardMaxCount": 5,
+            "CouponCount": 1,
+            "PackCount": 1,
+            "bOverrideCardWeights": true,
+            "CardWeights": {
+              "WeightCommon": 40.0,
+              "WeightRare": 40.0,
+              "WeightEpic": 20.0,
+              "WeightLegendary": 0.0
+            },
+            "bUsePackRarityWeights": false,
+            "PackWeights": {
+              "WeightCommon": 60.0,
+              "WeightRare": 30.0,
+              "WeightEpic": 9.0,
+              "WeightLegendary": 1.0
+            },
+            "bOverridePackTypeWeights": false,
+            "PackTypeWeights": [],
+            "CardCategories": [
+              "EHTBalatroCardCategory::Building",
+              "EHTBalatroCardCategory::Joker"
+            ],
+            "FixedCardSlotCategories": [
+              {
+                "Key": "0",
+                "Value": "EHTBalatroCardCategory::Building"
+              },
+              {
+                "Key": "1",
+                "Value": "EHTBalatroCardCategory::Building"
+              },
+              {
+                "Key": "2",
+                "Value": "EHTBalatroCardCategory::Joker"
+              },
+              {
+                "Key": "3",
+                "Value": "EHTBalatroCardCategory::Joker"
+              },
+              {
+                "Key": "4",
+                "Value": "EHTBalatroCardCategory::Joker"
+              }
+            ],
+            "RandomCardCategoryWeights": [],
+            "CardIDs": [
+              "StreetShop",
+              "Konbini",
+              "LargeStore",
+              "LuxuryHall",
+              "InvestCenter",
+              "Metro",
+              "GreenHall",
+              "WelcomeBack",
+              "Tycoon",
+              "BigSpender",
+              "CommercialEmpire",
+              "Consumerism",
+              "WorkingCapital",
+              "WrathfulJoker",
+              "GoldenJoker"
+            ],
+            "CouponIDs": [
+              "CouponReroll",
+              "CouponInterest"
+            ],
+            "PackIDs": [
+              "PackEmpowerStandard",
+              "PackEmpowerLarge"
+            ]
+          },
+          {
+            "RuleId": "Challenge_01_Act2",
+            "bFilterDifficulty": false,
+            "Difficulty": "EHTBalatroLikeDifficulty::Normal",
+            "FromAct": 2,
+            "ThroughAct": 2,
+            "BlindTypes": [],
+            "CardMinCount": 5,
+            "CardMaxCount": 5,
+            "CouponCount": 1,
+            "PackCount": 1,
+            "bOverrideCardWeights": true,
+            "CardWeights": {
+              "WeightCommon": 40.0,
+              "WeightRare": 40.0,
+              "WeightEpic": 20.0,
+              "WeightLegendary": 0.0
+            },
+            "bUsePackRarityWeights": false,
+            "PackWeights": {
+              "WeightCommon": 60.0,
+              "WeightRare": 30.0,
+              "WeightEpic": 9.0,
+              "WeightLegendary": 1.0
+            },
+            "bOverridePackTypeWeights": false,
+            "PackTypeWeights": [],
+            "CardCategories": [
+              "EHTBalatroCardCategory::Building",
+              "EHTBalatroCardCategory::Joker"
+            ],
+            "FixedCardSlotCategories": [
+              {
+                "Key": "0",
+                "Value": "EHTBalatroCardCategory::Building"
+              },
+              {
+                "Key": "1",
+                "Value": "EHTBalatroCardCategory::Building"
+              },
+              {
+                "Key": "2",
+                "Value": "EHTBalatroCardCategory::Joker"
+              },
+              {
+                "Key": "3",
+                "Value": "EHTBalatroCardCategory::Joker"
+              },
+              {
+                "Key": "4",
+                "Value": "EHTBalatroCardCategory::Joker"
+              }
+            ],
+            "RandomCardCategoryWeights": [],
+            "CardIDs": [
+              "StreetShop",
+              "Konbini",
+              "LargeStore",
+              "LuxuryHall",
+              "InvestCenter",
+              "Metro",
+              "GreenHall",
+              "WelcomeBack",
+              "Tycoon",
+              "BigSpender",
+              "CommercialEmpire",
+              "Consumerism",
+              "WorkingCapital",
+              "WrathfulJoker",
+              "GoldenJoker"
+            ],
+            "CouponIDs": [
+              "CouponReroll",
+              "CouponInterest",
+              "CouponRerollPlus",
+              "CouponInterestPlus"
             ],
             "PackIDs": [
               "PackEmpowerStandard",
@@ -6207,7 +6179,7 @@
             "DisplayName": {
               "CultureInvariantString": "小关"
             },
-            "TargetScore": 400,
+            "TargetScore": 200,
             "RewardChips": 15,
             "SkipChips": 0,
             "bCanSkip": false,
@@ -6362,25 +6334,18 @@
               "LoanCenter",
               "StreetShop",
               "BuildSite",
-              "BikeStation",
               "CityGarden",
               "Metro",
               "DeskGame",
-              "Bread",
               "RainGarden",
-              "GreenHall",
               "MoreGuests",
               "OnePunch",
               "Blueprint",
-              "PickySelection",
               "LandmarkProject",
               "CrowdMagnet",
               "OnSiteDispatch",
               "LastStand",
-              "MysticSummit",
-              "SpareRoom",
-              "ShootTheMoon",
-              "ToolkitJoker"
+              "MysticSummit"
             ],
             "CouponIDs": [
               "CouponHandSize",
@@ -6449,25 +6414,18 @@
               "LoanCenter",
               "StreetShop",
               "BuildSite",
-              "BikeStation",
               "CityGarden",
               "Metro",
               "DeskGame",
-              "Bread",
               "RainGarden",
-              "GreenHall",
               "MoreGuests",
               "OnePunch",
               "Blueprint",
-              "PickySelection",
               "LandmarkProject",
               "CrowdMagnet",
               "OnSiteDispatch",
               "LastStand",
-              "MysticSummit",
-              "SpareRoom",
-              "ShootTheMoon",
-              "ToolkitJoker"
+              "MysticSummit"
             ],
             "CouponIDs": [
               "CouponHandSize",
@@ -6516,7 +6474,7 @@
             "DisplayName": {
               "CultureInvariantString": "小关"
             },
-            "TargetScore": 400,
+            "TargetScore": 250,
             "RewardChips": 15,
             "SkipChips": 0,
             "bCanSkip": false,
@@ -6674,22 +6632,18 @@
               "CommuHouse",
               "CityGarden",
               "RainGarden",
-              "Bread",
               "StreetShop",
-              "LargeStore",
-              "WishFountain",
-              "DemolitionOffice",
               "InternalBidding",
               "ParallelTransit",
               "SmallThingsAddUp",
               "ProjectSupervisor",
               "BusPriorityLane",
-              "LessIsMore",
-              "NewTransitRoute",
-              "EmptyLand",
-              "GardenRenewal",
+              "Ramen",
+              "LastStand",
               "StationPartnership",
-              "ArrivalTraffic"
+              "Bread",
+              "LargeStore",
+              "DeskGame"
             ],
             "CouponIDs": [
               "CouponHandSize",
@@ -6761,22 +6715,15 @@
               "CommuHouse",
               "CityGarden",
               "RainGarden",
-              "Bread",
               "StreetShop",
-              "LargeStore",
-              "WishFountain",
-              "DemolitionOffice",
               "InternalBidding",
               "ParallelTransit",
               "SmallThingsAddUp",
               "ProjectSupervisor",
               "BusPriorityLane",
-              "LessIsMore",
-              "NewTransitRoute",
-              "EmptyLand",
-              "GardenRenewal",
-              "StationPartnership",
-              "ArrivalTraffic"
+              "Ramen",
+              "LastStand",
+              "StationPartnership"
             ],
             "CouponIDs": [
               "CouponHandSize",
@@ -6825,7 +6772,7 @@
             "DisplayName": {
               "CultureInvariantString": "小关"
             },
-            "TargetScore": 400,
+            "TargetScore": 250,
             "RewardChips": 15,
             "SkipChips": 0,
             "bCanSkip": false,
@@ -6982,22 +6929,15 @@
               "Mcdonald",
               "Bread",
               "BrandHotel",
-              "BikeStation",
               "Metro",
-              "RainGarden",
               "GreenHall",
-              "WishFountain",
-              "CoreTeam",
               "FlagshipStore",
               "RestaurantGroup",
               "Blueprint",
               "FoodStreet",
               "BrandFranchise",
               "SignboardStreet",
-              "LandmarkProject",
               "GourmetFrenzy",
-              "GluttonJoker",
-              "ComboMeal",
               "BustlingAtmosphere"
             ],
             "CouponIDs": [
@@ -7069,22 +7009,15 @@
               "Mcdonald",
               "Bread",
               "BrandHotel",
-              "BikeStation",
               "Metro",
-              "RainGarden",
               "GreenHall",
-              "WishFountain",
-              "CoreTeam",
               "FlagshipStore",
               "RestaurantGroup",
               "Blueprint",
               "FoodStreet",
               "BrandFranchise",
               "SignboardStreet",
-              "LandmarkProject",
               "GourmetFrenzy",
-              "GluttonJoker",
-              "ComboMeal",
               "BustlingAtmosphere"
             ],
             "CouponIDs": [
@@ -7134,7 +7067,7 @@
             "DisplayName": {
               "CultureInvariantString": "小关"
             },
-            "TargetScore": 400,
+            "TargetScore": 250,
             "RewardChips": 15,
             "SkipChips": 0,
             "bCanSkip": false,
@@ -7291,23 +7224,16 @@
               "DeskGame",
               "Cinema",
               "ThemePark",
-              "BikeStation",
-              "Metro",
               "RainGarden",
-              "GreenHall",
               "TrafficStation",
-              "ProjectSupervisor",
               "BoxOfficeChampion",
               "HeadlineStar",
-              "Blueprint",
               "OnSiteDispatch",
               "OneMoreRound",
               "CrowdMagnet",
               "CityPass",
               "PlayJoker",
-              "ToolkitJoker",
-              "EarlyShowing",
-              "WarmupShow"
+              "EarlyShowing"
             ],
             "CouponIDs": [
               "CouponHandSize",
@@ -7378,23 +7304,16 @@
               "DeskGame",
               "Cinema",
               "ThemePark",
-              "BikeStation",
-              "Metro",
               "RainGarden",
-              "GreenHall",
               "TrafficStation",
-              "ProjectSupervisor",
               "BoxOfficeChampion",
               "HeadlineStar",
-              "Blueprint",
               "OnSiteDispatch",
               "OneMoreRound",
               "CrowdMagnet",
               "CityPass",
               "PlayJoker",
-              "ToolkitJoker",
-              "EarlyShowing",
-              "WarmupShow"
+              "EarlyShowing"
             ],
             "CouponIDs": [
               "CouponHandSize",
@@ -7443,7 +7362,7 @@
             "DisplayName": {
               "CultureInvariantString": "小关"
             },
-            "TargetScore": 350,
+            "TargetScore": 220,
             "RewardChips": 15,
             "SkipChips": 0,
             "bCanSkip": false,
@@ -7595,27 +7514,19 @@
             ],
             "RandomCardCategoryWeights": [],
             "CardIDs": [
-              "OneCafe",
               "Bread",
-              "Mcdonald",
               "StreetShop",
               "Konbini",
               "LargeStore",
               "InvestCenter",
-              "Gacha",
-              "Arcade",
-              "BikeStation",
               "Metro",
               "CommuHouse",
-              "CityGarden",
               "RainGarden",
               "GreenHall",
               "CityObserver",
               "StationPartnership",
               "WorkingCapital",
               "GoldenJoker",
-              "LessIsMore",
-              "HologramProjection",
               "CrowdFrenzy",
               "LastStand",
               "Tycoon",
@@ -7685,27 +7596,19 @@
             ],
             "RandomCardCategoryWeights": [],
             "CardIDs": [
-              "OneCafe",
               "Bread",
-              "Mcdonald",
               "StreetShop",
               "Konbini",
               "LargeStore",
               "InvestCenter",
-              "Gacha",
-              "Arcade",
-              "BikeStation",
               "Metro",
               "CommuHouse",
-              "CityGarden",
               "RainGarden",
               "GreenHall",
               "CityObserver",
               "StationPartnership",
               "WorkingCapital",
               "GoldenJoker",
-              "LessIsMore",
-              "HologramProjection",
               "CrowdFrenzy",
               "LastStand",
               "Tycoon",
@@ -7758,7 +7661,7 @@
             "DisplayName": {
               "CultureInvariantString": "小关"
             },
-            "TargetScore": 300,
+            "TargetScore": 200,
             "RewardChips": 15,
             "SkipChips": 0,
             "bCanSkip": false,
@@ -7910,26 +7813,18 @@
             ],
             "RandomCardCategoryWeights": [],
             "CardIDs": [
-              "OneCafe",
-              "Bread",
-              "Mcdonald",
-              "BrandHotel",
               "Gacha",
               "Arcade",
               "DeskGame",
               "Cinema",
               "ThemePark",
-              "BikeStation",
               "Metro",
               "CommuHouse",
-              "CityGarden",
               "RainGarden",
               "GreenHall",
-              "CityObserver",
               "StationPartnership",
               "PlayJoker",
               "SpareRoom",
-              "FoodStreet",
               "OneMoreRound",
               "CrowdFrenzy",
               "LastStand",
@@ -8000,26 +7895,18 @@
             ],
             "RandomCardCategoryWeights": [],
             "CardIDs": [
-              "OneCafe",
-              "Bread",
-              "Mcdonald",
-              "BrandHotel",
               "Gacha",
               "Arcade",
               "DeskGame",
               "Cinema",
               "ThemePark",
-              "BikeStation",
               "Metro",
               "CommuHouse",
-              "CityGarden",
               "RainGarden",
               "GreenHall",
-              "CityObserver",
               "StationPartnership",
               "PlayJoker",
               "SpareRoom",
-              "FoodStreet",
               "OneMoreRound",
               "CrowdFrenzy",
               "LastStand",
@@ -8051,8 +7938,8 @@
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "balatrolike_tutorial_test_name",
-          "SourceString": "新手出牌测试",
-          "LocalizedString": "新手出牌测试"
+          "SourceString": "新手教程",
+          "LocalizedString": "新手教程"
         },
         "FlowType": "EHTBalatroFlowType::NPC",
         "Difficulty": "EHTBalatroLikeDifficulty::Beginner",
@@ -8155,7 +8042,7 @@
         "FlowType": "EHTBalatroFlowType::NPC",
         "Difficulty": "EHTBalatroLikeDifficulty::Normal",
         "TotalBlinds": 1,
-        "StartMoney": 0,
+        "StartMoney": 10,
         "StartHandSize": 5,
         "HandsPerRound": 2,
         "DiscardsPerRound": 3,
@@ -8171,9 +8058,9 @@
             "DisplayName": {
               "CultureInvariantString": null
             },
-            "TargetScore": 50,
-            "RewardChips": 50,
-            "SkipChips": 2,
+            "TargetScore": 60,
+            "RewardChips": 20,
+            "SkipChips": 0,
             "bCanSkip": false,
             "SkipTagID": "None",
             "BossEffectID": "None",
@@ -8185,9 +8072,9 @@
             "DisplayName": {
               "CultureInvariantString": null
             },
-            "TargetScore": 300,
-            "RewardChips": 50,
-            "SkipChips": 2,
+            "TargetScore": 150,
+            "RewardChips": 20,
+            "SkipChips": 0,
             "bCanSkip": false,
             "SkipTagID": "None",
             "BossEffectID": "None",
@@ -8199,19 +8086,19 @@
             "DisplayName": {
               "CultureInvariantString": null
             },
-            "TargetScore": 2000,
-            "RewardChips": 50,
-            "SkipChips": 2,
+            "TargetScore": 300,
+            "RewardChips": 20,
+            "SkipChips": 0,
             "bCanSkip": false,
             "SkipTagID": "None",
-            "BossEffectID": "FixedSupply",
+            "BossEffectID": "DisposalFee",
             "ShopTheme": "None"
           }
         ],
         "BuildingNegativeAttachChance": 0.0,
         "BuildingNegativeAttachEffects": [],
         "AllowedBossIDs": [
-          "FixedSupply"
+          "DisposalFee"
         ],
         "bEnableNPCUnlockTrial": true,
         "bUseFixedNPCShop": false,
@@ -8256,17 +8143,33 @@
             "PackTypeWeights": [],
             "CardCategories": [
               "EHTBalatroCardCategory::Building",
+              "EHTBalatroCardCategory::Empower",
               "EHTBalatroCardCategory::Joker"
             ],
-            "FixedCardSlotCategories": [],
+            "FixedCardSlotCategories": [
+              {
+                "Key": "0",
+                "Value": "EHTBalatroCardCategory::Building"
+              },
+              {
+                "Key": "1",
+                "Value": "EHTBalatroCardCategory::Building"
+              },
+              {
+                "Key": "2",
+                "Value": "EHTBalatroCardCategory::Empower"
+              },
+              {
+                "Key": "3",
+                "Value": "EHTBalatroCardCategory::Joker"
+              }
+            ],
             "RandomCardCategoryWeights": [],
             "CardIDs": [
-              "GourmetFrenzy",
-              "GluttonJoker",
+              "Bread",
               "OneCafe",
-              "Takoyaki",
-              "BrandHotel",
-              "Bread"
+              "FlowMid",
+              "GluttonJoker"
             ],
             "CouponIDs": [
               "CouponHandSize"
@@ -8285,7 +8188,7 @@
             "CardMinCount": 4,
             "CardMaxCount": 4,
             "CouponCount": 1,
-            "PackCount": 0,
+            "PackCount": 2,
             "bOverrideCardWeights": false,
             "CardWeights": {
               "WeightCommon": 60.0,
@@ -8319,7 +8222,10 @@
             "CouponIDs": [
               "CouponHandSize"
             ],
-            "PackIDs": []
+            "PackIDs": [
+              "PackBuildingStandard",
+              "PackJokerStandard"
+            ]
           }
         ],
         "bEnableInterest": false,
@@ -8769,7 +8675,12 @@
           "CongestionPenalty",
           "RelocationBan",
           "PollutionIncident",
-          "SectorDebt"
+          "SectorDebt",
+          "BusinessTax",
+          "SectorRivalry",
+          "LicenseInspection",
+          "TargetHike",
+          "AnomalySurge"
         ],
         "bEnableNPCUnlockTrial": false,
         "bUseFixedNPCShop": false,

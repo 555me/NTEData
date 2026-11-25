@@ -14790,7 +14790,7 @@
           "LocalizedString": "房屋内置<Grey>泳池</>"
         },
         "ActionTag": {
-          "TagName": "None"
+          "TagName": "RoomAI.Behavior.swim.Lie"
         },
         "MediaId": "None",
         "IsSingleMotion": true,
@@ -14844,7 +14844,7 @@
         },
         "MediaId": "None",
         "IsSingleMotion": true,
-        "CanUseOutRoamVolume": true,
+        "CanUseOutRoamVolume": false,
         "CloseUIImmediately": false,
         "MotionType": "EMotionType::NoneMotionType"
       },
@@ -14894,7 +14894,7 @@
         },
         "MediaId": "None",
         "IsSingleMotion": true,
-        "CanUseOutRoamVolume": true,
+        "CanUseOutRoamVolume": false,
         "CloseUIImmediately": false,
         "MotionType": "EMotionType::NoneMotionType"
       },
@@ -14940,11 +14940,11 @@
           "CultureInvariantString": null
         },
         "ActionTag": {
-          "TagName": "SmartObject.Seat.weapon"
+          "TagName": "RoomAI.Behavior.weapon"
         },
         "MediaId": "None",
         "IsSingleMotion": true,
-        "CanUseOutRoamVolume": true,
+        "CanUseOutRoamVolume": false,
         "CloseUIImmediately": false,
         "MotionType": "EMotionType::NoneMotionType"
       },
@@ -14957,10 +14957,37 @@
           "AssetPathName": "",
           "SubPathString": ""
         },
-        "FurnitureIDs": [],
+        "FurnitureIDs": [
+          "Furniture_Chair_001",
+          "Furniture_Chair_002",
+          "Furniture_Chair_003",
+          "Furniture_Chair_006",
+          "Furniture_Chair_007",
+          "Furniture_Chair_009",
+          "Furniture_Chair_010",
+          "Furniture_Chair_0012",
+          "Furniture_Chair_0018",
+          "Furniture_Chair_0021",
+          "Furniture_Chair_0023",
+          "Furniture_Chair_0024",
+          "Furniture_Chair_0025",
+          "Furniture_Chair_0026",
+          "Furniture_Chair_0027",
+          "Furniture_Chair_0034",
+          "Furniture_Chair_0035",
+          "Furniture_Chair_0036",
+          "Furniture_Chair_0037",
+          "Furniture_Chair_0038",
+          "Furniture_Chair_0039",
+          "Furniture_Chair_0040",
+          "Furniture_Chair_0044"
+        ],
         "FurnitureIDs2": [],
         "FurnitureDesc": {
-          "CultureInvariantString": null
+          "TableId": "/Game/Text/ST_UI_C.ST_UI_C",
+          "Key": "DT_CharacterMotionData_08",
+          "SourceString": "放置<Grey>任意多人沙发</>",
+          "LocalizedString": "放置<Grey>任意多人沙发</>"
         },
         "FurnitureDesc2": {
           "CultureInvariantString": null
@@ -14990,11 +15017,11 @@
           "CultureInvariantString": null
         },
         "ActionTag": {
-          "TagName": "RoomAI.Behavior.sitsofa02"
+          "TagName": "RoomAI.Behavior.sitsofa02.lie"
         },
         "MediaId": "None",
         "IsSingleMotion": true,
-        "CanUseOutRoamVolume": true,
+        "CanUseOutRoamVolume": false,
         "CloseUIImmediately": false,
         "MotionType": "EMotionType::NoneMotionType"
       },
@@ -15089,7 +15116,7 @@
         "ActionTag": {
           "TagName": "RoomAI.Behavior.backsit"
         },
-        "MediaId": "None",
+        "MediaId": "exe_bkb",
         "IsSingleMotion": false,
         "CanUseOutRoamVolume": true,
         "CloseUIImmediately": false,
@@ -15139,7 +15166,7 @@
         "ActionTag": {
           "TagName": "RoomAI.Behavior.handshake"
         },
-        "MediaId": "None",
+        "MediaId": "exe_ws",
         "IsSingleMotion": false,
         "CanUseOutRoamVolume": true,
         "CloseUIImmediately": false,
@@ -15189,15 +15216,15 @@
         "ActionTag": {
           "TagName": "RoomAI.Behavior.holdhand"
         },
-        "MediaId": "None",
+        "MediaId": "exe_qs",
         "IsSingleMotion": false,
         "CanUseOutRoamVolume": true,
         "CloseUIImmediately": false,
-        "MotionType": "EMotionType::NoneMotionType"
+        "MotionType": "EMotionType::HandHolding"
       },
       "exe_jh_0004": {
         "PreviewImage": {
-          "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/jiaohu/character_icon/qianshou.qianshou",
+          "AssetPathName": "/Game/UI/Blueprints/Room/yaoqing/jiaohu/character_icon/kaesi/kaesi_ltx.kaesi_ltx",
           "SubPathString": ""
         },
         "HomeGuestImage": {
@@ -15239,11 +15266,11 @@
         "ActionTag": {
           "TagName": "RoomAI.Behavior.holdhand_m"
         },
-        "MediaId": "None",
+        "MediaId": "exe_tx",
         "IsSingleMotion": false,
         "CanUseOutRoamVolume": true,
         "CloseUIImmediately": false,
-        "MotionType": "EMotionType::NoneMotionType"
+        "MotionType": "EMotionType::Fellow"
       },
       "-------------------------------------------": {
         "PreviewImage": {
