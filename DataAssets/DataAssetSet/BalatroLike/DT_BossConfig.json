@@ -555,17 +555,17 @@
       "NpcChallenge06BossAct2": {
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
-          "Key": "BossBlind_CongestionPenalty",
-          "SourceString": "拥堵问责",
-          "LocalizedString": "拥堵问责"
+          "Key": "BossBlind_RelocationBan",
+          "SourceString": "迁改禁令",
+          "LocalizedString": "迁改禁令"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
-          "Key": "BossBlind_CongestionPenalty_desc",
-          "SourceString": "若本次结算产生拥堵，本次结算的积分归零",
-          "LocalizedString": "若本次结算产生拥堵，本次结算的积分归零"
+          "Key": "BossBlind_RelocationBan_desc",
+          "SourceString": "本关卡内所有建筑附加「钉子」效果",
+          "LocalizedString": "本关卡内所有建筑附加「钉子」效果"
         },
-        "Type": "EHTBalatroBossDebuff::CongestionPenalty",
+        "Type": "EHTBalatroBossDebuff::NailAll",
         "MinAnte": 2,
         "Weight": 0.0,
         "bEnabled": true,
@@ -573,26 +573,6 @@
         "bHighRiseScoringRuleConfirmed": false
       },
       "NpcChallenge07BossAct1": {
-        "DisplayName": {
-          "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
-          "Key": "BossBlind_BusinessTax",
-          "SourceString": "经营税",
-          "LocalizedString": "经营税"
-        },
-        "Description": {
-          "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
-          "Key": "BossBlind_BusinessTax_desc",
-          "SourceString": "本局所有来源产生的积分减少25%",
-          "LocalizedString": "本局所有来源产生的积分减少25%"
-        },
-        "Type": "EHTBalatroBossDebuff::TrafficTax",
-        "MinAnte": 1,
-        "Weight": 0.0,
-        "bEnabled": true,
-        "TargetScoreFactor": 2.0,
-        "bHighRiseScoringRuleConfirmed": false
-      },
-      "NpcChallenge07BossAct2": {
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_SectorDebt",
@@ -606,13 +586,13 @@
           "LocalizedString": "牌堆内数量最多的主题建筑附加「欠款」效果"
         },
         "Type": "EHTBalatroBossDebuff::DebtDominant",
-        "MinAnte": 2,
+        "MinAnte": 1,
         "Weight": 0.0,
         "bEnabled": true,
         "TargetScoreFactor": 2.0,
         "bHighRiseScoringRuleConfirmed": false
       },
-      "NpcChallenge08BossAct1": {
+      "NpcChallenge07BossAct2": {
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
           "Key": "BossBlind_BusinessTax",
@@ -626,6 +606,26 @@
           "LocalizedString": "本局所有来源产生的积分减少25%"
         },
         "Type": "EHTBalatroBossDebuff::TrafficTax",
+        "MinAnte": 2,
+        "Weight": 0.0,
+        "bEnabled": true,
+        "TargetScoreFactor": 2.0,
+        "bHighRiseScoringRuleConfirmed": false
+      },
+      "NpcChallenge08BossAct1": {
+        "DisplayName": {
+          "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
+          "Key": "BossBlind_PollutionIncident",
+          "SourceString": "污染事件",
+          "LocalizedString": "污染事件"
+        },
+        "Description": {
+          "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
+          "Key": "BossBlind_PollutionIncident_desc",
+          "SourceString": "本关卡内所有建筑附加「污染」效果",
+          "LocalizedString": "本关卡内所有建筑附加「污染」效果"
+        },
+        "Type": "EHTBalatroBossDebuff::PollutionAll",
         "MinAnte": 1,
         "Weight": 0.0,
         "bEnabled": true,
@@ -635,17 +635,17 @@
       "NpcChallenge08BossAct2": {
         "DisplayName": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
-          "Key": "BossBlind_CongestionPenalty",
-          "SourceString": "拥堵问责",
-          "LocalizedString": "拥堵问责"
+          "Key": "BossBlind_BusinessTax",
+          "SourceString": "经营税",
+          "LocalizedString": "经营税"
         },
         "Description": {
           "TableId": "/Game/Text/ST_BalatroLike.ST_BalatroLike",
-          "Key": "BossBlind_CongestionPenalty_desc",
-          "SourceString": "若本次结算产生拥堵，本次结算的积分归零",
-          "LocalizedString": "若本次结算产生拥堵，本次结算的积分归零"
+          "Key": "BossBlind_BusinessTax_desc",
+          "SourceString": "本局所有来源产生的积分减少25%",
+          "LocalizedString": "本局所有来源产生的积分减少25%"
         },
-        "Type": "EHTBalatroBossDebuff::CongestionPenalty",
+        "Type": "EHTBalatroBossDebuff::TrafficTax",
         "MinAnte": 2,
         "Weight": 0.0,
         "bEnabled": true,
