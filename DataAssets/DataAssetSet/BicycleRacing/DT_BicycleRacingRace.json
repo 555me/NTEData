@@ -1,0 +1,917 @@
+[
+  {
+    "Type": "DataTable",
+    "Name": "DT_BicycleRacingRace",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'DataTable'",
+    "Package": "/Game/DataAssets/DataAssetSet/BicycleRacing/DT_BicycleRacingRace",
+    "Properties": {
+      "RowStruct": {
+        "ObjectName": "Class'BicycleRacingRaceData'",
+        "ObjectPath": "/Script/HTGame"
+      }
+    },
+    "Rows": {
+      "race_1": {
+        "RaceName": {
+          "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+          "Key": "BicycleRacing_Race1_Name",
+          "SourceString": "环蓝羽鸦骑行线",
+          "LocalizedString": "环蓝羽鸦骑行线"
+        },
+        "RaceImage": {
+          "AssetPathName": "/Game/UI/UI/BicycleRacing/Race/Race_01.Race_01",
+          "SubPathString": ""
+        },
+        "BgImage": {
+          "AssetPathName": "/Game/UI/UI/BicycleRacing/Race/Race_01_Big.Race_01_Big",
+          "SubPathString": ""
+        },
+        "RaceMapIcon": {
+          "AssetPathName": "/Game/UI/UI/RaceCar/map/UI_Racing_Map_ZiXingChe01.UI_Racing_Map_ZiXingChe01",
+          "SubPathString": ""
+        },
+        "SortOrder": 1,
+        "LockWeather": "EWeatherIndex::Weather_Sunny",
+        "RaceConditionArray": [
+          {
+            "ConditionType": "EBicycleRacingConditionType::Finish",
+            "ObjectiveText": {
+              "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+              "Key": "BicycleRacing_Condition1_Finish",
+              "SourceString": "<!>限时抵达终点",
+              "LocalizedString": "<!>限时抵达终点"
+            },
+            "RewardDropID": "FunnyBikeAward1"
+          },
+          {
+            "CoinCount": 20,
+            "ConditionType": "EBicycleRacingConditionType::CollectCoins",
+            "ObjectiveText": {
+              "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+              "Key": "BicycleRacing_Condition2_Coins1",
+              "SourceString": "<!>收集20枚纪念币",
+              "LocalizedString": "<!>收集20枚纪念币"
+            },
+            "RewardDropID": "FunnyBikeAward2"
+          },
+          {
+            "CoinCount": 30,
+            "ConditionType": "EBicycleRacingConditionType::CollectCoins",
+            "ObjectiveText": {
+              "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+              "Key": "BicycleRacing_Condition3_Coins2",
+              "SourceString": "<!>收集30枚纪念币",
+              "LocalizedString": "<!>收集30枚纪念币"
+            },
+            "RewardDropID": "FunnyBikeAward3"
+          }
+        ],
+        "OpenOffsetSeconds": 0,
+        "TimeLimitSeconds": 1800.0,
+        "TrackLength": 0.0,
+        "NpcTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -263176.84,
+            "Y": 99701.04,
+            "Z": 5403.614
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "NpcBelongsLevel": "XL_map_bigworld_test",
+        "MapIconID": "BicycleRacing",
+        "LayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/WorldDataLayer/BicycleRacing/BicycleRacing_001.BicycleRacing_001",
+            "SubPathString": ""
+          }
+        ],
+        "TransferedLoadLayerAssets": [],
+        "LeastCompleteTime": 0.0,
+        "SuccessSequence": {
+          "AssetPathName": "/Game/sequence_pack/CarRacing/Seq_BicycleRace_End.Seq_BicycleRace_End",
+          "SubPathString": ""
+        },
+        "SuccessSequenceSettings": {
+          "bDisableKeyboardInput": true,
+          "bHideUI": false,
+          "bHideCursor": false,
+          "bRecoverAllUIWhenEnd": true,
+          "bHideHeadUpInfo": true,
+          "bPauseCameraSwitch": true,
+          "bHideSpawnedNpc": true,
+          "bStopBehaviorTree": true,
+          "bHideVehicle": false,
+          "SpawnedNpcHideDistance": 3000.0,
+          "bHideSpawnedVisualActor": false,
+          "SpawnedVisualActorHideDistance": 3000.0,
+          "bStopToEnd": true,
+          "BackwardFrameStopTo": 6,
+          "bCheckSafeDistanceToPlayer": true,
+          "bDontSendClientSideCameraUpdatesToServer": true,
+          "bShowBulletScreen": true,
+          "bPauseGameSound": false,
+          "bBestViewDistanceQuality": true,
+          "CantSkipTime": -1.0,
+          "bSkipNeedConfirm": true,
+          "bCanFinishWhenFadeInOut": true,
+          "bIsSequenceFadeIn": false,
+          "bIsSequenceFadeOut": false,
+          "FadeOutSequenceTime": 0.8,
+          "bUseTransformOrigin": false,
+          "TransformOriginActor": null,
+          "TransformOrigin": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "bBreakAllSkillMontange": true,
+          "bActuallyStopBeforeAnim": false,
+          "bResetCamera": true,
+          "bSyncCameraYaw": false,
+          "bForceAddToNewSpawnedTickGroup": true,
+          "ShowSimpleActorNum": 60,
+          "bIgnoreWeatherInRoom": false,
+          "bNeverSilent": true,
+          "bHandlePause": false,
+          "bInvitedNpcHidden": true,
+          "bCanInterruptWhenTransfer": false,
+          "bIgnorDialogue": true
+        },
+        "SuccessMovieSceneSettings": {
+          "bAutoPlay": false,
+          "LoopCount": {
+            "Value": 0
+          },
+          "TickInterval": {
+            "TickIntervalSeconds": 0.0,
+            "EvaluationBudgetMicroseconds": 0.0,
+            "bTickWhenPaused": false,
+            "bAllowRounding": true
+          },
+          "PlayRate": 1.0,
+          "StartTime": 0.0,
+          "bRandomStartTime": false,
+          "bDisableMovementInput": false,
+          "bDisableLookAtInput": false,
+          "bHidePlayer": false,
+          "bHideHud": false,
+          "bDisableCameraCuts": false,
+          "FinishCompletionStateOverride": "EMovieSceneCompletionModeOverride::None",
+          "bPauseAtEnd": false,
+          "bInheritTickIntervalFromOwner": true,
+          "bDynamicWeighting": false
+        }
+      },
+      "race_2": {
+        "RaceName": {
+          "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+          "Key": "BicycleRacing_Race2_Name",
+          "SourceString": "金花路骑行线",
+          "LocalizedString": "金花路骑行线"
+        },
+        "RaceImage": {
+          "AssetPathName": "/Game/UI/UI/BicycleRacing/Race/Race_02.Race_02",
+          "SubPathString": ""
+        },
+        "BgImage": {
+          "AssetPathName": "/Game/UI/UI/BicycleRacing/Race/Race_02_Big.Race_02_Big",
+          "SubPathString": ""
+        },
+        "RaceMapIcon": {
+          "AssetPathName": "/Game/UI/UI/RaceCar/map/UI_Racing_Map_ZiXingChe02.UI_Racing_Map_ZiXingChe02",
+          "SubPathString": ""
+        },
+        "SortOrder": 2,
+        "LockWeather": "EWeatherIndex::Weather_Sunny",
+        "RaceConditionArray": [
+          {
+            "ConditionType": "EBicycleRacingConditionType::Finish",
+            "ObjectiveText": {
+              "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+              "Key": "BicycleRacing_Condition1_Finish",
+              "SourceString": "<!>限时抵达终点",
+              "LocalizedString": "<!>限时抵达终点"
+            },
+            "RewardDropID": "FunnyBikeAward4"
+          },
+          {
+            "CoinCount": 20,
+            "ConditionType": "EBicycleRacingConditionType::CollectCoins",
+            "ObjectiveText": {
+              "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+              "Key": "BicycleRacing_Condition2_Coins1",
+              "SourceString": "<!>收集20枚纪念币",
+              "LocalizedString": "<!>收集20枚纪念币"
+            },
+            "RewardDropID": "FunnyBikeAward5"
+          },
+          {
+            "CoinCount": 30,
+            "ConditionType": "EBicycleRacingConditionType::CollectCoins",
+            "ObjectiveText": {
+              "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+              "Key": "BicycleRacing_Condition3_Coins2",
+              "SourceString": "<!>收集30枚纪念币",
+              "LocalizedString": "<!>收集30枚纪念币"
+            },
+            "RewardDropID": "FunnyBikeAward6"
+          }
+        ],
+        "OpenOffsetSeconds": 86400,
+        "TimeLimitSeconds": 1800.0,
+        "TrackLength": 0.0,
+        "NpcTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -277420.78,
+            "Y": -219555.12,
+            "Z": 28254.502
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "NpcBelongsLevel": "XL_map_bigworld_test",
+        "MapIconID": "BicycleRacing",
+        "LayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/WorldDataLayer/BicycleRacing/BicycleRacing_002.BicycleRacing_002",
+            "SubPathString": ""
+          }
+        ],
+        "TransferedLoadLayerAssets": [],
+        "LeastCompleteTime": 0.0,
+        "SuccessSequence": {
+          "AssetPathName": "/Game/sequence_pack/CarRacing/Seq_BicycleRace_End.Seq_BicycleRace_End",
+          "SubPathString": ""
+        },
+        "SuccessSequenceSettings": {
+          "bDisableKeyboardInput": true,
+          "bHideUI": false,
+          "bHideCursor": false,
+          "bRecoverAllUIWhenEnd": true,
+          "bHideHeadUpInfo": true,
+          "bPauseCameraSwitch": true,
+          "bHideSpawnedNpc": true,
+          "bStopBehaviorTree": true,
+          "bHideVehicle": false,
+          "SpawnedNpcHideDistance": 3000.0,
+          "bHideSpawnedVisualActor": false,
+          "SpawnedVisualActorHideDistance": 3000.0,
+          "bStopToEnd": true,
+          "BackwardFrameStopTo": 6,
+          "bCheckSafeDistanceToPlayer": true,
+          "bDontSendClientSideCameraUpdatesToServer": true,
+          "bShowBulletScreen": true,
+          "bPauseGameSound": false,
+          "bBestViewDistanceQuality": true,
+          "CantSkipTime": -1.0,
+          "bSkipNeedConfirm": true,
+          "bCanFinishWhenFadeInOut": true,
+          "bIsSequenceFadeIn": false,
+          "bIsSequenceFadeOut": false,
+          "FadeOutSequenceTime": 0.8,
+          "bUseTransformOrigin": false,
+          "TransformOriginActor": null,
+          "TransformOrigin": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "bBreakAllSkillMontange": true,
+          "bActuallyStopBeforeAnim": false,
+          "bResetCamera": true,
+          "bSyncCameraYaw": false,
+          "bForceAddToNewSpawnedTickGroup": true,
+          "ShowSimpleActorNum": 60,
+          "bIgnoreWeatherInRoom": false,
+          "bNeverSilent": true,
+          "bHandlePause": false,
+          "bInvitedNpcHidden": true,
+          "bCanInterruptWhenTransfer": false,
+          "bIgnorDialogue": true
+        },
+        "SuccessMovieSceneSettings": {
+          "bAutoPlay": false,
+          "LoopCount": {
+            "Value": 0
+          },
+          "TickInterval": {
+            "TickIntervalSeconds": 0.0,
+            "EvaluationBudgetMicroseconds": 0.0,
+            "bTickWhenPaused": false,
+            "bAllowRounding": true
+          },
+          "PlayRate": 1.0,
+          "StartTime": 0.0,
+          "bRandomStartTime": false,
+          "bDisableMovementInput": false,
+          "bDisableLookAtInput": false,
+          "bHidePlayer": false,
+          "bHideHud": false,
+          "bDisableCameraCuts": false,
+          "FinishCompletionStateOverride": "EMovieSceneCompletionModeOverride::None",
+          "bPauseAtEnd": false,
+          "bInheritTickIntervalFromOwner": true,
+          "bDynamicWeighting": false
+        }
+      },
+      "race_3": {
+        "RaceName": {
+          "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+          "Key": "BicycleRacing_Race3_Name",
+          "SourceString": "维拉尔角骑行线",
+          "LocalizedString": "维拉尔角骑行线"
+        },
+        "RaceImage": {
+          "AssetPathName": "/Game/UI/UI/BicycleRacing/Race/Race_03.Race_03",
+          "SubPathString": ""
+        },
+        "BgImage": {
+          "AssetPathName": "/Game/UI/UI/BicycleRacing/Race/Race_03_Big.Race_03_Big",
+          "SubPathString": ""
+        },
+        "RaceMapIcon": {
+          "AssetPathName": "/Game/UI/UI/RaceCar/map/UI_Racing_Map_009_3.UI_Racing_Map_009_3",
+          "SubPathString": ""
+        },
+        "SortOrder": 3,
+        "LockWeather": "EWeatherIndex::Weather_Sunny",
+        "RaceConditionArray": [
+          {
+            "ConditionType": "EBicycleRacingConditionType::Finish",
+            "ObjectiveText": {
+              "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+              "Key": "BicycleRacing_Condition1_Finish",
+              "SourceString": "<!>限时抵达终点",
+              "LocalizedString": "<!>限时抵达终点"
+            },
+            "RewardDropID": "FunnyBikeAward7"
+          },
+          {
+            "CoinCount": 20,
+            "ConditionType": "EBicycleRacingConditionType::CollectCoins",
+            "ObjectiveText": {
+              "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+              "Key": "BicycleRacing_Condition2_Coins1",
+              "SourceString": "<!>收集20枚纪念币",
+              "LocalizedString": "<!>收集20枚纪念币"
+            },
+            "RewardDropID": "FunnyBikeAward8"
+          },
+          {
+            "CoinCount": 30,
+            "ConditionType": "EBicycleRacingConditionType::CollectCoins",
+            "ObjectiveText": {
+              "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+              "Key": "BicycleRacing_Condition3_Coins2",
+              "SourceString": "<!>收集30枚纪念币",
+              "LocalizedString": "<!>收集30枚纪念币"
+            },
+            "RewardDropID": "FunnyBikeAward9"
+          }
+        ],
+        "OpenOffsetSeconds": 172800,
+        "TimeLimitSeconds": 1800.0,
+        "TrackLength": 0.0,
+        "NpcTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -98538.42,
+            "Y": -103311.32,
+            "Z": 26406.822
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "NpcBelongsLevel": "XL_map_bigworld_test",
+        "MapIconID": "BicycleRacing",
+        "LayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/WorldDataLayer/BicycleRacing/BicycleRacing_003.BicycleRacing_003",
+            "SubPathString": ""
+          }
+        ],
+        "TransferedLoadLayerAssets": [],
+        "LeastCompleteTime": 0.0,
+        "SuccessSequence": {
+          "AssetPathName": "/Game/sequence_pack/CarRacing/Seq_BicycleRace_End.Seq_BicycleRace_End",
+          "SubPathString": ""
+        },
+        "SuccessSequenceSettings": {
+          "bDisableKeyboardInput": true,
+          "bHideUI": false,
+          "bHideCursor": false,
+          "bRecoverAllUIWhenEnd": true,
+          "bHideHeadUpInfo": true,
+          "bPauseCameraSwitch": true,
+          "bHideSpawnedNpc": true,
+          "bStopBehaviorTree": true,
+          "bHideVehicle": false,
+          "SpawnedNpcHideDistance": 3000.0,
+          "bHideSpawnedVisualActor": false,
+          "SpawnedVisualActorHideDistance": 3000.0,
+          "bStopToEnd": true,
+          "BackwardFrameStopTo": 6,
+          "bCheckSafeDistanceToPlayer": true,
+          "bDontSendClientSideCameraUpdatesToServer": true,
+          "bShowBulletScreen": true,
+          "bPauseGameSound": false,
+          "bBestViewDistanceQuality": true,
+          "CantSkipTime": -1.0,
+          "bSkipNeedConfirm": true,
+          "bCanFinishWhenFadeInOut": true,
+          "bIsSequenceFadeIn": false,
+          "bIsSequenceFadeOut": false,
+          "FadeOutSequenceTime": 0.8,
+          "bUseTransformOrigin": false,
+          "TransformOriginActor": null,
+          "TransformOrigin": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "bBreakAllSkillMontange": true,
+          "bActuallyStopBeforeAnim": false,
+          "bResetCamera": true,
+          "bSyncCameraYaw": false,
+          "bForceAddToNewSpawnedTickGroup": true,
+          "ShowSimpleActorNum": 60,
+          "bIgnoreWeatherInRoom": false,
+          "bNeverSilent": true,
+          "bHandlePause": false,
+          "bInvitedNpcHidden": true,
+          "bCanInterruptWhenTransfer": false,
+          "bIgnorDialogue": true
+        },
+        "SuccessMovieSceneSettings": {
+          "bAutoPlay": false,
+          "LoopCount": {
+            "Value": 0
+          },
+          "TickInterval": {
+            "TickIntervalSeconds": 0.0,
+            "EvaluationBudgetMicroseconds": 0.0,
+            "bTickWhenPaused": false,
+            "bAllowRounding": true
+          },
+          "PlayRate": 1.0,
+          "StartTime": 0.0,
+          "bRandomStartTime": false,
+          "bDisableMovementInput": false,
+          "bDisableLookAtInput": false,
+          "bHidePlayer": false,
+          "bHideHud": false,
+          "bDisableCameraCuts": false,
+          "FinishCompletionStateOverride": "EMovieSceneCompletionModeOverride::None",
+          "bPauseAtEnd": false,
+          "bInheritTickIntervalFromOwner": true,
+          "bDynamicWeighting": false
+        }
+      },
+      "race_4": {
+        "RaceName": {
+          "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+          "Key": "BicycleRacing_Race4_Name",
+          "SourceString": "<!>赛道4",
+          "LocalizedString": "<!>赛道4"
+        },
+        "RaceImage": {
+          "AssetPathName": "/Game/UI/UI/BicycleRacing/Race/Race_03.Race_03",
+          "SubPathString": ""
+        },
+        "BgImage": {
+          "AssetPathName": "/Game/UI/UI/BicycleRacing/Race/Race_03_Big.Race_03_Big",
+          "SubPathString": ""
+        },
+        "RaceMapIcon": {
+          "AssetPathName": "/Game/UI/UI/RaceCar/map/UI_Racing_Map_005_1_R.UI_Racing_Map_005_1_R",
+          "SubPathString": ""
+        },
+        "SortOrder": 4,
+        "LockWeather": "EWeatherIndex::Weather_Sunny",
+        "RaceConditionArray": [
+          {
+            "ConditionType": "EBicycleRacingConditionType::Finish",
+            "ObjectiveText": {
+              "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+              "Key": "BicycleRacing_Condition1_Finish",
+              "SourceString": "<!>限时抵达终点",
+              "LocalizedString": "<!>限时抵达终点"
+            },
+            "RewardDropID": "FunnyBikeAward10"
+          },
+          {
+            "CoinCount": 20,
+            "ConditionType": "EBicycleRacingConditionType::CollectCoins",
+            "ObjectiveText": {
+              "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+              "Key": "BicycleRacing_Condition2_Coins1",
+              "SourceString": "<!>收集20枚纪念币",
+              "LocalizedString": "<!>收集20枚纪念币"
+            },
+            "RewardDropID": "FunnyBikeAward11"
+          },
+          {
+            "CoinCount": 30,
+            "ConditionType": "EBicycleRacingConditionType::CollectCoins",
+            "ObjectiveText": {
+              "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+              "Key": "BicycleRacing_Condition3_Coins2",
+              "SourceString": "<!>收集30枚纪念币",
+              "LocalizedString": "<!>收集30枚纪念币"
+            },
+            "RewardDropID": "FunnyBikeAward12"
+          }
+        ],
+        "OpenOffsetSeconds": 259200,
+        "TimeLimitSeconds": 1800.0,
+        "TrackLength": 0.0,
+        "NpcTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -289110.72,
+            "Y": 32753.377,
+            "Z": 13908.12
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "NpcBelongsLevel": "XL_map_bigworld_test",
+        "MapIconID": "BicycleRacing",
+        "LayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/WorldDataLayer/BicycleRacing/BicycleRacing_004.BicycleRacing_004",
+            "SubPathString": ""
+          }
+        ],
+        "TransferedLoadLayerAssets": [],
+        "LeastCompleteTime": 0.0,
+        "SuccessSequence": {
+          "AssetPathName": "/Game/sequence_pack/CarRacing/Seq_BicycleRace_End.Seq_BicycleRace_End",
+          "SubPathString": ""
+        },
+        "SuccessSequenceSettings": {
+          "bDisableKeyboardInput": true,
+          "bHideUI": false,
+          "bHideCursor": false,
+          "bRecoverAllUIWhenEnd": true,
+          "bHideHeadUpInfo": true,
+          "bPauseCameraSwitch": true,
+          "bHideSpawnedNpc": true,
+          "bStopBehaviorTree": true,
+          "bHideVehicle": false,
+          "SpawnedNpcHideDistance": 3000.0,
+          "bHideSpawnedVisualActor": false,
+          "SpawnedVisualActorHideDistance": 3000.0,
+          "bStopToEnd": true,
+          "BackwardFrameStopTo": 6,
+          "bCheckSafeDistanceToPlayer": true,
+          "bDontSendClientSideCameraUpdatesToServer": true,
+          "bShowBulletScreen": true,
+          "bPauseGameSound": false,
+          "bBestViewDistanceQuality": true,
+          "CantSkipTime": -1.0,
+          "bSkipNeedConfirm": true,
+          "bCanFinishWhenFadeInOut": true,
+          "bIsSequenceFadeIn": false,
+          "bIsSequenceFadeOut": false,
+          "FadeOutSequenceTime": 0.8,
+          "bUseTransformOrigin": false,
+          "TransformOriginActor": null,
+          "TransformOrigin": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "bBreakAllSkillMontange": true,
+          "bActuallyStopBeforeAnim": false,
+          "bResetCamera": true,
+          "bSyncCameraYaw": false,
+          "bForceAddToNewSpawnedTickGroup": true,
+          "ShowSimpleActorNum": 60,
+          "bIgnoreWeatherInRoom": false,
+          "bNeverSilent": true,
+          "bHandlePause": false,
+          "bInvitedNpcHidden": true,
+          "bCanInterruptWhenTransfer": false,
+          "bIgnorDialogue": true
+        },
+        "SuccessMovieSceneSettings": {
+          "bAutoPlay": false,
+          "LoopCount": {
+            "Value": 0
+          },
+          "TickInterval": {
+            "TickIntervalSeconds": 0.0,
+            "EvaluationBudgetMicroseconds": 0.0,
+            "bTickWhenPaused": false,
+            "bAllowRounding": true
+          },
+          "PlayRate": 1.0,
+          "StartTime": 0.0,
+          "bRandomStartTime": false,
+          "bDisableMovementInput": false,
+          "bDisableLookAtInput": false,
+          "bHidePlayer": false,
+          "bHideHud": false,
+          "bDisableCameraCuts": false,
+          "FinishCompletionStateOverride": "EMovieSceneCompletionModeOverride::None",
+          "bPauseAtEnd": false,
+          "bInheritTickIntervalFromOwner": true,
+          "bDynamicWeighting": false
+        }
+      },
+      "race_5": {
+        "RaceName": {
+          "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+          "Key": "BicycleRacing_Race5_Name",
+          "SourceString": "<!>赛道5",
+          "LocalizedString": "<!>赛道5"
+        },
+        "RaceImage": {
+          "AssetPathName": "/Game/UI/UI/BicycleRacing/Race/Race_03.Race_03",
+          "SubPathString": ""
+        },
+        "BgImage": {
+          "AssetPathName": "/Game/UI/UI/BicycleRacing/Race/Race_03_Big.Race_03_Big",
+          "SubPathString": ""
+        },
+        "RaceMapIcon": {
+          "AssetPathName": "/Game/UI/UI/RaceCar/map/UI_YH_Racing_Map_PVP2.UI_YH_Racing_Map_PVP2",
+          "SubPathString": ""
+        },
+        "SortOrder": 5,
+        "LockWeather": "EWeatherIndex::Weather_Sunny",
+        "RaceConditionArray": [
+          {
+            "ConditionType": "EBicycleRacingConditionType::Finish",
+            "ObjectiveText": {
+              "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+              "Key": "BicycleRacing_Condition1_Finish",
+              "SourceString": "<!>限时抵达终点",
+              "LocalizedString": "<!>限时抵达终点"
+            },
+            "RewardDropID": "FunnyBikeAward13"
+          },
+          {
+            "CoinCount": 20,
+            "ConditionType": "EBicycleRacingConditionType::CollectCoins",
+            "ObjectiveText": {
+              "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+              "Key": "BicycleRacing_Condition2_Coins1",
+              "SourceString": "<!>收集20枚纪念币",
+              "LocalizedString": "<!>收集20枚纪念币"
+            },
+            "RewardDropID": "FunnyBikeAward14"
+          },
+          {
+            "CoinCount": 30,
+            "ConditionType": "EBicycleRacingConditionType::CollectCoins",
+            "ObjectiveText": {
+              "TableId": "/Game/Text/ST_UI_Gyt.ST_UI_Gyt",
+              "Key": "BicycleRacing_Condition3_Coins2",
+              "SourceString": "<!>收集30枚纪念币",
+              "LocalizedString": "<!>收集30枚纪念币"
+            },
+            "RewardDropID": "FunnyBikeAward15"
+          }
+        ],
+        "OpenOffsetSeconds": 345600,
+        "TimeLimitSeconds": 1800.0,
+        "TrackLength": 0.0,
+        "NpcTransform": {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -290825.84,
+            "Y": -42637.66,
+            "Z": 15825.734
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        "NpcBelongsLevel": "XL_map_bigworld_test",
+        "MapIconID": "BicycleRacing",
+        "LayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/WorldDataLayer/BicycleRacing/BicycleRacing_005.BicycleRacing_005",
+            "SubPathString": ""
+          }
+        ],
+        "TransferedLoadLayerAssets": [],
+        "LeastCompleteTime": 0.0,
+        "SuccessSequence": {
+          "AssetPathName": "/Game/sequence_pack/CarRacing/Seq_BicycleRace_End.Seq_BicycleRace_End",
+          "SubPathString": ""
+        },
+        "SuccessSequenceSettings": {
+          "bDisableKeyboardInput": true,
+          "bHideUI": false,
+          "bHideCursor": false,
+          "bRecoverAllUIWhenEnd": true,
+          "bHideHeadUpInfo": true,
+          "bPauseCameraSwitch": true,
+          "bHideSpawnedNpc": true,
+          "bStopBehaviorTree": true,
+          "bHideVehicle": false,
+          "SpawnedNpcHideDistance": 3000.0,
+          "bHideSpawnedVisualActor": false,
+          "SpawnedVisualActorHideDistance": 3000.0,
+          "bStopToEnd": true,
+          "BackwardFrameStopTo": 6,
+          "bCheckSafeDistanceToPlayer": true,
+          "bDontSendClientSideCameraUpdatesToServer": true,
+          "bShowBulletScreen": true,
+          "bPauseGameSound": false,
+          "bBestViewDistanceQuality": true,
+          "CantSkipTime": -1.0,
+          "bSkipNeedConfirm": true,
+          "bCanFinishWhenFadeInOut": true,
+          "bIsSequenceFadeIn": false,
+          "bIsSequenceFadeOut": false,
+          "FadeOutSequenceTime": 0.8,
+          "bUseTransformOrigin": false,
+          "TransformOriginActor": null,
+          "TransformOrigin": {
+            "Rotation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0,
+              "W": 1.0,
+              "IsNormalized": true,
+              "Size": 1.0,
+              "SizeSquared": 1.0
+            },
+            "Translation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "Scale3D": {
+              "X": 1.0,
+              "Y": 1.0,
+              "Z": 1.0
+            }
+          },
+          "bBreakAllSkillMontange": true,
+          "bActuallyStopBeforeAnim": false,
+          "bResetCamera": true,
+          "bSyncCameraYaw": false,
+          "bForceAddToNewSpawnedTickGroup": true,
+          "ShowSimpleActorNum": 60,
+          "bIgnoreWeatherInRoom": false,
+          "bNeverSilent": true,
+          "bHandlePause": false,
+          "bInvitedNpcHidden": true,
+          "bCanInterruptWhenTransfer": false,
+          "bIgnorDialogue": true
+        },
+        "SuccessMovieSceneSettings": {
+          "bAutoPlay": false,
+          "LoopCount": {
+            "Value": 0
+          },
+          "TickInterval": {
+            "TickIntervalSeconds": 0.0,
+            "EvaluationBudgetMicroseconds": 0.0,
+            "bTickWhenPaused": false,
+            "bAllowRounding": true
+          },
+          "PlayRate": 1.0,
+          "StartTime": 0.0,
+          "bRandomStartTime": false,
+          "bDisableMovementInput": false,
+          "bDisableLookAtInput": false,
+          "bHidePlayer": false,
+          "bHideHud": false,
+          "bDisableCameraCuts": false,
+          "FinishCompletionStateOverride": "EMovieSceneCompletionModeOverride::None",
+          "bPauseAtEnd": false,
+          "bInheritTickIntervalFromOwner": true,
+          "bDynamicWeighting": false
+        }
+      }
+    }
+  }
+]

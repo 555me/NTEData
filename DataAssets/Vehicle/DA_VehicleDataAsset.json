@@ -1041,6 +1041,38 @@
               }
             }
           }
+        },
+        {
+          "Key": "Vehicle054",
+          "Value": {
+            "SequencePointID": "Vehicle026",
+            "SequencePlayerTransferPointID": "None",
+            "BuyVehicleSequence": {
+              "AssetPathName": "/Game/Blueprints/Level/SingleLevel/fangche/sea_fangche_seq.sea_fangche_seq",
+              "SubPathString": ""
+            },
+            "VehicleSpawnTransform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            }
+          }
         }
       ],
       "BuyBoatFixedIconId2Sequence": [
@@ -1133,7 +1165,17 @@
       "ShopVehicleIconName": "Shop_Core_1",
       "ShopBoatModifyJumpId": "Shop_Core_6_map",
       "GetVehicleGuideID": "ChoiceCar",
-      "MaintainCost": null,
+      "VehicleSequenceTransform": {
+        "Translation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": -400000.0
+        }
+      },
+      "MaintainCost": {
+        "ObjectName": "CurveTable'CV_VehicleProps'",
+        "ObjectPath": "/Game/DataTable/Vehicle/CV_VehicleProps.0"
+      },
       "TycoonEditNumberRightId": "vehicle_number",
       "TycoonEditNumberUnlockTip": {
         "TableId": "/Game/Text/ST_Ui.ST_Ui",
@@ -1411,6 +1453,36 @@
           "Value": {
             "EntityConfig": {
               "AssetPathName": "/Game/Characters/Vehicle/DataAssets/Module/DA_Vehicle_031b_Module.DA_Vehicle_031b_Module",
+              "SubPathString": ""
+            },
+            "Proportion": 1.0
+          }
+        },
+        {
+          "Key": "Vehicle054",
+          "Value": {
+            "EntityConfig": {
+              "AssetPathName": "/Game/DataAssets/Vehicle/DA_Vehicle_054_Module.DA_Vehicle_054_Module",
+              "SubPathString": ""
+            },
+            "Proportion": 1.0
+          }
+        },
+        {
+          "Key": "vehicle027",
+          "Value": {
+            "EntityConfig": {
+              "AssetPathName": "/Game/Characters/Vehicle/DataAssets/Module/DA_Vehicle_027_Module.DA_Vehicle_027_Module",
+              "SubPathString": ""
+            },
+            "Proportion": 1.0
+          }
+        },
+        {
+          "Key": "vehicle059",
+          "Value": {
+            "EntityConfig": {
+              "AssetPathName": "/Game/Characters/Vehicle/DataAssets/Module/DA_Vehicle_059_Module.DA_Vehicle_059_Module",
               "SubPathString": ""
             },
             "Proportion": 1.0

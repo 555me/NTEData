@@ -13,6 +13,7 @@
     },
     "Rows": {
       "--钨丝3接取--": {
+        "bEnabled": false,
         "QuestId": "None",
         "QuestName": {
           "CultureInvariantString": null
@@ -94,6 +95,7 @@
         }
       },
       "S113000": {
+        "bEnabled": true,
         "QuestId": "S113000",
         "QuestName": {
           "Namespace": "",
@@ -132,9 +134,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "505DA4A340059340380C82856EC003A9",
-              "SourceString": "等待到第二天",
-              "LocalizedString": "等待到第二天"
+              "Key": "FC8DA2D44E12F1D2FD2F4C86D26BD235",
+              "SourceString": "<!>等待到第二天",
+              "LocalizedString": "<!>等待到第二天"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -192,7 +194,8 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "S113000_1"
+          "S113000_1",
+          "S113000_2"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -231,6 +234,7 @@
         }
       },
       "S113000_1": {
+        "bEnabled": true,
         "QuestId": "S113000_1",
         "QuestName": {
           "Namespace": "",
@@ -363,7 +367,142 @@
           "CultureInvariantString": null
         }
       },
+      "S113000_2": {
+        "bEnabled": true,
+        "QuestId": "S113000_2",
+        "QuestName": {
+          "Namespace": "",
+          "Key": "0FF070AE4FC20A643E3ACFA6D342D7ED",
+          "SourceString": "<!>钨丝3预热短信2",
+          "LocalizedString": "<!>钨丝3预热短信2"
+        },
+        "ChapterID": "SU020_02",
+        "ChapterProgress": -1.0,
+        "DisplayMapName": "None",
+        "TrackMapName": "XL_map_bigworld_test",
+        "BelongsGameplayAreaID": "None",
+        "BelongsFloorArea": "None",
+        "floor": 0,
+        "bNeedCrossBox": false,
+        "bProgressNeedTrack": false,
+        "bAllowPukalandCancelTracking": true,
+        "ObjectivesInfo": [
+          {
+            "ConvoyProtectTime": 120.0,
+            "ConvoyLocation": {
+              "X": 0.0,
+              "Y": 0.0,
+              "Z": 0.0
+            },
+            "bBindOnTracking": true,
+            "ObjectiveID": "1",
+            "ObjectiveTips": "",
+            "ObjectiveType": "EObjectiveType::EOT_CONVOY",
+            "Amount": 1,
+            "TargetType": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "MonsterTrackIcon": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "TargetTag": "None",
+            "Optional": false,
+            "Description": {
+              "CultureInvariantString": null
+            },
+            "CompletedDescription": {
+              "CultureInvariantString": null
+            },
+            "NeedShowProgress": false,
+            "bHideTrackIndicatorInFightState": true,
+            "IntroduceInfo": null,
+            "bOnlyInClient": false,
+            "TrackInfo": null,
+            "CompleteTeleportID": "None",
+            "CompleteTeleport": null,
+            "CompleteCameraRotation": null,
+            "CompleteDistance": null,
+            "ShortcutJumpData": null
+          }
+        ],
+        "QuestType": "EQuestType::EQT_EASTER_EGG",
+        "bNeedRedpoint": false,
+        "bLoop": false,
+        "ObjectiveType": "EQuestProcessType::EQPT_SEQUENCE",
+        "bMainQuestAutoSpeak": true,
+        "bShowQuestAcceptTips": false,
+        "bShowQuestCompleteTip": false,
+        "HideOrShowMainFormWidgets": null,
+        "bHideQuestMark": false,
+        "bHideTrackMark": false,
+        "ShowAcceptMsg": false,
+        "ShowSubmitMsg": false,
+        "bNeedPlayAnimation": true,
+        "bUseSpecialQuestSettleUI": false,
+        "bForceHybridQuest": false,
+        "PanelDescription": {
+          "CultureInvariantString": null
+        },
+        "UnlockTeleportID": "None",
+        "BuffInfo": null,
+        "TrackQuestConditionRange": null,
+        "TrackConditionList": [],
+        "PreQuests": [
+          {
+            "PreQuestName": "S113000",
+            "ObjectiveID": "1"
+          }
+        ],
+        "PreQuestConditionType": "EQuestConditionType::And",
+        "NeedLevel": 0,
+        "NeedYahahaID": "None",
+        "NeedVisionID": "None",
+        "NeedTycoonLevel": 0,
+        "AcceptQuestConditionRange": null,
+        "NeedConditionType": "EQuestConditionType::And",
+        "bNotSatisfyCanNotAccept": false,
+        "SatisfyData": null,
+        "LimitMapName": "None",
+        "QuestResetTime": null,
+        "FailedData": null,
+        "NextQuests": [],
+        "bAutoNext": true,
+        "NeedSubmit": false,
+        "PatcherTag": "None",
+        "QuestSubmitDescription": {
+          "CultureInvariantString": null
+        },
+        "SubmitConsume": null,
+        "UIParamString": "",
+        "bFreezeSinPoint": false,
+        "bNeedTmporaryTrack": true,
+        "bForceTrack": false,
+        "bForceTrackExceptMain": false,
+        "NeedIgnoreFavorabilityNPCWhenTracking": false,
+        "bCanMainQuestChangeTrack": false,
+        "LikeabilityData": {
+          "ActiveChatItemID": "zhiansuo_b_1",
+          "AcceptChatItemID": "None",
+          "PushChatItemIDs": []
+        },
+        "QuestAward": null,
+        "QuestTimeLock": null,
+        "QuestWeatherLock": null,
+        "ReloadLocation": null,
+        "TrialCharacterID": "None",
+        "ActivateYahahaID": "None",
+        "SubmitActivateYahahaIDs": [],
+        "AcceptActivateYahahaIDs": [],
+        "ActivateFogID": "None",
+        "bChangeTrackAnim": false,
+        "CustomTrackText": {
+          "CultureInvariantString": null
+        }
+      },
       "S1130001": {
+        "bEnabled": true,
         "QuestId": "S1130001",
         "QuestName": {
           "Namespace": "",
@@ -508,6 +647,7 @@
         }
       },
       "S1130002": {
+        "bEnabled": true,
         "QuestId": "S1130002",
         "QuestName": {
           "Namespace": "",
@@ -608,7 +748,16 @@
         "BuffInfo": null,
         "TrackQuestConditionRange": null,
         "TrackConditionList": [],
-        "PreQuests": [],
+        "PreQuests": [
+          {
+            "PreQuestName": "S1130001",
+            "ObjectiveID": "1"
+          },
+          {
+            "PreQuestName": "S111329",
+            "ObjectiveID": "1"
+          }
+        ],
         "PreQuestConditionType": "EQuestConditionType::And",
         "NeedLevel": 0,
         "NeedYahahaID": "None",
@@ -654,6 +803,7 @@
         }
       },
       "--进地图--": {
+        "bEnabled": false,
         "QuestId": "None",
         "QuestName": {
           "CultureInvariantString": null
@@ -735,6 +885,7 @@
         }
       },
       "S113001": {
+        "bEnabled": true,
         "QuestId": "S113001",
         "QuestName": {
           "Namespace": "",
@@ -838,7 +989,12 @@
         "BuffInfo": null,
         "TrackQuestConditionRange": null,
         "TrackConditionList": [],
-        "PreQuests": [],
+        "PreQuests": [
+          {
+            "PreQuestName": "S1130002",
+            "ObjectiveID": "1"
+          }
+        ],
         "PreQuestConditionType": "EQuestConditionType::And",
         "NeedLevel": 0,
         "NeedYahahaID": "None",
@@ -869,7 +1025,28 @@
         "NeedIgnoreFavorabilityNPCWhenTracking": false,
         "bCanMainQuestChangeTrack": false,
         "LikeabilityData": null,
-        "QuestAward": null,
+        "QuestAward": {
+          "AwardGroupID": "None",
+          "SimpleAwards": [
+            {
+              "UniqueID": {
+                "solt": 0,
+                "serial": 0
+              },
+              "ItemID": "MuseumStory_Lamp03_Candle",
+              "Amount": 1,
+              "bHiddenAmount": false,
+              "bIsReplaceItem": false,
+              "ExtraItemNetInfo": {
+                "RandomBaseModifyData": [],
+                "RandomModifyData": []
+              },
+              "AwardItemType": "EItemType::ITEM_TYPE_NONE"
+            }
+          ],
+          "bShowAwardWindow": true,
+          "bShowInPanel": false
+        },
         "QuestTimeLock": null,
         "QuestWeatherLock": null,
         "ReloadLocation": {
@@ -896,6 +1073,7 @@
         }
       },
       "S113002": {
+        "bEnabled": true,
         "QuestId": "S113002",
         "QuestName": {
           "Namespace": "",
@@ -925,7 +1103,7 @@
             "ObjectiveType": "EObjectiveType::EOT_TALK",
             "Amount": 1,
             "TargetType": {
-              "AssetPathName": "",
+              "AssetPathName": "/Game/Blueprints/Level/Quest/ZWQ/s1130/s113002_postbox.s113002_postbox_C",
               "SubPathString": ""
             },
             "MonsterTrackIcon": {
@@ -950,9 +1128,9 @@
             "TrackInfo": {
               "bForceTrackLocation": false,
               "TrackLocation": {
-                "X": -3774.0,
-                "Y": 8061.9365,
-                "Z": -983.10864
+                "X": -6918.2354,
+                "Y": 8140.9756,
+                "Z": -1660.6194
               },
               "fRange": 0.0,
               "ShowCenter": false,
@@ -960,7 +1138,7 @@
               "TrackOffLocation": {
                 "X": 0.0,
                 "Y": 0.0,
-                "Z": 0.0
+                "Z": 60.0
               },
               "TrackMapName": "DLC_Lamp_Story3",
               "bNeedCrossBox": false,
@@ -1021,7 +1199,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s113003"
+          "S113003"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -1044,9 +1222,9 @@
         "ReloadLocation": {
           "LevelName": "DLC_Lamp_Story3",
           "Location": {
-            "X": -5213.0,
-            "Y": 8331.0,
-            "Z": -730.0
+            "X": -7018.24,
+            "Y": 8120.98,
+            "Z": -1700.62
           },
           "Rotator": {
             "Pitch": 0.0,
@@ -1064,8 +1242,9 @@
           "CultureInvariantString": null
         }
       },
-      "s113003": {
-        "QuestId": "s113003",
+      "S113003": {
+        "bEnabled": true,
+        "QuestId": "S113003",
         "QuestName": {
           "Namespace": "",
           "Key": "E8C3AF7E40DD6640587C11B54DC90E32",
@@ -1096,7 +1275,7 @@
             "ObjectiveType": "EObjectiveType::EOT_CONVOY",
             "Amount": 1,
             "TargetType": {
-              "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_Sub/NPC_10309/BP_NPC_10309_S113003.BP_NPC_10309_S113003_C",
+              "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_Sub/NPC_Sub_103/NPC_10310/BP_NPC_10310.BP_NPC_10310_C",
               "SubPathString": ""
             },
             "MonsterTrackIcon": {
@@ -1288,9 +1467,9 @@
         "ReloadLocation": {
           "LevelName": "DLC_Lamp_Story3",
           "Location": {
-            "X": -5213.0,
-            "Y": 8331.0,
-            "Z": -733.0
+            "X": -7018.24,
+            "Y": 8120.98,
+            "Z": -1700.62
           },
           "Rotator": {
             "Pitch": 0.0,
@@ -1309,6 +1488,7 @@
         }
       },
       "S113004": {
+        "bEnabled": true,
         "QuestId": "S113004",
         "QuestName": {
           "Namespace": "",
@@ -1335,7 +1515,7 @@
             "ObjectiveType": "EObjectiveType::EOT_ARRIVE_AREA",
             "Amount": 1,
             "TargetType": {
-              "AssetPathName": "",
+              "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_Sub/NPC_Sub_103/NPC_10310/BP_NPC_10310.BP_NPC_10310_C",
               "SubPathString": ""
             },
             "MonsterTrackIcon": {
@@ -1360,9 +1540,9 @@
             "TrackInfo": {
               "bForceTrackLocation": false,
               "TrackLocation": {
-                "X": -20.0449,
-                "Y": 18720.104,
-                "Z": -732.8181
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
               },
               "fRange": 0.0,
               "ShowCenter": false,
@@ -1411,7 +1591,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s113003",
+            "PreQuestName": "S113003",
             "ObjectiveID": "1"
           }
         ],
@@ -1428,7 +1608,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s113005"
+          "S113005"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -1448,7 +1628,19 @@
         "QuestAward": null,
         "QuestTimeLock": null,
         "QuestWeatherLock": null,
-        "ReloadLocation": null,
+        "ReloadLocation": {
+          "LevelName": "DLC_Lamp_Story3",
+          "Location": {
+            "X": -7018.24,
+            "Y": 8120.98,
+            "Z": -1700.62
+          },
+          "Rotator": {
+            "Pitch": 0.0,
+            "Yaw": 0.0,
+            "Roll": 0.0
+          }
+        },
         "TrialCharacterID": "None",
         "ActivateYahahaID": "None",
         "SubmitActivateYahahaIDs": [],
@@ -1459,8 +1651,9 @@
           "CultureInvariantString": null
         }
       },
-      "s113005": {
-        "QuestId": "s113005",
+      "S113005": {
+        "bEnabled": true,
+        "QuestId": "S113005",
         "QuestName": {
           "Namespace": "",
           "Key": "0DBC88D44E631DA0894C1B9917D242EF",
@@ -1489,7 +1682,7 @@
             "ObjectiveType": "EObjectiveType::EOT_TALK",
             "Amount": 1,
             "TargetType": {
-              "AssetPathName": "",
+              "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_Sub/NPC_10309/BP_NPC_10309_S113003.BP_NPC_10309_S113003_C",
               "SubPathString": ""
             },
             "MonsterTrackIcon": {
@@ -1582,7 +1775,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s113006"
+          "S113006"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -1613,8 +1806,9 @@
           "CultureInvariantString": null
         }
       },
-      "s113006": {
-        "QuestId": "s113006",
+      "S113006": {
+        "bEnabled": true,
+        "QuestId": "S113006",
         "QuestName": {
           "Namespace": "",
           "Key": "D3180FDB4F7E09262B3181A5477A4E9F",
@@ -1633,13 +1827,13 @@
         "bAllowPukalandCancelTracking": true,
         "ObjectivesInfo": [
           {
-            "StorySequenceID": "TempVedio",
+            "StorySequenceID": "S113006",
             "bNeedPlaySequenceEnd": true,
             "bCanAddProgress": true,
-            "bReloadReplay": false,
-            "bNeedInTargetMap": false,
-            "TargetMap": "",
-            "ObjectiveID": "None",
+            "bReloadReplay": true,
+            "bNeedInTargetMap": true,
+            "TargetMap": "DLC_Lamp_Story3",
+            "ObjectiveID": "1",
             "ObjectiveTips": "",
             "ObjectiveType": "EObjectiveType::EOT_SEQUENCE",
             "Amount": 1,
@@ -1673,16 +1867,16 @@
               },
               "CompletedRotation": {
                 "Pitch": 0.0,
-                "Yaw": 0.0,
+                "Yaw": 90.0,
                 "Roll": 0.0
               },
               "LoadingUIType": "ETransferLoadingUIType::AutoWaitLoading_FadeOut",
               "CameraRotation": {
                 "Pitch": 0.0,
-                "Yaw": 0.0,
+                "Yaw": 90.0,
                 "Roll": 0.0
               },
-              "bKeepPlayerRotation": true
+              "bKeepPlayerRotation": false
             },
             "CompleteCameraRotation": null,
             "CompleteDistance": null,
@@ -1706,9 +1900,9 @@
         "bForceHybridQuest": false,
         "PanelDescription": {
           "Namespace": "",
-          "Key": "4C067873479C273BEA6D819C86FF5117",
-          "SourceString": "使用钥匙打开别墅门",
-          "LocalizedString": "使用钥匙打开别墅门"
+          "Key": "0CEB3DB3471516C7813BE79C836F6DC2",
+          "SourceString": "<!>使用钥匙打开别墅门",
+          "LocalizedString": "<!>使用钥匙打开别墅门"
         },
         "UnlockTeleportID": "None",
         "BuffInfo": null,
@@ -1716,164 +1910,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s113005",
-            "ObjectiveID": "1"
-          }
-        ],
-        "PreQuestConditionType": "EQuestConditionType::And",
-        "NeedLevel": 0,
-        "NeedYahahaID": "None",
-        "NeedVisionID": "None",
-        "NeedTycoonLevel": 0,
-        "AcceptQuestConditionRange": null,
-        "NeedConditionType": "EQuestConditionType::And",
-        "bNotSatisfyCanNotAccept": false,
-        "SatisfyData": null,
-        "LimitMapName": "None",
-        "QuestResetTime": null,
-        "FailedData": null,
-        "NextQuests": [
-          "s113007"
-        ],
-        "bAutoNext": true,
-        "NeedSubmit": false,
-        "PatcherTag": "None",
-        "QuestSubmitDescription": {
-          "CultureInvariantString": null
-        },
-        "SubmitConsume": null,
-        "UIParamString": "",
-        "bFreezeSinPoint": false,
-        "bNeedTmporaryTrack": true,
-        "bForceTrack": false,
-        "bForceTrackExceptMain": false,
-        "NeedIgnoreFavorabilityNPCWhenTracking": false,
-        "bCanMainQuestChangeTrack": false,
-        "LikeabilityData": null,
-        "QuestAward": null,
-        "QuestTimeLock": null,
-        "QuestWeatherLock": null,
-        "ReloadLocation": null,
-        "TrialCharacterID": "None",
-        "ActivateYahahaID": "None",
-        "SubmitActivateYahahaIDs": [],
-        "AcceptActivateYahahaIDs": [],
-        "ActivateFogID": "None",
-        "bChangeTrackAnim": false,
-        "CustomTrackText": {
-          "CultureInvariantString": null
-        }
-      },
-      "S1130061": {
-        "QuestId": "S1130061",
-        "QuestName": {
-          "Namespace": "",
-          "Key": "1AE98B9E4BF2265CFCC473A90EA1CD4F",
-          "SourceString": "<!>房屋入户",
-          "LocalizedString": "<!>房屋入户"
-        },
-        "ChapterID": "SU020_02",
-        "ChapterProgress": 7.0,
-        "DisplayMapName": "None",
-        "TrackMapName": "DLC_Lamp_Story3",
-        "BelongsGameplayAreaID": "None",
-        "BelongsFloorArea": "None",
-        "floor": 0,
-        "bNeedCrossBox": false,
-        "bProgressNeedTrack": false,
-        "bAllowPukalandCancelTracking": true,
-        "ObjectivesInfo": [
-          {
-            "bMainQuestAutoSpeak": true,
-            "SpecialDialog": {
-              "AssetPathName": "",
-              "SubPathString": ""
-            },
-            "ObjectiveID": "1",
-            "ObjectiveTips": "",
-            "ObjectiveType": "EObjectiveType::EOT_TALK",
-            "Amount": 1,
-            "TargetType": {
-              "AssetPathName": "",
-              "SubPathString": ""
-            },
-            "MonsterTrackIcon": {
-              "AssetPathName": "",
-              "SubPathString": ""
-            },
-            "TargetTag": "None",
-            "Optional": false,
-            "Description": {
-              "Namespace": "",
-              "Key": "8B3319C74658F2C82ADEEC8A44B197CE",
-              "SourceString": "<!>门开了，进去看看",
-              "LocalizedString": "<!>门开了，进去看看"
-            },
-            "CompletedDescription": {
-              "CultureInvariantString": null
-            },
-            "NeedShowProgress": false,
-            "bHideTrackIndicatorInFightState": true,
-            "IntroduceInfo": null,
-            "bOnlyInClient": false,
-            "TrackInfo": {
-              "bForceTrackLocation": false,
-              "TrackLocation": {
-                "X": -39.09325,
-                "Y": 26667.514,
-                "Z": -714.74243
-              },
-              "fRange": 0.0,
-              "ShowCenter": false,
-              "MulTrackLocationArray": [],
-              "TrackOffLocation": {
-                "X": 0.0,
-                "Y": 0.0,
-                "Z": 0.0
-              },
-              "TrackMapName": "DLC_Lamp_Story3",
-              "bNeedCrossBox": false,
-              "bTrackGoalEnable": true,
-              "bNeedPassParking": false,
-              "VehicleParkingArray": [],
-              "AzimuthIndicatorable": true,
-              "bShowNavigationPath": true
-            },
-            "CompleteTeleportID": "None",
-            "CompleteTeleport": null,
-            "CompleteCameraRotation": null,
-            "CompleteDistance": null,
-            "ShortcutJumpData": null
-          }
-        ],
-        "QuestType": "EQuestType::EQT_SIDE",
-        "bNeedRedpoint": false,
-        "bLoop": false,
-        "ObjectiveType": "EQuestProcessType::EQPT_SEQUENCE",
-        "bMainQuestAutoSpeak": true,
-        "bShowQuestAcceptTips": false,
-        "bShowQuestCompleteTip": false,
-        "HideOrShowMainFormWidgets": null,
-        "bHideQuestMark": false,
-        "bHideTrackMark": false,
-        "ShowAcceptMsg": false,
-        "ShowSubmitMsg": false,
-        "bNeedPlayAnimation": true,
-        "bUseSpecialQuestSettleUI": false,
-        "bForceHybridQuest": false,
-        "PanelDescription": {
-          "Namespace": "",
-          "Key": "4691EE214CEC90DF83C46C865CFB9E8C",
-          "SourceString": "门开了，进去探索一下",
-          "LocalizedString": "门开了，进去探索一下"
-        },
-        "UnlockTeleportID": "None",
-        "BuffInfo": null,
-        "TrackQuestConditionRange": null,
-        "TrackConditionList": [],
-        "PreQuests": [
-          {
-            "PreQuestName": "s113006",
+            "PreQuestName": "S113005",
             "ObjectiveID": "1"
           }
         ],
@@ -1921,8 +1958,9 @@
           "CultureInvariantString": null
         }
       },
-      "s113007": {
-        "QuestId": "s113007",
+      "S113007": {
+        "bEnabled": true,
+        "QuestId": "S113007",
         "QuestName": {
           "Namespace": "",
           "Key": "241A9EE84BFD6B3A664276949A2D8148",
@@ -2020,9 +2058,9 @@
         "bForceHybridQuest": false,
         "PanelDescription": {
           "Namespace": "",
-          "Key": "4691EE214CEC90DF83C46C865CFB9E8C",
-          "SourceString": "门开了，进去探索一下",
-          "LocalizedString": "门开了，进去探索一下"
+          "Key": "699DD4AB4CC571319137B5B9DB6E1CC6",
+          "SourceString": "<!>门开了，进去探索一下",
+          "LocalizedString": "<!>门开了，进去探索一下"
         },
         "UnlockTeleportID": "None",
         "BuffInfo": null,
@@ -2030,7 +2068,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s1130061",
+            "PreQuestName": "S113006",
             "ObjectiveID": "1"
           }
         ],
@@ -2067,7 +2105,19 @@
         "QuestAward": null,
         "QuestTimeLock": null,
         "QuestWeatherLock": null,
-        "ReloadLocation": null,
+        "ReloadLocation": {
+          "LevelName": "DLC_Lamp_Story3",
+          "Location": {
+            "X": -39.0,
+            "Y": 26267.0,
+            "Z": -714.0
+          },
+          "Rotator": {
+            "Pitch": 0.0,
+            "Yaw": 90.0,
+            "Roll": 0.0
+          }
+        },
         "TrialCharacterID": "None",
         "ActivateYahahaID": "None",
         "SubmitActivateYahahaIDs": [],
@@ -2079,6 +2129,7 @@
         }
       },
       "S113008": {
+        "bEnabled": true,
         "QuestId": "S113008",
         "QuestName": {
           "Namespace": "",
@@ -2108,7 +2159,7 @@
             "ObjectiveType": "EObjectiveType::EOT_TALK",
             "Amount": 1,
             "TargetType": {
-              "AssetPathName": "",
+              "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_Sub/NPC_Sub_103/NPC_10310/BP_NPC_10310.BP_NPC_10310_C",
               "SubPathString": ""
             },
             "MonsterTrackIcon": {
@@ -2131,11 +2182,11 @@
             "IntroduceInfo": null,
             "bOnlyInClient": false,
             "TrackInfo": {
-              "bForceTrackLocation": false,
+              "bForceTrackLocation": true,
               "TrackLocation": {
-                "X": -6.334699,
-                "Y": 27438.932,
-                "Z": -700.00104
+                "X": -420.0,
+                "Y": 28000.0,
+                "Z": -800.0
               },
               "fRange": 0.0,
               "ShowCenter": false,
@@ -2177,9 +2228,9 @@
         "bForceHybridQuest": false,
         "PanelDescription": {
           "Namespace": "",
-          "Key": "D0BA1F9248D373E056BBA7AE76BA6EF2",
-          "SourceString": "小林似乎发现了什么，去找他聊聊吧",
-          "LocalizedString": "小林似乎发现了什么，去找他聊聊吧"
+          "Key": "AE30EED04D0E9232039AAE92DBF6DAD3",
+          "SourceString": "<!>小林似乎发现了什么，去找他聊聊吧",
+          "LocalizedString": "<!>小林似乎发现了什么，去找他聊聊吧"
         },
         "UnlockTeleportID": "None",
         "BuffInfo": null,
@@ -2187,7 +2238,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s113007",
+            "PreQuestName": "S113007",
             "ObjectiveID": "1"
           }
         ],
@@ -2204,7 +2255,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s113009"
+          "S113009"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -2224,7 +2275,19 @@
         "QuestAward": null,
         "QuestTimeLock": null,
         "QuestWeatherLock": null,
-        "ReloadLocation": null,
+        "ReloadLocation": {
+          "LevelName": "DLC_Lamp_Story3",
+          "Location": {
+            "X": -39.0,
+            "Y": 26267.0,
+            "Z": -714.0
+          },
+          "Rotator": {
+            "Pitch": 0.0,
+            "Yaw": 90.0,
+            "Roll": 0.0
+          }
+        },
         "TrialCharacterID": "None",
         "ActivateYahahaID": "None",
         "SubmitActivateYahahaIDs": [],
@@ -2235,8 +2298,9 @@
           "CultureInvariantString": null
         }
       },
-      "s113009": {
-        "QuestId": "s113009",
+      "S113009": {
+        "bEnabled": true,
+        "QuestId": "S113009",
         "QuestName": {
           "Namespace": "",
           "Key": "66A901A24B93250B66012C9E98EC451E",
@@ -2302,7 +2366,7 @@
                 "Y": 0.0,
                 "Z": 0.0
               },
-              "TrackMapName": "",
+              "TrackMapName": "DLC_Lamp_Story3",
               "bNeedCrossBox": false,
               "bTrackGoalEnable": true,
               "bNeedPassParking": false,
@@ -2334,9 +2398,9 @@
         "bForceHybridQuest": false,
         "PanelDescription": {
           "Namespace": "",
-          "Key": "99F8E1CB4437D5FA018710B16D6583A3",
-          "SourceString": "向里探索",
-          "LocalizedString": "向里探索"
+          "Key": "39FA37674933A86A612B24958B33D34A",
+          "SourceString": "<!>向里探索",
+          "LocalizedString": "<!>向里探索"
         },
         "UnlockTeleportID": "None",
         "BuffInfo": null,
@@ -2361,7 +2425,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s113010"
+          "S113010"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -2381,7 +2445,19 @@
         "QuestAward": null,
         "QuestTimeLock": null,
         "QuestWeatherLock": null,
-        "ReloadLocation": null,
+        "ReloadLocation": {
+          "LevelName": "DLC_Lamp_Story3",
+          "Location": {
+            "X": -39.0,
+            "Y": 26267.0,
+            "Z": -714.0
+          },
+          "Rotator": {
+            "Pitch": 0.0,
+            "Yaw": 90.0,
+            "Roll": 0.0
+          }
+        },
         "TrialCharacterID": "None",
         "ActivateYahahaID": "None",
         "SubmitActivateYahahaIDs": [],
@@ -2392,8 +2468,9 @@
           "CultureInvariantString": null
         }
       },
-      "s113010": {
-        "QuestId": "s113010",
+      "S113010": {
+        "bEnabled": true,
+        "QuestId": "S113010",
         "QuestName": {
           "Namespace": "",
           "Key": "C52115EF4739166BCDB395B00A9B4763",
@@ -2417,7 +2494,7 @@
               "AssetPathName": "",
               "SubPathString": ""
             },
-            "ObjectiveID": "5",
+            "ObjectiveID": "1",
             "ObjectiveTips": "",
             "ObjectiveType": "EObjectiveType::EOT_TALK",
             "Amount": 1,
@@ -2442,7 +2519,17 @@
             },
             "NeedShowProgress": false,
             "bHideTrackIndicatorInFightState": true,
-            "IntroduceInfo": null,
+            "IntroduceInfo": {
+              "bNeedBeginIntroduce": true,
+              "BeginIntroduceArray": [
+                {
+                  "TableId": "/Game/Text/ST_SideQuest_Wusi3.ST_SideQuest_Wusi3",
+                  "Key": "ST141_Player_006",
+                  "SourceString": "（钨丝先生说，烛火会指引方向，试试点燃蜡烛吧。）",
+                  "LocalizedString": "（钨丝先生说，烛火会指引方向，试试点燃蜡烛吧。）"
+                }
+              ]
+            },
             "bOnlyInClient": false,
             "TrackInfo": null,
             "CompleteTeleportID": "None",
@@ -2476,7 +2563,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s113009",
+            "PreQuestName": "S113009",
             "ObjectiveID": "1"
           }
         ],
@@ -2493,7 +2580,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s113011"
+          "S1130101"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -2525,6 +2612,7 @@
         }
       },
       "S1130101": {
+        "bEnabled": true,
         "QuestId": "S1130101",
         "QuestName": {
           "Namespace": "",
@@ -2533,7 +2621,7 @@
           "LocalizedString": "<!>第一轮自由探索"
         },
         "ChapterID": "SU020_02",
-        "ChapterProgress": 10.0,
+        "ChapterProgress": 10.5,
         "DisplayMapName": "None",
         "TrackMapName": "DLC_Lamp_Story3",
         "BelongsGameplayAreaID": "None",
@@ -2544,7 +2632,7 @@
         "bAllowPukalandCancelTracking": true,
         "ObjectivesInfo": [
           {
-            "ConvoyProtectTime": 240.0,
+            "ConvoyProtectTime": 60.0,
             "ConvoyLocation": {
               "X": 0.0,
               "Y": 0.0,
@@ -2564,52 +2652,12 @@
               "SubPathString": ""
             },
             "TargetTag": "None",
-            "Optional": true,
+            "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "7ABD2BDB478F98BE2FE7648E5B07D9EF",
-              "SourceString": "<!>第一轮自由探索",
-              "LocalizedString": "<!>第一轮自由探索"
-            },
-            "CompletedDescription": {
-              "CultureInvariantString": null
-            },
-            "NeedShowProgress": false,
-            "bHideTrackIndicatorInFightState": true,
-            "IntroduceInfo": null,
-            "bOnlyInClient": false,
-            "TrackInfo": null,
-            "CompleteTeleportID": "None",
-            "CompleteTeleport": null,
-            "CompleteCameraRotation": null,
-            "CompleteDistance": null,
-            "ShortcutJumpData": null
-          },
-          {
-            "bMainQuestAutoSpeak": true,
-            "SpecialDialog": {
-              "AssetPathName": "",
-              "SubPathString": ""
-            },
-            "ObjectiveID": "2",
-            "ObjectiveTips": "",
-            "ObjectiveType": "EObjectiveType::EOT_TALK",
-            "Amount": 5,
-            "TargetType": {
-              "AssetPathName": "",
-              "SubPathString": ""
-            },
-            "MonsterTrackIcon": {
-              "AssetPathName": "",
-              "SubPathString": ""
-            },
-            "TargetTag": "None",
-            "Optional": true,
-            "Description": {
-              "Namespace": "",
-              "Key": "A87D80A947A100F06E27C9B25651DD6D",
-              "SourceString": "第一轮自由探索",
-              "LocalizedString": "第一轮自由探索"
+              "Key": "3022D79347BCF70FE4367D8986EF8D9F",
+              "SourceString": "<!>第一轮自由探索（计时",
+              "LocalizedString": "<!>第一轮自由探索（计时"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -2650,7 +2698,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s113009",
+            "PreQuestName": "S113010",
             "ObjectiveID": "1"
           }
         ],
@@ -2667,7 +2715,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s113011"
+          "S113011"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -2698,8 +2746,9 @@
           "CultureInvariantString": null
         }
       },
-      "s113011": {
-        "QuestId": "s113011",
+      "S113011": {
+        "bEnabled": true,
+        "QuestId": "S113011",
         "QuestName": {
           "Namespace": "",
           "Key": "A5AFF6B54FE20A6A1A712BAAFAF5E014",
@@ -2744,7 +2793,17 @@
             },
             "NeedShowProgress": false,
             "bHideTrackIndicatorInFightState": true,
-            "IntroduceInfo": null,
+            "IntroduceInfo": {
+              "bNeedBeginIntroduce": true,
+              "BeginIntroduceArray": [
+                {
+                  "TableId": "/Game/Text/ST_SideQuest_Wusi3.ST_SideQuest_Wusi3",
+                  "Key": "SU020_02_Loop1_tips",
+                  "SourceString": "<!>调查的差不多了，打开线索版看看吧",
+                  "LocalizedString": "<!>调查的差不多了，打开线索版看看吧"
+                }
+              ]
+            },
             "bOnlyInClient": false,
             "TrackInfo": null,
             "CompleteTeleportID": "None",
@@ -2796,7 +2855,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s113010",
+            "PreQuestName": "S113010",
             "ObjectiveID": "1"
           }
         ],
@@ -2813,7 +2872,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s1130111"
+          "S1130111"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -2844,8 +2903,9 @@
           "CultureInvariantString": null
         }
       },
-      "s1130111": {
-        "QuestId": "s1130111",
+      "S1130111": {
+        "bEnabled": true,
+        "QuestId": "S1130111",
         "QuestName": {
           "Namespace": "",
           "Key": "B4527E9C450E3C14801F998963AA2B47",
@@ -2893,7 +2953,29 @@
             "bHideTrackIndicatorInFightState": true,
             "IntroduceInfo": null,
             "bOnlyInClient": false,
-            "TrackInfo": null,
+            "TrackInfo": {
+              "bForceTrackLocation": true,
+              "TrackLocation": {
+                "X": -16.0,
+                "Y": 27770.0,
+                "Z": -780.0
+              },
+              "fRange": 0.0,
+              "ShowCenter": false,
+              "MulTrackLocationArray": [],
+              "TrackOffLocation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "TrackMapName": "DLC_Lamp_Story3",
+              "bNeedCrossBox": false,
+              "bTrackGoalEnable": true,
+              "bNeedPassParking": false,
+              "VehicleParkingArray": [],
+              "AzimuthIndicatorable": true,
+              "bShowNavigationPath": true
+            },
             "CompleteTeleportID": "None",
             "CompleteTeleport": null,
             "CompleteCameraRotation": null,
@@ -2925,7 +3007,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s113011",
+            "PreQuestName": "S113011",
             "ObjectiveID": "1"
           }
         ],
@@ -2974,6 +3056,7 @@
         }
       },
       "S113012": {
+        "bEnabled": true,
         "QuestId": "S113012",
         "QuestName": {
           "Namespace": "",
@@ -3057,7 +3140,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s1130111",
+            "PreQuestName": "S1130111",
             "ObjectiveID": "1"
           }
         ],
@@ -3074,7 +3157,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s1130121"
+          "S1130121"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -3105,8 +3188,9 @@
           "CultureInvariantString": null
         }
       },
-      "s1130121": {
-        "QuestId": "s1130121",
+      "S1130121": {
+        "bEnabled": true,
+        "QuestId": "S1130121",
         "QuestName": {
           "Namespace": "",
           "Key": "262F88094D1D182A09FB13B3AD44282F",
@@ -3234,6 +3318,7 @@
         }
       },
       "S113013": {
+        "bEnabled": true,
         "QuestId": "S113013",
         "QuestName": {
           "Namespace": "",
@@ -3253,15 +3338,14 @@
         "bAllowPukalandCancelTracking": true,
         "ObjectivesInfo": [
           {
-            "StorySequenceID": "TempVedio",
-            "bNeedPlaySequenceEnd": true,
-            "bCanAddProgress": true,
-            "bReloadReplay": false,
-            "bNeedInTargetMap": false,
-            "TargetMap": "",
-            "ObjectiveID": "None",
+            "bMainQuestAutoSpeak": true,
+            "SpecialDialog": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "ObjectiveID": "1",
             "ObjectiveTips": "",
-            "ObjectiveType": "EObjectiveType::EOT_SEQUENCE",
+            "ObjectiveType": "EObjectiveType::EOT_TALK",
             "Amount": 1,
             "TargetType": {
               "AssetPathName": "",
@@ -3274,7 +3358,10 @@
             "TargetTag": "None",
             "Optional": false,
             "Description": {
-              "CultureInvariantString": null
+              "Namespace": "",
+              "Key": "9388FAFE47C4F7B5E0305CB12F4C28BD",
+              "SourceString": "<!>key_10对应seq",
+              "LocalizedString": "<!>key_10对应seq"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -3285,25 +3372,7 @@
             "bOnlyInClient": false,
             "TrackInfo": null,
             "CompleteTeleportID": "None",
-            "CompleteTeleport": {
-              "CompletedTeleportPosition": {
-                "X": -16.0,
-                "Y": 27770.0,
-                "Z": -780.0
-              },
-              "CompletedRotation": {
-                "Pitch": -6.0,
-                "Yaw": -176.7028,
-                "Roll": 0.0
-              },
-              "LoadingUIType": "ETransferLoadingUIType::AutoWaitLoading_FadeOut",
-              "CameraRotation": {
-                "Pitch": 0.0,
-                "Yaw": 0.0,
-                "Roll": 0.0
-              },
-              "bKeepPlayerRotation": true
-            },
+            "CompleteTeleport": null,
             "CompleteCameraRotation": null,
             "CompleteDistance": null,
             "ShortcutJumpData": null
@@ -3333,7 +3402,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s1130121",
+            "PreQuestName": "S1130121",
             "ObjectiveID": "1"
           }
         ],
@@ -3350,7 +3419,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s113014"
+          "S113014"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -3367,7 +3436,28 @@
         "NeedIgnoreFavorabilityNPCWhenTracking": false,
         "bCanMainQuestChangeTrack": false,
         "LikeabilityData": null,
-        "QuestAward": null,
+        "QuestAward": {
+          "AwardGroupID": "None",
+          "SimpleAwards": [
+            {
+              "UniqueID": {
+                "solt": 0,
+                "serial": 0
+              },
+              "ItemID": "Key_Cake_Knife_After_1",
+              "Amount": 1,
+              "bHiddenAmount": false,
+              "bIsReplaceItem": false,
+              "ExtraItemNetInfo": {
+                "RandomBaseModifyData": [],
+                "RandomModifyData": []
+              },
+              "AwardItemType": "EItemType::ITEM_TYPE_NONE"
+            }
+          ],
+          "bShowAwardWindow": false,
+          "bShowInPanel": true
+        },
         "QuestTimeLock": null,
         "QuestWeatherLock": null,
         "ReloadLocation": null,
@@ -3381,8 +3471,9 @@
           "CultureInvariantString": null
         }
       },
-      "s113014": {
-        "QuestId": "s113014",
+      "S113014": {
+        "bEnabled": true,
+        "QuestId": "S113014",
         "QuestName": {
           "Namespace": "",
           "Key": "CD478E5748AAE7BB95E7B589A8C9D2BB",
@@ -3430,7 +3521,29 @@
             "bHideTrackIndicatorInFightState": true,
             "IntroduceInfo": null,
             "bOnlyInClient": false,
-            "TrackInfo": null,
+            "TrackInfo": {
+              "bForceTrackLocation": true,
+              "TrackLocation": {
+                "X": 900.0,
+                "Y": 29160.0,
+                "Z": -820.0
+              },
+              "fRange": 0.0,
+              "ShowCenter": false,
+              "MulTrackLocationArray": [],
+              "TrackOffLocation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "TrackMapName": "DLC_Lamp_Story3",
+              "bNeedCrossBox": false,
+              "bTrackGoalEnable": true,
+              "bNeedPassParking": false,
+              "VehicleParkingArray": [],
+              "AzimuthIndicatorable": true,
+              "bShowNavigationPath": true
+            },
             "CompleteTeleportID": "None",
             "CompleteTeleport": null,
             "CompleteCameraRotation": null,
@@ -3499,7 +3612,19 @@
         "QuestAward": null,
         "QuestTimeLock": null,
         "QuestWeatherLock": null,
-        "ReloadLocation": null,
+        "ReloadLocation": {
+          "LevelName": "DLC_Lamp_Story3",
+          "Location": {
+            "X": -16.0,
+            "Y": 27770.0,
+            "Z": -780.0
+          },
+          "Rotator": {
+            "Pitch": -6.0,
+            "Yaw": -176.7028,
+            "Roll": 0.0
+          }
+        },
         "TrialCharacterID": "None",
         "ActivateYahahaID": "None",
         "SubmitActivateYahahaIDs": [],
@@ -3511,6 +3636,7 @@
         }
       },
       "S113015": {
+        "bEnabled": true,
         "QuestId": "S113015",
         "QuestName": {
           "Namespace": "",
@@ -3530,17 +3656,12 @@
         "bAllowPukalandCancelTracking": true,
         "ObjectivesInfo": [
           {
-            "bMainQuestAutoSpeak": true,
-            "SpecialDialog": {
-              "AssetPathName": "",
-              "SubPathString": ""
-            },
             "ObjectiveID": "1",
             "ObjectiveTips": "",
-            "ObjectiveType": "EObjectiveType::EOT_TALK",
+            "ObjectiveType": "EObjectiveType::EOT_INTERACT",
             "Amount": 1,
             "TargetType": {
-              "AssetPathName": "",
+              "AssetPathName": "/Game/Maps/Map_DLC/DLC_Museum_Lamp_Story03/Blueprints/Level_Item/BP_HiddenStaircase.BP_HiddenStaircase_C",
               "SubPathString": ""
             },
             "MonsterTrackIcon": {
@@ -3594,7 +3715,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s113014",
+            "PreQuestName": "S113014",
             "ObjectiveID": "1"
           }
         ],
@@ -3611,7 +3732,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s113016"
+          "S113016"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -3642,8 +3763,9 @@
           "CultureInvariantString": null
         }
       },
-      "s113016": {
-        "QuestId": "s113016",
+      "S113016": {
+        "bEnabled": true,
+        "QuestId": "S113016",
         "QuestName": {
           "Namespace": "",
           "Key": "46DBC2394CFD2F423EBFF987CD00CACD",
@@ -3780,7 +3902,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s113017"
+          "S113017"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -3800,7 +3922,19 @@
         "QuestAward": null,
         "QuestTimeLock": null,
         "QuestWeatherLock": null,
-        "ReloadLocation": null,
+        "ReloadLocation": {
+          "LevelName": "DLC_Lamp_Story3",
+          "Location": {
+            "X": 1330.0,
+            "Y": 30010.0,
+            "Z": -390.0
+          },
+          "Rotator": {
+            "Pitch": 0.0,
+            "Yaw": 180.0,
+            "Roll": 0.0
+          }
+        },
         "TrialCharacterID": "None",
         "ActivateYahahaID": "None",
         "SubmitActivateYahahaIDs": [],
@@ -3811,8 +3945,9 @@
           "CultureInvariantString": null
         }
       },
-      "s113017": {
-        "QuestId": "s113017",
+      "S113017": {
+        "bEnabled": true,
+        "QuestId": "S113017",
         "QuestName": {
           "Namespace": "",
           "Key": "9E68445B46B09D833B69FDA509F2CB43",
@@ -3831,12 +3966,12 @@
         "bAllowPukalandCancelTracking": true,
         "ObjectivesInfo": [
           {
-            "StorySequenceID": "TempVedio",
+            "StorySequenceID": "S113017",
             "bNeedPlaySequenceEnd": true,
             "bCanAddProgress": true,
-            "bReloadReplay": false,
-            "bNeedInTargetMap": false,
-            "TargetMap": "",
+            "bReloadReplay": true,
+            "bNeedInTargetMap": true,
+            "TargetMap": "DLC_Lamp_Story3",
             "ObjectiveID": "1",
             "ObjectiveTips": "",
             "ObjectiveType": "EObjectiveType::EOT_SEQUENCE",
@@ -3893,7 +4028,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s113016",
+            "PreQuestName": "S113016",
             "ObjectiveID": "1"
           }
         ],
@@ -3910,7 +4045,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s113018"
+          "S1130171"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -3942,6 +4077,7 @@
         }
       },
       "S1130171": {
+        "bEnabled": true,
         "QuestId": "S1130171",
         "QuestName": {
           "Namespace": "",
@@ -3961,13 +4097,13 @@
         "bAllowPukalandCancelTracking": true,
         "ObjectivesInfo": [
           {
-            "StorySequenceID": "TempVedio",
+            "StorySequenceID": "S1130171",
             "bNeedPlaySequenceEnd": true,
             "bCanAddProgress": true,
-            "bReloadReplay": false,
-            "bNeedInTargetMap": false,
-            "TargetMap": "",
-            "ObjectiveID": "None",
+            "bReloadReplay": true,
+            "bNeedInTargetMap": true,
+            "TargetMap": "DLC_Lamp_Story3",
+            "ObjectiveID": "1",
             "ObjectiveTips": "",
             "ObjectiveType": "EObjectiveType::EOT_SEQUENCE",
             "Amount": 1,
@@ -3997,7 +4133,7 @@
               "CompletedTeleportPosition": {
                 "X": -2086.0,
                 "Y": 12098.0,
-                "Z": -14498.0
+                "Z": -38697.0
               },
               "CompletedRotation": {
                 "Pitch": 0.0,
@@ -4041,7 +4177,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "S1130171",
+            "PreQuestName": "S113017",
             "ObjectiveID": "1"
           }
         ],
@@ -4058,7 +4194,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s113018"
+          "S113018"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -4089,8 +4225,9 @@
           "CultureInvariantString": null
         }
       },
-      "s113018": {
-        "QuestId": "s113018",
+      "S113018": {
+        "bEnabled": true,
+        "QuestId": "S113018",
         "QuestName": {
           "Namespace": "",
           "Key": "8893D2BC4387BCE6FE36F9975B7AC0CE",
@@ -4141,27 +4278,31 @@
             "bHideTrackIndicatorInFightState": true,
             "IntroduceInfo": null,
             "bOnlyInClient": false,
-            "TrackInfo": null,
-            "CompleteTeleportID": "None",
-            "CompleteTeleport": {
-              "CompletedTeleportPosition": {
-                "X": -16.0,
-                "Y": 27770.0,
-                "Z": -780.0
+            "TrackInfo": {
+              "bForceTrackLocation": true,
+              "TrackLocation": {
+                "X": -2086.0,
+                "Y": 12098.0,
+                "Z": -38697.0
               },
-              "CompletedRotation": {
-                "Pitch": 0.0,
-                "Yaw": 0.0,
-                "Roll": 0.0
+              "fRange": 0.0,
+              "ShowCenter": false,
+              "MulTrackLocationArray": [],
+              "TrackOffLocation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
               },
-              "LoadingUIType": "ETransferLoadingUIType::ForceTransfer_FadeOut",
-              "CameraRotation": {
-                "Pitch": 0.0,
-                "Yaw": 0.0,
-                "Roll": 0.0
-              },
-              "bKeepPlayerRotation": true
+              "TrackMapName": "DLC_Lamp_Story3",
+              "bNeedCrossBox": false,
+              "bTrackGoalEnable": true,
+              "bNeedPassParking": false,
+              "VehicleParkingArray": [],
+              "AzimuthIndicatorable": true,
+              "bShowNavigationPath": true
             },
+            "CompleteTeleportID": "None",
+            "CompleteTeleport": null,
             "CompleteCameraRotation": null,
             "CompleteDistance": null,
             "ShortcutJumpData": null
@@ -4191,7 +4332,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s113017",
+            "PreQuestName": "S1130171",
             "ObjectiveID": "1"
           }
         ],
@@ -4208,7 +4349,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s1130181"
+          "S1130181"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -4228,7 +4369,19 @@
         "QuestAward": null,
         "QuestTimeLock": null,
         "QuestWeatherLock": null,
-        "ReloadLocation": null,
+        "ReloadLocation": {
+          "LevelName": "DLC_Lamp_Story3",
+          "Location": {
+            "X": -2086.0,
+            "Y": 12098.0,
+            "Z": -38697.0
+          },
+          "Rotator": {
+            "Pitch": 0.0,
+            "Yaw": 90.0,
+            "Roll": 0.0
+          }
+        },
         "TrialCharacterID": "None",
         "ActivateYahahaID": "None",
         "SubmitActivateYahahaIDs": [],
@@ -4239,8 +4392,9 @@
           "CultureInvariantString": null
         }
       },
-      "s1130181": {
-        "QuestId": "s1130181",
+      "S1130181": {
+        "bEnabled": true,
+        "QuestId": "S1130181",
         "QuestName": {
           "Namespace": "",
           "Key": "4993C61949052D7C48C40FA9141BAA91",
@@ -4323,7 +4477,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s113018",
+            "PreQuestName": "S113018",
             "ObjectiveID": "1"
           }
         ],
@@ -4360,7 +4514,19 @@
         "QuestAward": null,
         "QuestTimeLock": null,
         "QuestWeatherLock": null,
-        "ReloadLocation": null,
+        "ReloadLocation": {
+          "LevelName": "DLC_Lamp_Story3",
+          "Location": {
+            "X": 950.0,
+            "Y": 29620.0,
+            "Z": 120.0
+          },
+          "Rotator": {
+            "Pitch": 0.0,
+            "Yaw": -45.0,
+            "Roll": 0.0
+          }
+        },
         "TrialCharacterID": "None",
         "ActivateYahahaID": "None",
         "SubmitActivateYahahaIDs": [],
@@ -4372,6 +4538,7 @@
         }
       },
       "S113019": {
+        "bEnabled": true,
         "QuestId": "S113019",
         "QuestName": {
           "Namespace": "",
@@ -4455,7 +4622,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s1130181",
+            "PreQuestName": "S1130181",
             "ObjectiveID": "1"
           }
         ],
@@ -4472,7 +4639,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s113020"
+          "S113020"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -4503,8 +4670,9 @@
           "CultureInvariantString": null
         }
       },
-      "s113020": {
-        "QuestId": "s113020",
+      "S113020": {
+        "bEnabled": true,
+        "QuestId": "S113020",
         "QuestName": {
           "Namespace": "",
           "Key": "102735DC423A39FF23887CABD2A39D3B",
@@ -4514,7 +4682,7 @@
         "ChapterID": "SU020_02",
         "ChapterProgress": 24.0,
         "DisplayMapName": "None",
-        "TrackMapName": "None",
+        "TrackMapName": "DLC_Lamp_Story3",
         "BelongsGameplayAreaID": "None",
         "BelongsFloorArea": "None",
         "floor": 0,
@@ -4544,9 +4712,9 @@
             "Optional": false,
             "Description": {
               "Namespace": "",
-              "Key": "D56991FD4FDF5E1CF75072920D6B7970",
-              "SourceString": "<!>真相就在门后",
-              "LocalizedString": "<!>真相就在门后"
+              "Key": "80F5CFBD48BE565F5E09C186D74008CE",
+              "SourceString": "<!>用钥匙开门，真相就在门后",
+              "LocalizedString": "<!>用钥匙开门，真相就在门后"
             },
             "CompletedDescription": {
               "CultureInvariantString": null
@@ -4555,7 +4723,29 @@
             "bHideTrackIndicatorInFightState": true,
             "IntroduceInfo": null,
             "bOnlyInClient": false,
-            "TrackInfo": null,
+            "TrackInfo": {
+              "bForceTrackLocation": true,
+              "TrackLocation": {
+                "X": -1074.0,
+                "Y": 29110.0,
+                "Z": -369.0
+              },
+              "fRange": 0.0,
+              "ShowCenter": false,
+              "MulTrackLocationArray": [],
+              "TrackOffLocation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "TrackMapName": "DLC_Lamp_Story3",
+              "bNeedCrossBox": false,
+              "bTrackGoalEnable": true,
+              "bNeedPassParking": false,
+              "VehicleParkingArray": [],
+              "AzimuthIndicatorable": true,
+              "bShowNavigationPath": true
+            },
             "CompleteTeleportID": "None",
             "CompleteTeleport": null,
             "CompleteCameraRotation": null,
@@ -4604,7 +4794,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s1130201"
+          "S1130201"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -4635,8 +4825,9 @@
           "CultureInvariantString": null
         }
       },
-      "s1130201": {
-        "QuestId": "s1130201",
+      "S1130201": {
+        "bEnabled": true,
+        "QuestId": "S1130201",
         "QuestName": {
           "Namespace": "",
           "Key": "3B91922346E4C13D88DF24ADCD69F4FA",
@@ -4715,7 +4906,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s113020",
+            "PreQuestName": "S113020",
             "ObjectiveID": "1"
           }
         ],
@@ -4732,7 +4923,7 @@
         "QuestResetTime": null,
         "FailedData": null,
         "NextQuests": [
-          "s113021"
+          "S113021"
         ],
         "bAutoNext": true,
         "NeedSubmit": false,
@@ -4763,8 +4954,9 @@
           "CultureInvariantString": null
         }
       },
-      "s113021": {
-        "QuestId": "s113021",
+      "S113021": {
+        "bEnabled": true,
+        "QuestId": "S113021",
         "QuestName": {
           "Namespace": "",
           "Key": "FA15C2ED4ABF496563D0AE878A706685",
@@ -4815,29 +5007,7 @@
             "bHideTrackIndicatorInFightState": true,
             "IntroduceInfo": null,
             "bOnlyInClient": false,
-            "TrackInfo": {
-              "bForceTrackLocation": true,
-              "TrackLocation": {
-                "X": 1.0,
-                "Y": 1.0,
-                "Z": 1.0
-              },
-              "fRange": 0.0,
-              "ShowCenter": false,
-              "MulTrackLocationArray": [],
-              "TrackOffLocation": {
-                "X": 0.0,
-                "Y": 0.0,
-                "Z": 0.0
-              },
-              "TrackMapName": "",
-              "bNeedCrossBox": false,
-              "bTrackGoalEnable": true,
-              "bNeedPassParking": false,
-              "VehicleParkingArray": [],
-              "AzimuthIndicatorable": true,
-              "bShowNavigationPath": true
-            },
+            "TrackInfo": null,
             "CompleteTeleportID": "None",
             "CompleteTeleport": {
               "CompletedTeleportPosition": {
@@ -4887,7 +5057,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s1130201",
+            "PreQuestName": "S1130201",
             "ObjectiveID": "1"
           }
         ],
@@ -4936,6 +5106,7 @@
         }
       },
       "S113022": {
+        "bEnabled": true,
         "QuestId": "S113022",
         "QuestName": {
           "Namespace": "",
@@ -4990,9 +5161,9 @@
             "TrackInfo": {
               "bForceTrackLocation": true,
               "TrackLocation": {
-                "X": -6230.0,
-                "Y": 8580.0,
-                "Z": -1050.0
+                "X": -6858.2354,
+                "Y": 8130.9756,
+                "Z": -1700.6194
               },
               "fRange": 0.0,
               "ShowCenter": false,
@@ -5041,7 +5212,7 @@
         "TrackConditionList": [],
         "PreQuests": [
           {
-            "PreQuestName": "s113021",
+            "PreQuestName": "S113021",
             "ObjectiveID": "1"
           }
         ],
@@ -5078,7 +5249,19 @@
         "QuestAward": null,
         "QuestTimeLock": null,
         "QuestWeatherLock": null,
-        "ReloadLocation": null,
+        "ReloadLocation": {
+          "LevelName": "DLC_Lamp_Story3",
+          "Location": {
+            "X": -7018.2354,
+            "Y": 8120.9756,
+            "Z": -1700.6194
+          },
+          "Rotator": {
+            "Pitch": -28.0,
+            "Yaw": 88.0,
+            "Roll": 0.0
+          }
+        },
         "TrialCharacterID": "None",
         "ActivateYahahaID": "None",
         "SubmitActivateYahahaIDs": [],
@@ -5090,6 +5273,7 @@
         }
       },
       "S113023": {
+        "bEnabled": true,
         "QuestId": "S113023",
         "QuestName": {
           "Namespace": "",
@@ -5119,7 +5303,7 @@
             "ObjectiveType": "EObjectiveType::EOT_TALK",
             "Amount": 1,
             "TargetType": {
-              "AssetPathName": "",
+              "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_1004/BP_NPC_1004_s113001.BP_NPC_1004_s113001_C",
               "SubPathString": ""
             },
             "MonsterTrackIcon": {
@@ -5142,11 +5326,11 @@
             "IntroduceInfo": null,
             "bOnlyInClient": false,
             "TrackInfo": {
-              "bForceTrackLocation": true,
+              "bForceTrackLocation": false,
               "TrackLocation": {
-                "X": 210.0,
-                "Y": 2040.0,
-                "Z": 90.0
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
               },
               "fRange": 0.0,
               "ShowCenter": false,
@@ -5244,6 +5428,7 @@
         }
       },
       "S113026": {
+        "bEnabled": true,
         "QuestId": "S113026",
         "QuestName": {
           "CultureInvariantString": null
@@ -5392,6 +5577,7 @@
         }
       },
       "S113027": {
+        "bEnabled": true,
         "QuestId": "S113027",
         "QuestName": {
           "CultureInvariantString": null
@@ -5540,6 +5726,7 @@
         }
       },
       "S113029": {
+        "bEnabled": true,
         "QuestId": "S113029",
         "QuestName": {
           "CultureInvariantString": null
@@ -5688,6 +5875,7 @@
         }
       },
       "S113030": {
+        "bEnabled": true,
         "QuestId": "S113030",
         "QuestName": {
           "CultureInvariantString": null
@@ -5836,6 +6024,7 @@
         }
       },
       "S113031": {
+        "bEnabled": true,
         "QuestId": "S113031",
         "QuestName": {
           "CultureInvariantString": null
@@ -5984,6 +6173,7 @@
         }
       },
       "S113032": {
+        "bEnabled": true,
         "QuestId": "S113032",
         "QuestName": {
           "CultureInvariantString": null
@@ -6132,6 +6322,7 @@
         }
       },
       "NewRow_1": {
+        "bEnabled": true,
         "QuestId": "None",
         "QuestName": {
           "CultureInvariantString": null

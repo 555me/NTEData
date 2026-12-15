@@ -26,11 +26,35 @@
         "ObjectName": "DataTable'DT_RandomGiftItem'",
         "ObjectPath": "/Game/DataAssets/DataAssetSet/Room/DT_RandomGiftItem.0"
       },
-      "FurniteurBuffValueDataTable": null,
+      "FurniteurBuffValueDataTable": {
+        "ObjectName": "CurveTable'DT_GlobalFurnitrueData'",
+        "ObjectPath": "/Game/DataTable/Skill/GlobalCharacterData/DT_GlobalFurnitrueData.0"
+      },
       "DT_SpecialFurnitureData": {
         "ObjectName": "DataTable'DT_SpecialFurniture'",
         "ObjectPath": "/Game/DataAssets/DataAssetSet/Room/DT_SpecialFurniture.0"
       },
+      "CampPlanDefaultNames": [
+        {
+          "TableId": "/Game/Text/ST_UI_C.ST_UI_C",
+          "Key": "RoomDataAsset01",
+          "SourceString": "野火营地",
+          "LocalizedString": "野火营地"
+        },
+        {
+          "TableId": "/Game/Text/ST_UI_C.ST_UI_C",
+          "Key": "RoomDataAsset02",
+          "SourceString": "营地布置01",
+          "LocalizedString": "营地布置01"
+        },
+        {
+          "TableId": "/Game/Text/ST_UI_C.ST_UI_C",
+          "Key": "RoomDataAsset03",
+          "SourceString": "营地布置02",
+          "LocalizedString": "营地布置02"
+        }
+      ],
+      "CampFurnitureMaxNum": 150,
       "MiniMapIconName": "furniture",
       "MiniMapIconNameInvite": "furniture",
       "BirthdayGiftID": "drop_roombirthdaygift",
@@ -400,6 +424,10 @@
         {
           "Key": "1074",
           "Value": "exe_jh_0003"
+        },
+        {
+          "Key": "1078",
+          "Value": "Nitsa_jh_0002"
         }
       ],
       "HandsHoldingSummonDistance": 3000.0,

@@ -97,6 +97,20 @@
             "ObjectName": "HTLotteryModuleBase'DA_LotteryModuleExe'",
             "ObjectPath": "/Game/DataAssets/Lottery/DA_LotteryModuleExe.0"
           }
+        },
+        {
+          "Key": "Lottery_Nixia",
+          "Value": {
+            "ObjectName": "HTLotteryModuleBase'DA_LotteryModuleNixia'",
+            "ObjectPath": "/Game/DataAssets/Lottery/DA_LotteryModuleNixia.0"
+          }
+        },
+        {
+          "Key": "Lottery_Huili",
+          "Value": {
+            "ObjectName": "HTLotteryModuleBase'DA_LotteryModuleHuili'",
+            "ObjectPath": "/Game/DataAssets/Lottery/DA_LotteryModuleHuili.0"
+          }
         }
       ],
       "MonopolyModuleDefines": [
@@ -203,11 +217,27 @@
             "SubPathString": ""
           },
           "Priority": 12
+        },
+        {
+          "ModuleID": "Lottery_Nixia",
+          "LotteryModuleWidget": {
+            "AssetPathName": "/Game/UI/Blueprints/Lottery/LotteryBg/LotteryBg_Nixia.LotteryBg_Nixia_C",
+            "SubPathString": ""
+          },
+          "Priority": 13
+        },
+        {
+          "ModuleID": "Lottery_Huili",
+          "LotteryModuleWidget": {
+            "AssetPathName": "/Game/UI/Blueprints/Lottery/LotteryBg/LotteryBg_Huili.LotteryBg_Huili_C",
+            "SubPathString": ""
+          },
+          "Priority": 14
         }
       ],
       "NextLotteryCharacterIDS": [
-        "1074",
-        "1071"
+        "1078",
+        "1075"
       ],
       "LotteryPortraitDataTable": {
         "ObjectName": "DataTable'GachaIllustrate'",
@@ -1650,6 +1680,76 @@
         },
         {
           "CharacterID": "1074",
+          "AwardItems": [
+            {
+              "UniqueID": {
+                "solt": 0,
+                "serial": 0
+              },
+              "ItemID": "Annulith",
+              "Amount": 20,
+              "bHiddenAmount": false,
+              "bIsReplaceItem": false,
+              "ExtraItemNetInfo": {
+                "RandomBaseModifyData": [],
+                "RandomModifyData": []
+              },
+              "AwardItemType": "EItemType::ITEM_TYPE_NONE"
+            },
+            {
+              "UniqueID": {
+                "solt": 0,
+                "serial": 0
+              },
+              "ItemID": "Common_material_01",
+              "Amount": 3,
+              "bHiddenAmount": false,
+              "bIsReplaceItem": false,
+              "ExtraItemNetInfo": {
+                "RandomBaseModifyData": [],
+                "RandomModifyData": []
+              },
+              "AwardItemType": "EItemType::ITEM_TYPE_NONE"
+            }
+          ]
+        },
+        {
+          "CharacterID": "1078",
+          "AwardItems": [
+            {
+              "UniqueID": {
+                "solt": 0,
+                "serial": 0
+              },
+              "ItemID": "Annulith",
+              "Amount": 20,
+              "bHiddenAmount": false,
+              "bIsReplaceItem": false,
+              "ExtraItemNetInfo": {
+                "RandomBaseModifyData": [],
+                "RandomModifyData": []
+              },
+              "AwardItemType": "EItemType::ITEM_TYPE_NONE"
+            },
+            {
+              "UniqueID": {
+                "solt": 0,
+                "serial": 0
+              },
+              "ItemID": "Common_material_01",
+              "Amount": 3,
+              "bHiddenAmount": false,
+              "bIsReplaceItem": false,
+              "ExtraItemNetInfo": {
+                "RandomBaseModifyData": [],
+                "RandomModifyData": []
+              },
+              "AwardItemType": "EItemType::ITEM_TYPE_NONE"
+            }
+          ]
+        },
+        {
+          "CharacterID": "1044",
           "AwardItems": [
             {
               "UniqueID": {

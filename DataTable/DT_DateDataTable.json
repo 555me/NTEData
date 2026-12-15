@@ -7977,8 +7977,8 @@
                   "SubPathString": ""
                 },
                 "Location": {
-                  "X": -5713.805,
-                  "Y": 102980.8,
+                  "X": -5736.1514,
+                  "Y": 103027.914,
                   "Z": 7409.369
                 },
                 "Rotation": {
@@ -8199,46 +8199,55 @@
           "TargetTag": "None"
         }
       },
-      "D0271078": {
+      "D0311078": {
         "LikeabilityAwardID": "Friendship_4_1078",
         "CharacterID": "1078",
         "AddLikeabilityValue": 200,
         "Steps": [
           {
+            "DinnerID": "firework_Nitsa",
+            "ExtensionID": "DatingDinner",
+            "bShowCameraSwitch": true,
+            "BuffList": [
+              {
+                "AssetPathName": "/Game/Blueprints/Level/World/Date/Boat/Buff_Boat_Limit.Buff_Boat_Limit_C",
+                "SubPathString": ""
+              }
+            ],
             "Participants": [
               {
-                "MontageName": "None",
-                "CollisionProfileName": "None",
-                "bNeedBreakAllMontage": true,
+                "AITemplate": {
+                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0311078/BP_NPC_031_D0311078_01.BP_NPC_031_D0311078_01_C",
+                  "SubPathString": ""
+                },
+                "DlgIdleState": {
+                  "AssetPathName": "",
+                  "SubPathString": ""
+                },
                 "Location": {
-                  "X": 82688.22,
-                  "Y": 167678.38,
-                  "Z": 2784.1648
+                  "X": 82269.836,
+                  "Y": 166574.66,
+                  "Z": 2829.0
                 },
                 "Rotation": {
                   "Pitch": 0.0,
-                  "Yaw": 93.37308,
+                  "Yaw": -49.857414,
                   "Roll": 0.0
                 },
                 "UseSpecialLocationOffset": false
               },
               {
-                "AITemplate": {
-                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0271078/BP_NPC_031_D0271078.BP_NPC_031_D0271078_C",
-                  "SubPathString": ""
-                },
-                "DlgIdleState": {
-                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0261078/Idle_NPC_031_Date_D0261078_S00.Idle_NPC_031_Date_D0261078_S00_C",
-                  "SubPathString": ""
-                },
+                "MontageName": "Date_Nitsa_EatWait",
+                "CollisionProfileName": "None",
+                "bNeedBreakAllMontage": true,
                 "Location": {
-                  "X": 82892.73,
-                  "Y": 167941.92,
-                  "Z": 2784.1648
+                  "X": 82179.02,
+                  "Y": 166474.67,
+                  "Z": 2690.568
                 },
                 "Rotation": {
                   "Pitch": 0.0,
-                  "Yaw": 93.37308,
+                  "Yaw": -107.80908,
                   "Roll": 0.0
                 },
                 "UseSpecialLocationOffset": false
@@ -8246,17 +8255,34 @@
             ],
             "NeedClearLastParticipant": true,
             "bNeedFadeInOut": true,
-            "bNeedFirstPerson": false,
-            "TargetTag": "None"
+            "bNeedFirstPerson": true,
+            "TargetTag": "D031"
           },
           {
-            "DinnerID": "firework_elms3",
-            "ExtensionID": "DatingFirework",
-            "bShowCameraSwitch": true,
-            "BuffList": [],
             "Participants": [
               {
-                "MontageName": "Date_firework_elms",
+                "AITemplate": {
+                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0311078/BP_NPC_031_D0311078_02.BP_NPC_031_D0311078_02_C",
+                  "SubPathString": ""
+                },
+                "DlgIdleState": {
+                  "AssetPathName": "",
+                  "SubPathString": ""
+                },
+                "Location": {
+                  "X": 82269.836,
+                  "Y": 166574.66,
+                  "Z": 2825.0
+                },
+                "Rotation": {
+                  "Pitch": 0.0,
+                  "Yaw": -49.857414,
+                  "Roll": 0.0
+                },
+                "UseSpecialLocationOffset": false
+              },
+              {
+                "MontageName": "Date_Nitsa_EatWait",
                 "CollisionProfileName": "None",
                 "bNeedBreakAllMontage": true,
                 "Location": {
@@ -8269,43 +8295,43 @@
                   "Yaw": 0.0,
                   "Roll": 0.0
                 },
-                "UseSpecialLocationOffset": true
-              },
-              {
-                "AITemplate": {
-                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_030/Dating/D0271090/BP_NPC_030_Date_D0271090.BP_NPC_030_Date_D0271090_C",
-                  "SubPathString": ""
-                },
-                "DlgIdleState": {
-                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_030/Dating/D0271090/Idle_NPC_001_D0271090_S00.Idle_NPC_001_D0271090_S00_C",
-                  "SubPathString": ""
-                },
-                "Location": {
-                  "X": 82155.555,
-                  "Y": 168639.69,
-                  "Z": 2784.1648
-                },
-                "Rotation": {
-                  "Pitch": 0.0,
-                  "Yaw": 589.5488,
-                  "Roll": 0.0
-                },
                 "UseSpecialLocationOffset": false
               }
             ],
             "NeedClearLastParticipant": true,
             "bNeedFadeInOut": true,
-            "bNeedFirstPerson": false,
-            "TargetTag": "D0271078"
+            "bNeedFirstPerson": true,
+            "TargetTag": "D031"
           },
           {
-            "DinnerID": "firework_elms",
-            "ExtensionID": "DatingBoat",
+            "DinnerID": "firework_Nitsa1",
+            "ExtensionID": "DatingDinner",
             "bShowCameraSwitch": true,
             "BuffList": [],
             "Participants": [
               {
-                "MontageName": "None",
+                "AITemplate": {
+                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0311078/BP_NPC_031_D0311078_04.BP_NPC_031_D0311078_04_C",
+                  "SubPathString": ""
+                },
+                "DlgIdleState": {
+                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0311078/Idle_NPC_031_Date_D0311078_S00_3.Idle_NPC_031_Date_D0311078_S00_3_C",
+                  "SubPathString": ""
+                },
+                "Location": {
+                  "X": 82269.836,
+                  "Y": 166574.66,
+                  "Z": 2825.0
+                },
+                "Rotation": {
+                  "Pitch": 0.0,
+                  "Yaw": -49.857414,
+                  "Roll": 0.0
+                },
+                "UseSpecialLocationOffset": false
+              },
+              {
+                "MontageName": "Date_Nitsa_EatWait",
                 "CollisionProfileName": "None",
                 "bNeedBreakAllMontage": true,
                 "Location": {
@@ -8315,28 +8341,7 @@
                 },
                 "Rotation": {
                   "Pitch": 0.0,
-                  "Yaw": 55.0,
-                  "Roll": 0.0
-                },
-                "UseSpecialLocationOffset": true
-              },
-              {
-                "AITemplate": {
-                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_030/Dating/D0271090/BP_NPC_030_Date_D0271090_2.BP_NPC_030_Date_D0271090_2_C",
-                  "SubPathString": ""
-                },
-                "DlgIdleState": {
-                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_030/Dating/D0271090/Idle_NPC_001_D0271090_S01.Idle_NPC_001_D0271090_S01_C",
-                  "SubPathString": ""
-                },
-                "Location": {
-                  "X": 80039.71,
-                  "Y": 169098.52,
-                  "Z": 2861.469
-                },
-                "Rotation": {
-                  "Pitch": 0.0,
-                  "Yaw": 12.361983,
+                  "Yaw": 0.0,
                   "Roll": 0.0
                 },
                 "UseSpecialLocationOffset": false
@@ -8344,8 +8349,8 @@
             ],
             "NeedClearLastParticipant": true,
             "bNeedFadeInOut": true,
-            "bNeedFirstPerson": false,
-            "TargetTag": "D027"
+            "bNeedFirstPerson": true,
+            "TargetTag": "D031"
           }
         ],
         "UnSatisfiedText": {
@@ -8381,13 +8386,13 @@
               "CollisionProfileName": "None",
               "bNeedBreakAllMontage": true,
               "Location": {
-                "X": 80387.41,
-                "Y": 169154.95,
-                "Z": 2817.7085
+                "X": 82400.055,
+                "Y": 166978.31,
+                "Z": 2775.0
               },
               "Rotation": {
                 "Pitch": 0.0,
-                "Yaw": 30.0,
+                "Yaw": -26.001902,
                 "Roll": 0.0
               },
               "UseSpecialLocationOffset": false
@@ -8398,17 +8403,17 @@
                 "SubPathString": ""
               },
               "DlgIdleState": {
-                "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0261078/Idle_NPC_031_Date_D0261078_SE.Idle_NPC_031_Date_D0261078_SE_C",
+                "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0311078/Idle_NPC_031_Date_D0311078_SE.Idle_NPC_031_Date_D0311078_SE_C",
                 "SubPathString": ""
               },
               "Location": {
-                "X": 80589.79,
-                "Y": 169271.8,
-                "Z": 2817.7085
+                "X": 82462.97,
+                "Y": 166947.62,
+                "Z": 2775.0
               },
               "Rotation": {
                 "Pitch": 0.0,
-                "Yaw": 210.0,
+                "Yaw": 153.40056,
                 "Roll": 0.0
               },
               "UseSpecialLocationOffset": false
@@ -8420,7 +8425,7 @@
           "TargetTag": "None"
         }
       },
-      "D0291078": {
+      "D0321078": {
         "LikeabilityAwardID": "Friendship_4_1078",
         "CharacterID": "1078",
         "AddLikeabilityValue": 200,
@@ -8432,34 +8437,34 @@
                 "CollisionProfileName": "None",
                 "bNeedBreakAllMontage": true,
                 "Location": {
-                  "X": -251185.83,
-                  "Y": 369518.03,
-                  "Z": 2308.1829
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
                 },
                 "Rotation": {
                   "Pitch": 0.0,
-                  "Yaw": 40.0,
+                  "Yaw": 0.0,
                   "Roll": 0.0
                 },
                 "UseSpecialLocationOffset": false
               },
               {
                 "AITemplate": {
-                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0291078/BP_NPC_031_D0291078_1.BP_NPC_031_D0291078_1_C",
+                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0321078/BP_NPC_031_D0321078_1.BP_NPC_031_D0321078_1_C",
                   "SubPathString": ""
                 },
                 "DlgIdleState": {
-                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0291078/Idle_NPC_031_Date_D0291078_S00_1.Idle_NPC_031_Date_D0291078_S00_1_C",
+                  "AssetPathName": "",
                   "SubPathString": ""
                 },
                 "Location": {
-                  "X": -251034.17,
-                  "Y": 369506.1,
-                  "Z": 2309.644
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
                 },
                 "Rotation": {
                   "Pitch": 0.0,
-                  "Yaw": 40.0,
+                  "Yaw": 0.0,
                   "Roll": 0.0
                 },
                 "UseSpecialLocationOffset": false
@@ -8471,13 +8476,9 @@
             "TargetTag": "None"
           },
           {
-            "DinnerID": "bench",
-            "ExtensionID": "DatingDinner",
-            "bShowCameraSwitch": true,
-            "BuffList": [],
             "Participants": [
               {
-                "MontageName": "None",
+                "MontageName": "Date_Nitsa_SchoolLoop",
                 "CollisionProfileName": "None",
                 "bNeedBreakAllMontage": true,
                 "Location": {
@@ -8487,118 +8488,24 @@
                 },
                 "Rotation": {
                   "Pitch": 0.0,
-                  "Yaw": 175.0,
+                  "Yaw": 0.0,
                   "Roll": 0.0
                 },
                 "UseSpecialLocationOffset": true
               },
               {
                 "AITemplate": {
-                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0291078/BP_NPC_031_D0291079_2.BP_NPC_031_D0291079_2_C",
+                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0321078/BP_NPC_031_D0321079_2.BP_NPC_031_D0321079_2_C",
                   "SubPathString": ""
                 },
                 "DlgIdleState": {
-                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0291078/Idle_NPC_031_Date_D0291078_S00_2.Idle_NPC_031_Date_D0291078_S00_2_C",
+                  "AssetPathName": "",
                   "SubPathString": ""
                 },
-                "Location": {
-                  "X": -250008.64,
-                  "Y": 370468.75,
-                  "Z": 2283.5142
-                },
-                "Rotation": {
-                  "Pitch": 0.0,
-                  "Yaw": 360.0,
-                  "Roll": 0.0
-                },
-                "UseSpecialLocationOffset": false
-              }
-            ],
-            "NeedClearLastParticipant": true,
-            "bNeedFadeInOut": true,
-            "bNeedFirstPerson": true,
-            "TargetTag": "D029_2"
-          },
-          {
-            "Participants": [
-              {
-                "MontageName": "None",
-                "CollisionProfileName": "None",
-                "bNeedBreakAllMontage": true,
-                "Location": {
-                  "X": -249862.33,
-                  "Y": 370475.22,
-                  "Z": 2254.2847
-                },
-                "Rotation": {
-                  "Pitch": 0.0,
-                  "Yaw": 175.0,
-                  "Roll": 0.0
-                },
-                "UseSpecialLocationOffset": false
-              },
-              {
-                "AITemplate": {
-                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0291078/BP_NPC_031_D0291079_3.BP_NPC_031_D0291079_3_C",
-                  "SubPathString": ""
-                },
-                "DlgIdleState": {
-                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0291078/Idle_NPC_031_Date_D0291078_S00_3.Idle_NPC_031_Date_D0291078_S00_3_C",
-                  "SubPathString": ""
-                },
-                "Location": {
-                  "X": -250008.64,
-                  "Y": 370468.75,
-                  "Z": 2283.5142
-                },
-                "Rotation": {
-                  "Pitch": 0.0,
-                  "Yaw": 175.0,
-                  "Roll": 0.0
-                },
-                "UseSpecialLocationOffset": false
-              }
-            ],
-            "NeedClearLastParticipant": true,
-            "bNeedFadeInOut": true,
-            "bNeedFirstPerson": false,
-            "TargetTag": "None"
-          },
-          {
-            "DinnerID": "sitbench",
-            "ExtensionID": "DatingBoat",
-            "bShowCameraSwitch": true,
-            "BuffList": [],
-            "Participants": [
-              {
-                "MontageName": "None",
-                "CollisionProfileName": "None",
-                "bNeedBreakAllMontage": true,
                 "Location": {
                   "X": 0.0,
                   "Y": 0.0,
                   "Z": 0.0
-                },
-                "Rotation": {
-                  "Pitch": 0.0,
-                  "Yaw": 55.0,
-                  "Roll": 0.0
-                },
-                "UseSpecialLocationOffset": true
-              },
-              {
-                "AITemplate": {
-                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0291078/BP_NPC_031_D0291079_4.BP_NPC_031_D0291079_4_C",
-                  "SubPathString": ""
-                },
-                "DlgIdleState": {
-                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0291078/Idle_NPC_031_Date_D0291078_S00_4.Idle_NPC_031_Date_D0291078_S00_4_C",
-                  "SubPathString": ""
-                },
-                "Location": {
-                  "X": -249000.02,
-                  "Y": 369666.38,
-                  "Z": 2387.556
                 },
                 "Rotation": {
                   "Pitch": 0.0,
@@ -8611,7 +8518,61 @@
             "NeedClearLastParticipant": true,
             "bNeedFadeInOut": true,
             "bNeedFirstPerson": true,
-            "TargetTag": "D029_4"
+            "TargetTag": "None"
+          },
+          {
+            "DinnerID": "Bigfish_Nitsa",
+            "ExtensionID": "DatingBoat",
+            "bShowCameraSwitch": true,
+            "BuffList": [
+              {
+                "AssetPathName": "/Game/Blueprints/Level/World/Date/Boat/Buff_Boat_Limit.Buff_Boat_Limit_C",
+                "SubPathString": ""
+              }
+            ],
+            "Participants": [
+              {
+                "MontageName": "Date_Nitsa_SchoolLoop",
+                "CollisionProfileName": "None",
+                "bNeedBreakAllMontage": true,
+                "Location": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
+                },
+                "Rotation": {
+                  "Pitch": 0.0,
+                  "Yaw": 0.0,
+                  "Roll": 0.0
+                },
+                "UseSpecialLocationOffset": true
+              },
+              {
+                "AITemplate": {
+                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0321078/BP_NPC_031_D0321079_3.BP_NPC_031_D0321079_3_C",
+                  "SubPathString": ""
+                },
+                "DlgIdleState": {
+                  "AssetPathName": "",
+                  "SubPathString": ""
+                },
+                "Location": {
+                  "X": 0.0,
+                  "Y": 0.0,
+                  "Z": 0.0
+                },
+                "Rotation": {
+                  "Pitch": 0.0,
+                  "Yaw": 0.0,
+                  "Roll": 0.0
+                },
+                "UseSpecialLocationOffset": false
+              }
+            ],
+            "NeedClearLastParticipant": true,
+            "bNeedFadeInOut": true,
+            "bNeedFirstPerson": false,
+            "TargetTag": "D032_3"
           }
         ],
         "UnSatisfiedText": {
@@ -8630,11 +8591,11 @@
           "LocalizedString": "如果怡人傍晚的嬉水时间还不够有吸引力的话，再加上向阳岛的沙滩怎么样？别犹豫啦。"
         },
         "SoftIcon": {
-          "AssetPathName": "",
+          "AssetPathName": "/Game/UI/UI/minimap/minimapicon/Normal/small/YH_UI_Mapicon_136.YH_UI_Mapicon_136",
           "SubPathString": ""
         },
         "SoftImg": {
-          "AssetPathName": "",
+          "AssetPathName": "/Game/UI/UI/likeability/Date/MeetingUI/UI_YH_Bond_Date_Details_Position_024.UI_YH_Bond_Date_Details_Position_024",
           "SubPathString": ""
         },
         "EndStep": {
@@ -8644,13 +8605,13 @@
               "CollisionProfileName": "None",
               "bNeedBreakAllMontage": true,
               "Location": {
-                "X": -250127.53,
-                "Y": 369179.16,
-                "Z": 2397.4622
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
               },
               "Rotation": {
                 "Pitch": 0.0,
-                "Yaw": 270.0,
+                "Yaw": 0.0,
                 "Roll": 0.0
               },
               "UseSpecialLocationOffset": false
@@ -8661,17 +8622,143 @@
                 "SubPathString": ""
               },
               "DlgIdleState": {
-                "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0291078/Idle_NPC_031_Date_D0291078_SE.Idle_NPC_031_Date_D0291078_SE_C",
+                "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0321078/Idle_NPC_031_Date_D0321078_SE.Idle_NPC_031_Date_D0321078_SE_C",
                 "SubPathString": ""
               },
               "Location": {
-                "X": -250121.55,
-                "Y": 369058.25,
-                "Z": 2373.359
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
               },
               "Rotation": {
                 "Pitch": 0.0,
-                "Yaw": 90.0,
+                "Yaw": 0.0,
+                "Roll": 0.0
+              },
+              "UseSpecialLocationOffset": false
+            }
+          ],
+          "NeedClearLastParticipant": true,
+          "bNeedFadeInOut": true,
+          "bNeedFirstPerson": false,
+          "TargetTag": "None"
+        }
+      },
+      "D0331044": {
+        "LikeabilityAwardID": "None",
+        "CharacterID": "1090",
+        "AddLikeabilityValue": 200,
+        "Steps": [
+          {
+            "ExtensionID": "Date_painting",
+            "bShowCameraSwitch": false,
+            "BuffList": [],
+            "Participants": [
+              {
+                "MontageName": "Date_Akane_bridge",
+                "CollisionProfileName": "None",
+                "bNeedBreakAllMontage": true,
+                "Location": {
+                  "X": -156044.88,
+                  "Y": 206324.11,
+                  "Z": 6680.9385
+                },
+                "Rotation": {
+                  "Pitch": 0.0,
+                  "Yaw": -35.0,
+                  "Roll": 0.0
+                },
+                "UseSpecialLocationOffset": false
+              },
+              {
+                "AITemplate": {
+                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_035/Dating/D0331044/BP_NPC_035_D0331044.BP_NPC_035_D0331044_C",
+                  "SubPathString": ""
+                },
+                "DlgIdleState": {
+                  "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_035/Dating/D0331044/Idle_NPC_035_D0331044_S00.Idle_NPC_035_D0331044_S00_C",
+                  "SubPathString": ""
+                },
+                "Location": {
+                  "X": -155920.48,
+                  "Y": 206501.75,
+                  "Z": 6680.9385
+                },
+                "Rotation": {
+                  "Pitch": 0.0,
+                  "Yaw": -35.0,
+                  "Roll": 0.0
+                },
+                "UseSpecialLocationOffset": false
+              }
+            ],
+            "NeedClearLastParticipant": true,
+            "bNeedFadeInOut": true,
+            "bNeedFirstPerson": false,
+            "TargetTag": "None"
+          }
+        ],
+        "UnSatisfiedText": {
+          "TableId": "/Game/Text/UI/ST_UI_W.ST_UI_W",
+          "Key": "likeability_35",
+          "SourceString": "获取LV.6羁遇等级奖励解锁",
+          "LocalizedString": "获取LV.6羁遇等级奖励解锁"
+        },
+        "TextData": {
+          "TableId": "/Game/Text/ST_Date.ST_Date",
+          "Key": "D001_pukaland_Name",
+          "SourceString": "一圈心动",
+          "LocalizedString": "一圈心动"
+        },
+        "TextDesc": {
+          "TableId": "/Game/Text/ST_Date.ST_Date",
+          "Key": "D001_pukaland_Des",
+          "SourceString": "登上噗卡奇迹之轮，与身边的伙伴一起眺望乐园景色，将这一刻美好收藏起来吧。",
+          "LocalizedString": "登上噗卡奇迹之轮，与身边的伙伴一起眺望乐园景色，将这一刻美好收藏起来吧。"
+        },
+        "SoftIcon": {
+          "AssetPathName": "/Game/UI/UI/minimap/minimapicon/PukaLand/YH_UI_Mapicon_147_128.YH_UI_Mapicon_147_128",
+          "SubPathString": ""
+        },
+        "SoftImg": {
+          "AssetPathName": "/Game/UI/UI/likeability/Date/MeetingUI/UI_YH_Bond_Date_Details_Position_015.UI_YH_Bond_Date_Details_Position_015",
+          "SubPathString": ""
+        },
+        "EndStep": {
+          "Participants": [
+            {
+              "MontageName": "None",
+              "CollisionProfileName": "None",
+              "bNeedBreakAllMontage": true,
+              "Location": {
+                "X": -155920.48,
+                "Y": 206933.5,
+                "Z": 6680.9385
+              },
+              "Rotation": {
+                "Pitch": 0.0,
+                "Yaw": 140.0,
+                "Roll": 0.0
+              },
+              "UseSpecialLocationOffset": false
+            },
+            {
+              "AITemplate": {
+                "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/BP_Companion_Character_031_Date.BP_Companion_Character_031_Date_C",
+                "SubPathString": ""
+              },
+              "DlgIdleState": {
+                "AssetPathName": "/Game/Blueprints/Character/NPC/NPC_031/Dating/D0261078/Idle_NPC_031_Date_D0261078_SE.Idle_NPC_031_Date_D0261078_SE_C",
+                "SubPathString": ""
+              },
+              "Location": {
+                "X": -155733.88,
+                "Y": 207069.75,
+                "Z": 6680.9385
+              },
+              "Rotation": {
+                "Pitch": -0.0,
+                "Yaw": -40.0,
                 "Roll": 0.0
               },
               "UseSpecialLocationOffset": false

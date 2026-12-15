@@ -1,0 +1,63 @@
+[
+  {
+    "Type": "HTTPSInventoryConfig",
+    "Name": "DA_TPSInventory",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'HTTPSInventoryConfig'",
+    "Package": "/Game/DataAssets/DA_TPSInventory",
+    "Properties": {
+      "Items": [
+        {
+          "Key": "Grenade",
+          "Value": {
+            "MaxStack": 5,
+            "icon": {
+              "AssetPathName": "/Game/UI/UI/GingerbreadDuel/UI_YH_snap_icon_zidan2.UI_YH_snap_icon_zidan2",
+              "SubPathString": ""
+            },
+            "UseAbility": {
+              "AssetPathName": "/Game/Blueprints/Abilities/Player/GunPlay/Grenades/GA_GunPlay_Grenades_Skill.GA_GunPlay_Grenades_Skill_C",
+              "SubPathString": ""
+            }
+          }
+        },
+        {
+          "Key": "Medkit",
+          "Value": {
+            "MaxStack": 5,
+            "icon": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            },
+            "UseAbility": {
+              "AssetPathName": "",
+              "SubPathString": ""
+            }
+          }
+        }
+      ],
+      "AmmoLimits": [
+        {
+          "Key": "RifleAmmo",
+          "Value": 180
+        },
+        {
+          "Key": "PistolAmmo",
+          "Value": 90
+        },
+        {
+          "Key": "AWPAmmo",
+          "Value": 40
+        },
+        {
+          "Key": "RPGAmmo",
+          "Value": 5
+        },
+        {
+          "Key": "ShotgunAmmo",
+          "Value": 40
+        }
+      ]
+    }
+  }
+]

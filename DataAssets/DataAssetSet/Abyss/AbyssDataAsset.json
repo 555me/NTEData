@@ -38,6 +38,10 @@
         "ObjectName": "DataTable'AbyssCloneLevelDataTable'",
         "ObjectPath": "/Game/DataAssets/DataAssetSet/Abyss/AbyssCloneLevelDataTable.0"
       },
+      "VirtualLevelConfigDataTable": {
+        "ObjectName": "DataTable'DT_AbyssVirtualLevel'",
+        "ObjectPath": "/Game/DataAssets/DataAssetSet/Abyss/DT_AbyssVirtualLevel.0"
+      },
       "SpawnMonsterTransformDataTable": {
         "ObjectName": "DataTable'DT_SpawnMonsterTransform'",
         "ObjectPath": "/Game/DataAssets/DataAssetSet/Abyss/DT_SpawnMonsterTransform.0"
@@ -50,8 +54,14 @@
         "ObjectName": "DataTable'DT_AbyssStarReward'",
         "ObjectPath": "/Game/DataAssets/DataAssetSet/Abyss/DT_AbyssStarReward.0"
       },
-      "AbyssCommanderBuffConfig": null,
-      "ForbidActionDataTable": null,
+      "AbyssCommanderBuffConfig": {
+        "ObjectName": "DataTable'DT_AbyssCommanderConfig'",
+        "ObjectPath": "/Game/DataAssets/DataAssetSet/Abyss/DT_AbyssCommanderConfig.0"
+      },
+      "ForbidActionDataTable": {
+        "ObjectName": "DataTable'DT_ForbidActionConfig'",
+        "ObjectPath": "/Game/DataAssets/DataAssetSet/Abyss/DT_ForbidActionConfig.0"
+      },
       "AbyssAwardActivityDataTable": {
         "ObjectName": "DataTable'DT_AbyssCommonActivityQuest'",
         "ObjectPath": "/Game/DataTable/SimpleQuest/DT_AbyssCommonActivityQuest.0"
@@ -76,7 +86,10 @@
         "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/WorldDataLayer/UnloadDataLayer/W_Unload_Abyss_Battle_003.W_Unload_Abyss_Battle_003",
         "SubPathString": ""
       },
-      "ItemConfigDataTable": null,
+      "ItemConfigDataTable": {
+        "ObjectName": "DataTable'AbyssItemDataTable'",
+        "ObjectPath": "/Game/DataAssets/DataAssetSet/Abyss/AbyssItemDataTable.0"
+      },
       "ShopConfigDataTable": {
         "ObjectName": "DataTable'AbyssCloneShopDataTable'",
         "ObjectPath": "/Game/DataAssets/DataAssetSet/Abyss/AbyssCloneShopDataTable.0"
@@ -107,6 +120,13 @@
           "Key": "EAbyssCloneCharacterPosition::None",
           "Value": {
             "AssetPathName": "/Game/UI/UI/Abyss/Team/UI_YH_Us_leader_Label.UI_YH_Us_leader_Label",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "EAbyssCloneCharacterPosition::Middle",
+          "Value": {
+            "AssetPathName": "/Game/UI/UI/Abyss/Shop/UI_YH_Us_MidLine_icon.UI_YH_Us_MidLine_icon",
             "SubPathString": ""
           }
         }

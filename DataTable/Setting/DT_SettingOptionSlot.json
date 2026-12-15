@@ -726,6 +726,48 @@
         "Condition": {},
         "bPlaystationShow": false
       },
+      "Graphics_Mobile2K": {
+        "Category": "ESettingCategory::Graphics",
+        "PlatformToDisplay": 8,
+        "Showname": {
+          "TableId": "/Game/Text/ST_Ui.ST_Ui",
+          "Key": "Graphics_Mobile2K",
+          "SourceString": "高清分辨率",
+          "LocalizedString": "高清分辨率"
+        },
+        "ChooseType": "ESettingChooseType::ComboBox",
+        "OptionDataRow": {
+          "DataTable": {
+            "ObjectName": "DataTable'DT_SettingOptionComboBoxData'",
+            "ObjectPath": "/Game/DataTable/Setting/DT_SettingOptionComboBoxData.0"
+          },
+          "RowName": "Graphics_Mobile2K"
+        },
+        "bIsVolumeSlider": false,
+        "bIsGamePadSlider": false,
+        "bIsPCOrMobileCameraSlider": false,
+        "SliderRange": {
+          "LowerBound": {
+            "Type": "ERangeBoundTypes::Inclusive",
+            "Value": 0
+          },
+          "UpperBound": {
+            "Type": "ERangeBoundTypes::Exclusive",
+            "Value": 100
+          }
+        },
+        "SliderStepSize": 1.0,
+        "bIsForceShowFloat": false,
+        "OpenUIClass": "",
+        "OpenUIButtonName": {
+          "CultureInvariantString": null
+        },
+        "ShowInputType": "ESettingInputType::All",
+        "ComboBoxOptionEvent": {},
+        "SliderValueEvent": null,
+        "Condition": {},
+        "bPlaystationShow": true
+      },
       "Graphics_MobileRes": {
         "Category": "ESettingCategory::Graphics",
         "PlatformToDisplay": 268,
@@ -767,6 +809,48 @@
         "SliderValueEvent": null,
         "Condition": {},
         "bPlaystationShow": false
+      },
+      "Graphics_MobileLumen": {
+        "Category": "ESettingCategory::Graphics",
+        "PlatformToDisplay": 8,
+        "Showname": {
+          "TableId": "/Game/Text/ST_Ui.ST_Ui",
+          "Key": "Setting_Lumen",
+          "SourceString": "Lumen",
+          "LocalizedString": "Lumen"
+        },
+        "ChooseType": "ESettingChooseType::ComboBox",
+        "OptionDataRow": {
+          "DataTable": {
+            "ObjectName": "DataTable'DT_SettingOptionComboBoxData'",
+            "ObjectPath": "/Game/DataTable/Setting/DT_SettingOptionComboBoxData.0"
+          },
+          "RowName": "Graphics_MobileLumen"
+        },
+        "bIsVolumeSlider": false,
+        "bIsGamePadSlider": false,
+        "bIsPCOrMobileCameraSlider": false,
+        "SliderRange": {
+          "LowerBound": {
+            "Type": "ERangeBoundTypes::Inclusive",
+            "Value": 0
+          },
+          "UpperBound": {
+            "Type": "ERangeBoundTypes::Exclusive",
+            "Value": 100
+          }
+        },
+        "SliderStepSize": 1.0,
+        "bIsForceShowFloat": false,
+        "OpenUIClass": "",
+        "OpenUIButtonName": {
+          "CultureInvariantString": null
+        },
+        "ShowInputType": "ESettingInputType::All",
+        "ComboBoxOptionEvent": {},
+        "SliderValueEvent": null,
+        "Condition": {},
+        "bPlaystationShow": true
       },
       "Graphics_MetalFX": {
         "Category": "ESettingCategory::Graphics",
@@ -1358,7 +1442,7 @@
       },
       "ColorSaturation": {
         "Category": "ESettingCategory::Graphics",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_1_12",
@@ -1400,7 +1484,7 @@
       },
       "Setting_Light": {
         "Category": "ESettingCategory::Graphics",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_1_13",
@@ -1442,7 +1526,7 @@
       },
       "Graphics_MotionBlur": {
         "Category": "ESettingCategory::Graphics",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Graphics_MotionBlur",
@@ -1484,7 +1568,7 @@
       },
       "System": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "DefaultKey_36",
@@ -1565,7 +1649,7 @@
       },
       "Setting_CameraShake": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "setting_CameraShake",
@@ -1607,7 +1691,7 @@
       },
       "Setting_DamageFloats": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_DamageFloats",
@@ -1649,7 +1733,7 @@
       },
       "Setting_NpcCanDialogMarkShow": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_NpcCanDialogMarkShow",
@@ -1691,7 +1775,7 @@
       },
       "Setting_PlayerHeadUpPxShow": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_PlayerHeadUpPxShow",
@@ -1733,7 +1817,7 @@
       },
       "Setting_PlayerBufferList": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_PlayerBufferList",
@@ -1775,7 +1859,7 @@
       },
       "Setting_MonsterBufferList": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_MonsterBufferList",
@@ -1817,7 +1901,7 @@
       },
       "Setting_BufferSimplifiedMode": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_BufferSimplifiedMode",
@@ -1859,7 +1943,7 @@
       },
       "Setting_LingkeAutoRelease": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_LingkeAutoRelease",
@@ -1901,7 +1985,7 @@
       },
       "Setting_OpenInfoSequence": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "sequence_Name",
@@ -1983,6 +2067,90 @@
         "Condition": {},
         "bPlaystationShow": true
       },
+      "Setting_MapRotate": {
+        "Category": "ESettingCategory::System",
+        "PlatformToDisplay": 511,
+        "Showname": {
+          "TableId": "/Game/Text/ST_Ui.ST_Ui",
+          "Key": "Setting_MapRotate",
+          "SourceString": "地图旋转设置",
+          "LocalizedString": "地图旋转设置"
+        },
+        "ChooseType": "ESettingChooseType::ComboBox",
+        "OptionDataRow": {
+          "DataTable": {
+            "ObjectName": "DataTable'DT_SettingOptionComboBoxData'",
+            "ObjectPath": "/Game/DataTable/Setting/DT_SettingOptionComboBoxData.0"
+          },
+          "RowName": "Setting_MapRotate"
+        },
+        "bIsVolumeSlider": false,
+        "bIsGamePadSlider": false,
+        "bIsPCOrMobileCameraSlider": false,
+        "SliderRange": {
+          "LowerBound": {
+            "Type": "ERangeBoundTypes::Inclusive",
+            "Value": 0
+          },
+          "UpperBound": {
+            "Type": "ERangeBoundTypes::Exclusive",
+            "Value": 100
+          }
+        },
+        "SliderStepSize": 1.0,
+        "bIsForceShowFloat": false,
+        "OpenUIClass": "",
+        "OpenUIButtonName": {
+          "CultureInvariantString": null
+        },
+        "ShowInputType": "ESettingInputType::All",
+        "ComboBoxOptionEvent": {},
+        "SliderValueEvent": null,
+        "Condition": null,
+        "bPlaystationShow": true
+      },
+      "Setting_MapRotateDirect": {
+        "Category": "ESettingCategory::System",
+        "PlatformToDisplay": 511,
+        "Showname": {
+          "TableId": "/Game/Text/ST_Ui.ST_Ui",
+          "Key": "Setting_MapRotateDirect",
+          "SourceString": "小地图朝向设置",
+          "LocalizedString": "小地图朝向设置"
+        },
+        "ChooseType": "ESettingChooseType::ComboBox",
+        "OptionDataRow": {
+          "DataTable": {
+            "ObjectName": "DataTable'DT_SettingOptionComboBoxData'",
+            "ObjectPath": "/Game/DataTable/Setting/DT_SettingOptionComboBoxData.0"
+          },
+          "RowName": "Setting_MapRotateDirect"
+        },
+        "bIsVolumeSlider": false,
+        "bIsGamePadSlider": false,
+        "bIsPCOrMobileCameraSlider": false,
+        "SliderRange": {
+          "LowerBound": {
+            "Type": "ERangeBoundTypes::Inclusive",
+            "Value": 0
+          },
+          "UpperBound": {
+            "Type": "ERangeBoundTypes::Exclusive",
+            "Value": 100
+          }
+        },
+        "SliderStepSize": 1.0,
+        "bIsForceShowFloat": false,
+        "OpenUIClass": "",
+        "OpenUIButtonName": {
+          "CultureInvariantString": null
+        },
+        "ShowInputType": "ESettingInputType::All",
+        "ComboBoxOptionEvent": {},
+        "SliderValueEvent": null,
+        "Condition": {},
+        "bPlaystationShow": true
+      },
       "KeyPrompts": {
         "Category": "ESettingCategory::System",
         "PlatformToDisplay": 0,
@@ -2027,7 +2195,7 @@
       },
       "GamepadTipsPrompts": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "Gamepad_81",
@@ -2069,7 +2237,7 @@
       },
       "FeedbackValue": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "GamepadTips_0045",
@@ -2195,7 +2363,7 @@
       },
       "PageturnLock": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Common.ST_Common",
           "Key": "Phone_Config",
@@ -2279,7 +2447,7 @@
       },
       "Lock": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "DefaultKey_52",
@@ -2318,7 +2486,7 @@
       },
       "CusLockDirectionType": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "BPUI_LockType",
@@ -2486,7 +2654,7 @@
       },
       "Opera": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "DefaultKey_41",
@@ -2525,7 +2693,7 @@
       },
       "Setting_EnableAimAssist": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "GamepadTips_105",
@@ -2567,7 +2735,7 @@
       },
       "CombatAutoClimb": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "BPUI_CombatAutoClimb",
@@ -2660,7 +2828,10 @@
         },
         "ChooseType": "ESettingChooseType::SliderProgress",
         "OptionDataRow": {
-          "DataTable": null,
+          "DataTable": {
+            "ObjectName": "DataTable'DT_CameraSettingSliderOption'",
+            "ObjectPath": "/Game/DataTable/Setting/DT_CameraSettingSliderOption.0"
+          },
           "RowName": "fCameraSlideYawSpeed"
         },
         "bIsVolumeSlider": false,
@@ -2699,7 +2870,10 @@
         },
         "ChooseType": "ESettingChooseType::SliderProgress",
         "OptionDataRow": {
-          "DataTable": null,
+          "DataTable": {
+            "ObjectName": "DataTable'DT_CameraSettingSliderOption'",
+            "ObjectPath": "/Game/DataTable/Setting/DT_CameraSettingSliderOption.0"
+          },
           "RowName": "fCameraSlidePitchSpeed"
         },
         "bIsVolumeSlider": false,
@@ -2738,7 +2912,10 @@
         },
         "ChooseType": "ESettingChooseType::SliderProgress",
         "OptionDataRow": {
-          "DataTable": null,
+          "DataTable": {
+            "ObjectName": "DataTable'DT_CameraSettingSliderOption'",
+            "ObjectPath": "/Game/DataTable/Setting/DT_CameraSettingSliderOption.0"
+          },
           "RowName": "fAimmingTouchRateX"
         },
         "bIsVolumeSlider": false,
@@ -2777,7 +2954,10 @@
         },
         "ChooseType": "ESettingChooseType::SliderProgress",
         "OptionDataRow": {
-          "DataTable": null,
+          "DataTable": {
+            "ObjectName": "DataTable'DT_CameraSettingSliderOption'",
+            "ObjectPath": "/Game/DataTable/Setting/DT_CameraSettingSliderOption.0"
+          },
           "RowName": "fAimmingTouchRateY"
         },
         "bIsVolumeSlider": false,
@@ -2807,7 +2987,7 @@
       },
       "CameraSensitivityX": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "DefaultKey_40",
@@ -2849,7 +3029,7 @@
       },
       "CameraSensitivityY": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "DefaultKey_42",
@@ -2891,7 +3071,7 @@
       },
       "CameraPositivityX": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "DefaultKey_44",
@@ -2933,7 +3113,7 @@
       },
       "CameraPositivityY": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "DefaultKey_43",
@@ -2975,7 +3155,7 @@
       },
       "AimingCameraSensitivityX": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "DefaultKey_47",
@@ -3017,7 +3197,7 @@
       },
       "AimingCameraSensitivityY": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "DefaultKey_48",
@@ -3059,7 +3239,7 @@
       },
       "AimingCameraPositivityX": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "DefaultKey_49",
@@ -3101,7 +3281,7 @@
       },
       "AimingCameraPositivityY": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "DefaultKey_50",
@@ -3185,7 +3365,7 @@
       },
       "VehicelSetting": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "VehicleSetting",
@@ -3308,7 +3488,7 @@
       },
       "VehicleThirdPersonCameraAdditionalHeight": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "VehicleThirdPersonCameraAdditionalHeight",
@@ -3350,7 +3530,7 @@
       },
       "SteeringSensitivity": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_7_5",
@@ -3392,7 +3572,7 @@
       },
       "SteeringDead": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 255,
+        "PlatformToDisplay": 767,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_7_6",
@@ -3476,7 +3656,7 @@
       },
       "AutoDrivingAdjustCamera": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "AutoDrivingAdjustCamera",
@@ -3518,7 +3698,7 @@
       },
       "VehicleThirdPersonCameraAutoAdjustDuration": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "VehicleThirdPersonCameraAutoAdjustDuration",
@@ -3560,7 +3740,7 @@
       },
       "VehicleFirstPersonCameraAutoAdjustDuration": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "VehicleFirstPersonCameraAutoAdjustDuration",
@@ -3602,7 +3782,7 @@
       },
       "AutoSwitchToRearViewWhenReversing": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "AutoSwitchToRearViewWhenReversing",
@@ -3644,7 +3824,7 @@
       },
       "WaterVehicleSteeringSensitivity": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "WaterVehicleSteeringSensitivity",
@@ -3686,7 +3866,7 @@
       },
       "CameraSetting": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "DefaultKey_54",
@@ -3725,7 +3905,7 @@
       },
       "AutoModifyCameraWhileRunning": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "AutoModifyCameraWhileRunning",
@@ -3767,7 +3947,7 @@
       },
       "FightDefaultArmLengthScale": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "FightDefaultArmLengthScale",
@@ -3809,7 +3989,7 @@
       },
       "ResetCameraWhenLockTarget": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "ResetCameraWhenLockTarget",
@@ -3851,7 +4031,7 @@
       },
       "FirstPersonSetting": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/Gamepad/ST_Gamepad.ST_Gamepad",
           "Key": "DefaultKey_53",
@@ -3890,7 +4070,7 @@
       },
       "FirstPersonView": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_FirstPersonView",
@@ -3941,7 +4121,10 @@
         },
         "ChooseType": "ESettingChooseType::SliderProgress",
         "OptionDataRow": {
-          "DataTable": null,
+          "DataTable": {
+            "ObjectName": "DataTable'DT_CameraSettingSliderOption'",
+            "ObjectPath": "/Game/DataTable/Setting/DT_CameraSettingSliderOption.0"
+          },
           "RowName": "fFPCameraSlideYawSpeed"
         },
         "bIsVolumeSlider": false,
@@ -3980,7 +4163,10 @@
         },
         "ChooseType": "ESettingChooseType::SliderProgress",
         "OptionDataRow": {
-          "DataTable": null,
+          "DataTable": {
+            "ObjectName": "DataTable'DT_CameraSettingSliderOption'",
+            "ObjectPath": "/Game/DataTable/Setting/DT_CameraSettingSliderOption.0"
+          },
           "RowName": "fFPCameraSlidePitchSpeed"
         },
         "bIsVolumeSlider": false,
@@ -4010,7 +4196,7 @@
       },
       "FPCameraFOV": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "FPCameraFOV",
@@ -4052,7 +4238,7 @@
       },
       "FPCameraSmoothScale": {
         "Category": "ESettingCategory::System",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "FPCameraSmoothScale",
@@ -4094,7 +4280,7 @@
       },
       "Setting_ui": {
         "Category": "ESettingCategory::Other",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_ui",
@@ -4133,7 +4319,7 @@
       },
       "Setting_UIOpacity": {
         "Category": "ESettingCategory::Other",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_UIOpacity",
@@ -4175,7 +4361,7 @@
       },
       "Setting_PropMessageOpacity": {
         "Category": "ESettingCategory::Other",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_PropMessageOpacity",
@@ -4217,7 +4403,7 @@
       },
       "Setting_player": {
         "Category": "ESettingCategory::Other",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_player",
@@ -4256,7 +4442,7 @@
       },
       "ChangeSex": {
         "Category": "ESettingCategory::Other",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "ChangeSex",
@@ -4298,7 +4484,7 @@
       },
       "Setting_Other": {
         "Category": "ESettingCategory::Other",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Setting_Other",
@@ -4337,7 +4523,7 @@
       },
       "Graphics_NPCQuality": {
         "Category": "ESettingCategory::Other",
-        "PlatformToDisplay": 511,
+        "PlatformToDisplay": 1023,
         "Showname": {
           "TableId": "/Game/Text/ST_Ui.ST_Ui",
           "Key": "Graphics_NPCQuality",

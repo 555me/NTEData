@@ -1,0 +1,170 @@
+[
+  {
+    "Type": "HTSummonVehicleModuleTrait",
+    "Name": "HTSummonVehicleModuleTrait_0",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'HTSummonVehicleModuleTrait'",
+    "Outer": {
+      "ObjectName": "MassEntityConfigAsset'DA_Vehicle_054_Module'",
+      "ObjectPath": "/Game/DataAssets/Vehicle/DA_Vehicle_054_Module.1"
+    }
+  },
+  {
+    "Type": "MassEntityConfigAsset",
+    "Name": "DA_Vehicle_054_Module",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MassEntityConfigAsset'",
+    "Package": "/Game/DataAssets/Vehicle/DA_Vehicle_054_Module",
+    "Properties": {
+      "Config": {
+        "Parent": {
+          "ObjectName": "MassEntityConfigAsset'MassTrafficVehicleAgentConfig'",
+          "ObjectPath": "/Game/MassCrowd/Traffic/AgentConfigs/MassTrafficVehicleAgentConfig.2"
+        },
+        "Traits": [
+          {
+            "ObjectName": "MassTrafficVehicleVisualizationTrait'DA_Vehicle_054_Module:MassTrafficVehicleVisualizationTrait_0'",
+            "ObjectPath": "/Game/DataAssets/Vehicle/DA_Vehicle_054_Module.5"
+          },
+          {
+            "ObjectName": "MassTrafficVehicleSimulationTrait'DA_Vehicle_054_Module:MassTrafficVehicleSimulationTrait_0'",
+            "ObjectPath": "/Game/DataAssets/Vehicle/DA_Vehicle_054_Module.3"
+          },
+          {
+            "ObjectName": "MassTrafficVehicleServerRepresentationTrait'DA_Vehicle_054_Module:MassTrafficVehicleServerRepresentationTrait_0'",
+            "ObjectPath": "/Game/DataAssets/Vehicle/DA_Vehicle_054_Module.2"
+          },
+          {
+            "ObjectName": "MassTrafficVehicleTimeTrait'DA_Vehicle_054_Module:MassTrafficVehicleTimeTrait_0'",
+            "ObjectPath": "/Game/DataAssets/Vehicle/DA_Vehicle_054_Module.4"
+          },
+          {
+            "ObjectName": "HTSummonVehicleModuleTrait'DA_Vehicle_054_Module:HTSummonVehicleModuleTrait_0'",
+            "ObjectPath": "/Game/DataAssets/Vehicle/DA_Vehicle_054_Module.0"
+          }
+        ],
+        "ConfigGuid": "EFCD87E9-4937E00F-49BB4C8F-EF66DDC1"
+      }
+    }
+  },
+  {
+    "Type": "MassTrafficVehicleServerRepresentationTrait",
+    "Name": "MassTrafficVehicleServerRepresentationTrait_0",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MassTrafficVehicleServerRepresentationTrait'",
+    "Outer": {
+      "ObjectName": "MassEntityConfigAsset'DA_Vehicle_054_Module'",
+      "ObjectPath": "/Game/DataAssets/Vehicle/DA_Vehicle_054_Module.1"
+    },
+    "Properties": {
+      "TemplateActor": {
+        "ObjectName": "BlueprintGeneratedClass'BP_Vehicle_054_C'",
+        "ObjectPath": "/Game/Blueprints/Vehicle/Vehicle_054/BP_Vehicle_054.0"
+      }
+    }
+  },
+  {
+    "Type": "MassTrafficVehicleSimulationTrait",
+    "Name": "MassTrafficVehicleSimulationTrait_0",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MassTrafficVehicleSimulationTrait'",
+    "Outer": {
+      "ObjectName": "MassEntityConfigAsset'DA_Vehicle_054_Module'",
+      "ObjectPath": "/Game/DataAssets/Vehicle/DA_Vehicle_054_Module.1"
+    },
+    "Properties": {
+      "Params": {
+        "HalfLength": 368.0,
+        "HalfWidth": 132.0,
+        "FrontAxleX": 189.03925,
+        "RearAxleX": -214.17513,
+        "PhysicsVehicleTemplateActor": {
+          "ObjectName": "BlueprintGeneratedClass'BP_Vehicle_054_C'",
+          "ObjectPath": "/Game/Blueprints/Vehicle/Vehicle_054/BP_Vehicle_054.0"
+        }
+      }
+    }
+  },
+  {
+    "Type": "MassTrafficVehicleTimeTrait",
+    "Name": "MassTrafficVehicleTimeTrait_0",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MassTrafficVehicleTimeTrait'",
+    "Outer": {
+      "ObjectName": "MassEntityConfigAsset'DA_Vehicle_054_Module'",
+      "ObjectPath": "/Game/DataAssets/Vehicle/DA_Vehicle_054_Module.1"
+    }
+  },
+  {
+    "Type": "MassTrafficVehicleVisualizationTrait",
+    "Name": "MassTrafficVehicleVisualizationTrait_0",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'MassTrafficVehicleVisualizationTrait'",
+    "Outer": {
+      "ObjectName": "MassEntityConfigAsset'DA_Vehicle_054_Module'",
+      "ObjectPath": "/Game/DataAssets/Vehicle/DA_Vehicle_054_Module.1"
+    },
+    "Properties": {
+      "StaticMeshInstanceDesc": {
+        "Meshes": [
+          {
+            "LocalTransform": {
+              "Rotation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0,
+                "W": 1.0,
+                "IsNormalized": true,
+                "Size": 1.0,
+                "SizeSquared": 1.0
+              },
+              "Translation": {
+                "X": 0.0,
+                "Y": 0.0,
+                "Z": 0.0
+              },
+              "Scale3D": {
+                "X": 1.0,
+                "Y": 1.0,
+                "Z": 1.0
+              }
+            },
+            "Mesh": {
+              "ObjectName": "StaticMesh'SM_Vehicle_054'",
+              "ObjectPath": "/Game/Characters/Vehicle/Vehicle_054/SM_Vehicle_054.2"
+            },
+            "MaterialOverrides": [],
+            "MinLODSignificance": 0.0,
+            "MaxLODSignificance": 4.0,
+            "bCastShadows": false,
+            "ISMComponentClass": {
+              "ObjectName": "Class'InstancedStaticMeshComponent'",
+              "ObjectPath": "/Script/Engine"
+            }
+          }
+        ]
+      },
+      "HighResTemplateActor": {
+        "ObjectName": "BlueprintGeneratedClass'BP_Vehicle_054_C'",
+        "ObjectPath": "/Game/Blueprints/Vehicle/Vehicle_054/BP_Vehicle_054.0"
+      },
+      "LowResTemplateActor": {
+        "ObjectName": "BlueprintGeneratedClass'BP_Vehicle_054_ModuleLow_C'",
+        "ObjectPath": "/Game/Blueprints/Vehicle/Vehicle_054/BP_Vehicle_054_ModuleLow.0"
+      },
+      "Params": {
+        "bKeepActorExtraFrame": true
+      },
+      "LODParams": {
+        "BaseLODDistance[1]": 2500.0,
+        "BaseLODDistance[2]": 5000.0,
+        "BaseLODDistance[3]": 15000.0,
+        "VisibleLODDistance[1]": 5000.0,
+        "VisibleLODDistance[3]": 30000.0,
+        "LODMaxCount": 5,
+        "LODMaxCount[1]": 10,
+        "LODMaxCount[2]": 1000
+      }
+    }
+  }
+]

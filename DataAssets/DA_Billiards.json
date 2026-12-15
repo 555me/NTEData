@@ -1,0 +1,389 @@
+[
+  {
+    "Type": "HTBilliardsDataAsset",
+    "Name": "DA_Billiards",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'HTBilliardsDataAsset'",
+    "Package": "/Game/DataAssets/DA_Billiards",
+    "Properties": {
+      "BallRackGap": 0.2,
+      "AngularThreshold": 1.5,
+      "MaxStrikeImpulse": 150.0,
+      "StrikePowerCurveName": "BilliardsStrikePower",
+      "StrikePowerCurveTable": {
+        "ObjectName": "CurveTable'CT_StrikePower'",
+        "ObjectPath": "/Game/DataTable/Billiards/CT_StrikePower.0"
+      },
+      "BallPhysics": {
+        "Friction": 0.45,
+        "Restitution": 0.75,
+        "LinearDamping": 0.05,
+        "AngularDamping": 0.6,
+        "MaxAngularSpeed": 500.0,
+        "MinCushionIncomingSpeed": 0.1,
+        "CushionStuckMaxSpeed": 0.1
+      },
+      "BallClass": {
+        "ObjectName": "BlueprintGeneratedClass'BP_BilliardsBallActor_C'",
+        "ObjectPath": "/Game/Blueprints/GameFeatures/Gang/MiniGame/Billiards/BP_BilliardsBallActor.0"
+      },
+      "PreviewBallClass": {
+        "ObjectName": "BlueprintGeneratedClass'BP_PreviewCueBall_C'",
+        "ObjectPath": "/Game/Blueprints/GameFeatures/Gang/MiniGame/Billiards/BP_PreviewCueBall.0"
+      },
+      "PreviewMaterial": {
+        "ObjectName": "MaterialInstanceConstant'M_GlowRed'",
+        "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/M_GlowRed.0"
+      },
+      "PreviewAreaMaterial": {
+        "ObjectName": "MaterialInstanceConstant'MI_Tarp01_2'",
+        "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MI_Tarp01_2.0"
+      },
+      "BallMaterials": [
+        {
+          "Key": "1",
+          "Value": {
+            "ObjectName": "MaterialInstanceConstant'MI_Glass_01a_Fix'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MI_Glass_01a_Fix.0"
+          }
+        },
+        {
+          "Key": "2",
+          "Value": {
+            "ObjectName": "MaterialInstanceConstant'MI_Glass_01a_Fix'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MI_Glass_01a_Fix.0"
+          }
+        },
+        {
+          "Key": "3",
+          "Value": {
+            "ObjectName": "MaterialInstanceConstant'MI_Glass_01a_Fix'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MI_Glass_01a_Fix.0"
+          }
+        },
+        {
+          "Key": "4",
+          "Value": {
+            "ObjectName": "MaterialInstanceConstant'MI_Glass_01a_Fix'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MI_Glass_01a_Fix.0"
+          }
+        },
+        {
+          "Key": "5",
+          "Value": {
+            "ObjectName": "MaterialInstanceConstant'MI_Glass_01a_Fix'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MI_Glass_01a_Fix.0"
+          }
+        },
+        {
+          "Key": "6",
+          "Value": {
+            "ObjectName": "MaterialInstanceConstant'MI_Glass_01a_Fix'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MI_Glass_01a_Fix.0"
+          }
+        },
+        {
+          "Key": "7",
+          "Value": {
+            "ObjectName": "MaterialInstanceConstant'MI_Glass_01a_Fix'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MI_Glass_01a_Fix.0"
+          }
+        },
+        {
+          "Key": "8",
+          "Value": {
+            "ObjectName": "Material'M_WallBoard_01'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/M_WallBoard_01.0"
+          }
+        },
+        {
+          "Key": "9",
+          "Value": {
+            "ObjectName": "MaterialInstanceConstant'MI_CordWrap_01a'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MI_CordWrap_01a.0"
+          }
+        },
+        {
+          "Key": "10",
+          "Value": {
+            "ObjectName": "MaterialInstanceConstant'MI_CordWrap_01a'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MI_CordWrap_01a.0"
+          }
+        },
+        {
+          "Key": "11",
+          "Value": {
+            "ObjectName": "MaterialInstanceConstant'MI_CordWrap_01a'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MI_CordWrap_01a.0"
+          }
+        },
+        {
+          "Key": "12",
+          "Value": {
+            "ObjectName": "MaterialInstanceConstant'MI_CordWrap_01a'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MI_CordWrap_01a.0"
+          }
+        },
+        {
+          "Key": "13",
+          "Value": {
+            "ObjectName": "MaterialInstanceConstant'MI_CordWrap_01a'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MI_CordWrap_01a.0"
+          }
+        },
+        {
+          "Key": "14",
+          "Value": {
+            "ObjectName": "MaterialInstanceConstant'MI_CordWrap_01a'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MI_CordWrap_01a.0"
+          }
+        },
+        {
+          "Key": "15",
+          "Value": {
+            "ObjectName": "MaterialInstanceConstant'MI_CordWrap_01a'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MI_CordWrap_01a.0"
+          }
+        },
+        {
+          "Key": "0",
+          "Value": {
+            "ObjectName": "Material'MM_MasterMaterial_01'",
+            "ObjectPath": "/Game/Environment/Building/siteliexpress/Material/MM_MasterMaterial_01.0"
+          }
+        }
+      ],
+      "CueClass": {
+        "ObjectName": "BlueprintGeneratedClass'BP_BilliardsCueActor_C'",
+        "ObjectPath": "/Game/Blueprints/GameFeatures/Gang/MiniGame/Billiards/BP_BilliardsCueActor.0"
+      },
+      "BallIconTextures": [
+        {
+          "Key": "1",
+          "Value": {
+            "AssetPathName": "/Game/UI/UI/RaceCar/Number/UI_YH_Racing_Num_01.UI_YH_Racing_Num_01",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "2",
+          "Value": {
+            "AssetPathName": "/Game/UI/UI/RaceCar/Number/UI_YH_Racing_Num_02.UI_YH_Racing_Num_02",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "3",
+          "Value": {
+            "AssetPathName": "/Game/UI/UI/RaceCar/Number/UI_YH_Racing_Num_03.UI_YH_Racing_Num_03",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "4",
+          "Value": {
+            "AssetPathName": "/Game/UI/UI/RaceCar/Number/UI_YH_Racing_Num_04.UI_YH_Racing_Num_04",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "5",
+          "Value": {
+            "AssetPathName": "/Game/UI/UI/RaceCar/Number/UI_YH_Racing_Num_05.UI_YH_Racing_Num_05",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "6",
+          "Value": {
+            "AssetPathName": "/Game/UI/UI/RaceCar/Number/UI_YH_Racing_Num_06.UI_YH_Racing_Num_06",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "7",
+          "Value": {
+            "AssetPathName": "/Game/UI/UI/RaceCar/Number/UI_YH_Racing_Num_07.UI_YH_Racing_Num_07",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "8",
+          "Value": {
+            "AssetPathName": "/Game/UI/UI/main/chongneng/BlackBird/YH_UI_BlackBird_Progress_Vx1.YH_UI_BlackBird_Progress_Vx1",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "9",
+          "Value": {
+            "AssetPathName": "/Game/UI/Blueprints/Skill/Skill_XZC/BlackBird/image/number/1.1",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "10",
+          "Value": {
+            "AssetPathName": "/Game/UI/Blueprints/Skill/Skill_XZC/BlackBird/image/number/2.2",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "11",
+          "Value": {
+            "AssetPathName": "/Game/UI/Blueprints/Skill/Skill_XZC/BlackBird/image/number/3.3",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "12",
+          "Value": {
+            "AssetPathName": "/Game/UI/Blueprints/Skill/Skill_XZC/BlackBird/image/number/4.4",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "13",
+          "Value": {
+            "AssetPathName": "/Game/UI/Blueprints/Skill/Skill_XZC/BlackBird/image/number/5.5",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "14",
+          "Value": {
+            "AssetPathName": "/Game/UI/Blueprints/Skill/Skill_XZC/BlackBird/image/number/6.6",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "15",
+          "Value": {
+            "AssetPathName": "/Game/UI/Blueprints/Skill/Skill_XZC/BlackBird/image/number/7.7",
+            "SubPathString": ""
+          }
+        }
+      ],
+      "PhaseLastTimeMap": [
+        {
+          "Key": "EBilliardsPhaseType::Wait",
+          "Value": 60
+        },
+        {
+          "Key": "EBilliardsPhaseType::Prepare",
+          "Value": 6
+        },
+        {
+          "Key": "EBilliardsPhaseType::Gaming",
+          "Value": 0
+        },
+        {
+          "Key": "EBilliardsPhaseType::End",
+          "Value": 30
+        }
+      ],
+      "GameDuelLastTimeMap": [
+        {
+          "Key": "EBilliardsGamingType::Aim",
+          "Value": 20
+        },
+        {
+          "Key": "EBilliardsGamingType::Strike",
+          "Value": 30
+        },
+        {
+          "Key": "EBilliardsGamingType::Switch",
+          "Value": 1
+        }
+      ],
+      "IMC_InputMapping": {
+        "ObjectName": "InputMappingContext'IMC_Billiards'",
+        "ObjectPath": "/Game/Input/IMC_Billiards.0"
+      },
+      "InviteSeatTransforms": [
+        {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -100.0,
+            "Y": 200.0,
+            "Z": 50.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        {
+          "Rotation": {
+            "X": 0.0,
+            "Y": 0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 100.0,
+            "Y": 200.0,
+            "Z": 50.0
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      ],
+      "Sounds": [
+        {
+          "Key": "EBilliardsSoundType::Strike",
+          "Value": {
+            "ObjectName": "AkAudioEvent'Play_Sfx_MiniGame_AirGun_Shot'",
+            "ObjectPath": "/Game/WwiseAudio/Events/MiniGame/MiniGame/MiniGame_AirGun/Play_Sfx_MiniGame_AirGun_Shot.0"
+          }
+        },
+        {
+          "Key": "EBilliardsSoundType::BallHit",
+          "Value": {
+            "ObjectName": "AkAudioEvent'Play_Sfx_MiniGame_AirGun_Fly'",
+            "ObjectPath": "/Game/WwiseAudio/Events/MiniGame/MiniGame/MiniGame_AirGun/Play_Sfx_MiniGame_AirGun_Fly.0"
+          }
+        },
+        {
+          "Key": "EBilliardsSoundType::Cushion",
+          "Value": {
+            "ObjectName": "AkAudioEvent'Play_Sfx_MiniGame_AirGun_Up'",
+            "ObjectPath": "/Game/WwiseAudio/Events/MiniGame/MiniGame/MiniGame_AirGun/Play_Sfx_MiniGame_AirGun_Up.0"
+          }
+        },
+        {
+          "Key": "EBilliardsSoundType::Pocket",
+          "Value": {
+            "ObjectName": "AkAudioEvent'Play_Sfx_MiniGame_AirGun_Down'",
+            "ObjectPath": "/Game/WwiseAudio/Events/MiniGame/MiniGame/MiniGame_AirGun/Play_Sfx_MiniGame_AirGun_Down.0"
+          }
+        }
+      ],
+      "BallHitSoundMinImpulse": 1.0,
+      "CushionSoundMinImpulse": 1.0,
+      "RobotInfoDataTable": {
+        "ObjectName": "DataTable'DT_BilliardsRobotInfo'",
+        "ObjectPath": "/Game/DataTable/Billiards/DT_BilliardsRobotInfo.0"
+      },
+      "RobotTypeInfoDataTable": {
+        "ObjectName": "DataTable'DT_BilliardsRobotTypeInfo'",
+        "ObjectPath": "/Game/DataTable/Billiards/DT_BilliardsRobotTypeInfo.0"
+      }
+    }
+  }
+]

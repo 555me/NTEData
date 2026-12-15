@@ -1,0 +1,150 @@
+[
+  {
+    "Type": "BigEaterDataAsset",
+    "Name": "DA_BigEater",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BigEaterDataAsset'",
+    "Package": "/Game/DataAssets/DA_BigEater",
+    "Properties": {
+      "PlayerSeatAnimSet": {
+        "IdleLoopMontageId": "Date_Eat",
+        "EatMontageIds": [
+          "Date_execateen_eatloop"
+        ],
+        "ChokeMontageId": "HalfHitMontage",
+        "VomitMontageId": "Date_sitbench",
+        "ColaMontageId": "furniturebike"
+      },
+      "PlayerRelativeTransform": {
+        "Rotation": {
+          "X": -0.0,
+          "Y": 0.0,
+          "Z": -0.70710677,
+          "W": 0.70710677,
+          "IsNormalized": true,
+          "Size": 0.99999994,
+          "SizeSquared": 0.99999994
+        },
+        "Translation": {
+          "X": 0.0,
+          "Y": 0.0,
+          "Z": 90.0
+        }
+      },
+      "PlateActorClass": {
+        "ObjectName": "BlueprintGeneratedClass'BP_BigEater_Plate_C'",
+        "ObjectPath": "/Game/Blueprints/Actors/BigEater/BP_BigEater_Plate.0"
+      },
+      "FoodActorClass": {
+        "ObjectName": "BlueprintGeneratedClass'BP_BigEater_FoodBase_C'",
+        "ObjectPath": "/Game/Blueprints/Actors/BigEater/BP_BigEater_FoodBase.0"
+      },
+      "DishPlateRelativeTransforms": [
+        {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 20.0,
+            "Y": -100.0,
+            "Z": 78.897194
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": 4.0,
+            "Y": -100.0,
+            "Z": 78.897194
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        },
+        {
+          "Rotation": {
+            "X": 0.0,
+            "Y": -0.0,
+            "Z": 0.0,
+            "W": 1.0,
+            "IsNormalized": true,
+            "Size": 1.0,
+            "SizeSquared": 1.0
+          },
+          "Translation": {
+            "X": -15.0,
+            "Y": -100.0,
+            "Z": 78.897194
+          },
+          "Scale3D": {
+            "X": 1.0,
+            "Y": 1.0,
+            "Z": 1.0
+          }
+        }
+      ],
+      "ColaRelativeTransform": {
+        "Translation": {
+          "X": -40.0,
+          "Y": -100.0,
+          "Z": 78.897194
+        }
+      },
+      "MaxStomach": 100.0,
+      "ChokeGainArray": [
+        {
+          "EatInterval": 0.45,
+          "ChokeGainValue": 20.0
+        },
+        {
+          "EatInterval": 0.9,
+          "ChokeGainValue": 12.0
+        },
+        {
+          "EatInterval": 999.0,
+          "ChokeGainValue": 5.0
+        }
+      ],
+      "BonusDuration": 5.0,
+      "SnapshotInterval": 0.02,
+      "FoodDataTable": {
+        "ObjectName": "DataTable'DT_BigEaterFood'",
+        "ObjectPath": "/Game/DataTable/BigEater/DT_BigEaterFood.0"
+      },
+      "NpcDataTable": {
+        "ObjectName": "DataTable'DT_BigEaterNpcConfig'",
+        "ObjectPath": "/Game/DataTable/BigEater/DT_BigEaterNpcConfig.0"
+      },
+      "MatchConfigDataTable": {
+        "ObjectName": "DataTable'DT_BigEaterMatchConfig'",
+        "ObjectPath": "/Game/DataTable/BigEater/DT_BigEaterMatchConfig.0"
+      },
+      "FoodGroupDataTable": {
+        "ObjectName": "DataTable'DT_BigEaterFoodGroup'",
+        "ObjectPath": "/Game/DataTable/BigEater/DT_BigEaterFoodGroup.0"
+      },
+      "LoadPolicy": "EHTDataAssetSetLoadPolicy::Cache"
+    }
+  }
+]

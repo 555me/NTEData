@@ -277,6 +277,69 @@
         "ObjectName": "DataTable'DT_FVolleyPVELevel'",
         "ObjectPath": "/Game/DataTable/Volleyball/DT_FVolleyPVELevel.0"
       },
+      "VolleySuperpowerPVELevel": {
+        "ObjectName": "DataTable'DT_VolleySuperpowerPVELevel'",
+        "ObjectPath": "/Game/DataTable/Volleyball/DT_VolleySuperpowerPVELevel.0"
+      },
+      "SuperpowerPictureItems": {
+        "ObjectName": "DataTable'DT_VolleySuperpowerPicture'",
+        "ObjectPath": "/Game/DataTable/Volleyball/DT_VolleySuperpowerPicture.0"
+      },
+      "CommonMoveTable": {
+        "ObjectName": "DataTable'DT_VolleyCommonMove'",
+        "ObjectPath": "/Game/DataTable/Volleyball/DT_VolleyCommonMove.0"
+      },
+      "OperationPractiseTable": {
+        "ObjectName": "DataTable'DT_VolleyOperationPractise'",
+        "ObjectPath": "/Game/DataTable/Volleyball/DT_VolleyOperationPractise.0"
+      },
+      "SpecialMovePractiseTable": {
+        "ObjectName": "DataTable'DT_VolleySpecialMovePractise'",
+        "ObjectPath": "/Game/DataTable/Volleyball/DT_VolleySpecialMovePractise.0"
+      },
+      "SuperpowerTrainingConfig": {
+        "PlayerCharacterID": "1051",
+        "PartnerAIID": "1019",
+        "OpponentAIID1": "PVE_Level1_3",
+        "OpponentAIID2": "PVE_Level1_4"
+      },
+      "SuperpowerTrainingPolicies": [
+        {
+          "Key": "EVolleySuperpowerTrainingMode::ServePractice",
+          "Value": {
+            "AssetPathName": "/Script/HTGame.HTVolleyballServePracticePolicy",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "EVolleySuperpowerTrainingMode::MoveReceive",
+          "Value": {
+            "AssetPathName": "/Script/HTGame.HTVolleyballMoveReceivePolicy",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "EVolleySuperpowerTrainingMode::SetCooperation",
+          "Value": {
+            "AssetPathName": "/Script/HTGame.HTVolleyballSetCooperationPolicy",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "EVolleySuperpowerTrainingMode::SpikeAttack",
+          "Value": {
+            "AssetPathName": "/Script/HTGame.HTVolleyballSpikeAttackPolicy",
+            "SubPathString": ""
+          }
+        },
+        {
+          "Key": "EVolleySuperpowerTrainingMode::BlockPractice",
+          "Value": {
+            "AssetPathName": "/Script/HTGame.HTVolleyballBlockPracticePolicy",
+            "SubPathString": ""
+          }
+        }
+      ],
       "PVEAwardQuestDataTable": {
         "ObjectName": "DataTable'DT_VolleyballPVEAwardQuest'",
         "ObjectPath": "/Game/DataTable/Volleyball/DT_VolleyballPVEAwardQuest.0"
@@ -353,7 +416,7 @@
         "ObjectName": "DataTable'DT_VolleyPVPTierData'",
         "ObjectPath": "/Game/DataTable/Volleyball/DT_VolleyPVPTierData.0"
       },
-      "PVPRecordRecentSessionCount": 200,
+      "PVPRecordRecentSessionCount": 20,
       "PVPAdvancedRuleThresholdTierID": "VolleyRank_3_4",
       "PVPWinChaExp": 100,
       "PVPLoseChaExp": 50,

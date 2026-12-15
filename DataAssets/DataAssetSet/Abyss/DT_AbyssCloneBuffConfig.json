@@ -373,8 +373,8 @@
         "BuffDesc": {
           "TableId": "/Game/DataAssets/DataAssetSet/Abyss/ST_AbyssBattle.ST_AbyssBattle",
           "Key": "abyss_13_buff_01_des",
-          "SourceString": "全队无视敌人<lv>25%</>全属性异能抗性；触发异能环合时，参与触发的角色获得<lv>20%</>伤害增强，持续12秒，重复触发刷新持续时间。",
-          "LocalizedString": "全队无视敌人<lv>25%</>全属性异能抗性；触发异能环合时，参与触发的角色获得<lv>20%</>伤害增强，持续12秒，重复触发刷新持续时间。"
+          "SourceString": "全队无视敌人<lv>25%</>全属性抗性及心灵伤害抗性；触发异能环合时，参与触发的角色获得<lv>20%</>伤害增强，持续12秒，重复触发刷新持续时间。",
+          "LocalizedString": "全队无视敌人<lv>25%</>全属性抗性及心灵伤害抗性；触发异能环合时，参与触发的角色获得<lv>20%</>伤害增强，持续12秒，重复触发刷新持续时间。"
         },
         "BuffIcon": {
           "AssetPathName": "/Game/UI/UI/Abyss/BUFF/Ayss_buff_14.Ayss_buff_14",
@@ -400,8 +400,8 @@
         "BuffDesc": {
           "TableId": "/Game/DataAssets/DataAssetSet/Abyss/ST_AbyssBattle.ST_AbyssBattle",
           "Key": "abyss_14_buff_01_des",
-          "SourceString": "全队获得<lv>20%</>无视防御；释放「极轨终结」时，当前角色无视敌人<lv>20%</>全属性异能抗性，持续<lv>20</>秒，重复触发刷新持续时间。",
-          "LocalizedString": "全队获得<lv>20%</>无视防御；释放「极轨终结」时，当前角色无视敌人<lv>20%</>全属性异能抗性，持续<lv>20</>秒，重复触发刷新持续时间。"
+          "SourceString": "全队获得<lv>20%</>无视防御；释放「极轨终结」时，当前角色无视敌人<lv>20%</>全属性抗性及心灵伤害抗性，持续<lv>20</>秒，重复触发刷新持续时间。",
+          "LocalizedString": "全队获得<lv>20%</>无视防御；释放「极轨终结」时，当前角色无视敌人<lv>20%</>全属性抗性及心灵伤害抗性，持续<lv>20</>秒，重复触发刷新持续时间。"
         },
         "BuffIcon": {
           "AssetPathName": "/Game/UI/UI/Abyss/BUFF/Ayss_buff_16.Ayss_buff_16",
@@ -458,13 +458,40 @@
           "LocalizedString": "己方编队角色造成的魂属性异能伤害和暗属性异能伤害提高<lv>30%</>；己方编队角色造成的心灵伤害提高<lv>15%</>。"
         },
         "BuffIcon": {
-          "AssetPathName": "/Game/UI/UI/Abyss/BUFF/Ayss_buff_17.Ayss_buff_17",
+          "AssetPathName": "/Game/UI/UI/Abyss/BUFF/Ayss_buff_16.Ayss_buff_16",
           "SubPathString": ""
         },
         "CloneBuffArray": [
           {
             "BuffGE": {
               "AssetPathName": "/Game/Blueprints/Abilities/Buff/Abyss/Phases/P16/Buff_Abyss_Phase_016.Buff_Abyss_Phase_016_C",
+              "SubPathString": ""
+            },
+            "bAddToCharacter": true
+          }
+        ]
+      },
+      "abyss_17_buff_01": {
+        "BuffName": {
+          "TableId": "/Game/DataAssets/DataAssetSet/Abyss/ST_AbyssBattle.ST_AbyssBattle",
+          "Key": "abyss_17_buff_01_name",
+          "SourceString": "万籁终焉",
+          "LocalizedString": "万籁终焉"
+        },
+        "BuffDesc": {
+          "TableId": "/Game/DataAssets/DataAssetSet/Abyss/ST_AbyssBattle.ST_AbyssBattle",
+          "Key": "abyss_17_buff_01_des",
+          "SourceString": "全队无视敌人<lv>25%</>全属性抗性及心灵伤害抗性；己方编队角色造成的极轨终结伤害提高<lv>30%</>。",
+          "LocalizedString": "全队无视敌人<lv>25%</>全属性抗性及心灵伤害抗性；己方编队角色造成的极轨终结伤害提高<lv>30%</>。"
+        },
+        "BuffIcon": {
+          "AssetPathName": "/Game/UI/UI/Abyss/BUFF/Ayss_buff_17.Ayss_buff_17",
+          "SubPathString": ""
+        },
+        "CloneBuffArray": [
+          {
+            "BuffGE": {
+              "AssetPathName": "/Game/Blueprints/Abilities/Buff/Abyss/Phases/P17/Buff_Abyss_Phase_017.Buff_Abyss_Phase_017_C",
               "SubPathString": ""
             },
             "bAddToCharacter": true

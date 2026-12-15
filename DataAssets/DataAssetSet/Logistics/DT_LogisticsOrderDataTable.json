@@ -915,6 +915,171 @@
           }
         ]
       },
+      "LogisticsOrder_test_rescue": {
+        "bEnabled": true,
+        "OrderName": {
+          "CultureInvariantString": null
+        },
+        "ConsigneeText": {
+          "CultureInvariantString": null
+        },
+        "OrderDesc": {
+          "CultureInvariantString": null
+        },
+        "Channel": "EHTLogisticsChannel::Company",
+        "ClientOrgId": "None",
+        "GoodsType": "RoadsideAssistanceService",
+        "PersonalStages": [
+          {
+            "StageType": "EHTLogisticsStageType::Preparation",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::None",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::ExternalGameplay",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "LogisticsQuest_rescue_test_001",
+            "CompletionQuestIdOverride": "LogisticsQuest_rescue_test_001",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::Start",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::MayLeaveBoundVehicle",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::StandardDelivery",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::MustStayInVehicle",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::Handover",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::None",
+            "bInitializeCargoDurability": false
+          }
+        ],
+        "RequiredVehicleRuleId": "None",
+        "bRequiresPersonalCompletionForDispatch": false,
+        "bHasFirstCompletionReward": false,
+        "FirstCompletionRewardDropId": "drop_Logistics_SpecialOrderFirst",
+        "CompletionReputationScoreChanges": [],
+        "StarsByJourney": [
+          {
+            "Key": "EHTLogisticsJourneyType::Short",
+            "Value": 3
+          },
+          {
+            "Key": "EHTLogisticsJourneyType::Long",
+            "Value": 5
+          },
+          {
+            "Key": "EHTLogisticsJourneyType::ExtraLong",
+            "Value": 5
+          }
+        ],
+        "RequiredCompanyLevel": 0,
+        "bAllowDispatch": true,
+        "bIsSpecialFurnitureOrder": false,
+        "GradeRules": [
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 12,
+            "StandardRewardDropCount": 45,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 10,
+            "StandardRewardDropCount": 36,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 8,
+            "StandardRewardDropCount": 27,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 5,
+            "StandardRewardDropCount": 18,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 24,
+            "StandardRewardDropCount": 180,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 20,
+            "StandardRewardDropCount": 144,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 16,
+            "StandardRewardDropCount": 108,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 10,
+            "StandardRewardDropCount": 72,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 48,
+            "StandardRewardDropCount": 450,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 40,
+            "StandardRewardDropCount": 360,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 32,
+            "StandardRewardDropCount": 270,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 20,
+            "StandardRewardDropCount": 180,
+            "SpecialFurnitureDropId": "None"
+          }
+        ]
+      },
       "LogisticsOrder_good": {
         "bEnabled": true,
         "OrderName": {
@@ -7612,7 +7777,7 @@
         ],
         "RequiredVehicleRuleId": "None",
         "bRequiresPersonalCompletionForDispatch": true,
-        "bHasFirstCompletionReward": false,
+        "bHasFirstCompletionReward": true,
         "FirstCompletionRewardDropId": "drop_Logistics_SpecialOrderFirst",
         "CompletionReputationScoreChanges": [
           {
@@ -7794,8 +7959,8 @@
           }
         ],
         "RequiredVehicleRuleId": "None",
-        "bRequiresPersonalCompletionForDispatch": false,
-        "bHasFirstCompletionReward": false,
+        "bRequiresPersonalCompletionForDispatch": true,
+        "bHasFirstCompletionReward": true,
         "FirstCompletionRewardDropId": "drop_Logistics_SpecialOrderFirst",
         "CompletionReputationScoreChanges": [
           {
@@ -7977,8 +8142,8 @@
           }
         ],
         "RequiredVehicleRuleId": "None",
-        "bRequiresPersonalCompletionForDispatch": false,
-        "bHasFirstCompletionReward": false,
+        "bRequiresPersonalCompletionForDispatch": true,
+        "bHasFirstCompletionReward": true,
         "FirstCompletionRewardDropId": "drop_Logistics_SpecialOrderFirst",
         "CompletionReputationScoreChanges": [
           {
@@ -8090,6 +8255,876 @@
             "Grade": "EHTLogisticsSettleGrade::C",
             "StaminaSettlementValue": 20,
             "StandardRewardDropCount": 720,
+            "SpecialFurnitureDropId": "None"
+          }
+        ]
+      },
+      "LogisticsOrder_rescue_001": {
+        "bEnabled": true,
+        "OrderName": {
+          "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
+          "Key": "Rescue001_name",
+          "SourceString": "道路救援服务",
+          "LocalizedString": "道路救援服务"
+        },
+        "ConsigneeText": {
+          "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
+          "Key": "Rescue001_text",
+          "SourceString": "库霸快递配送员",
+          "LocalizedString": "库霸快递配送员"
+        },
+        "OrderDesc": {
+          "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
+          "Key": "Rescue001_desc",
+          "SourceString": "托运事故车辆，清除交通阻塞。\r\n「不管是谁都好，为海特洛路政献出一份力，成为公路英雄吧！」",
+          "LocalizedString": "托运事故车辆，清除交通阻塞。\r\n「不管是谁都好，为海特洛路政献出一份力，成为公路英雄吧！」"
+        },
+        "Channel": "EHTLogisticsChannel::Company",
+        "ClientOrgId": "None",
+        "GoodsType": "RoadsideAssistanceService",
+        "PersonalStages": [
+          {
+            "StageType": "EHTLogisticsStageType::Preparation",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::None",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::ExternalGameplay",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "LogisticsQuest_rescue_001",
+            "CompletionQuestIdOverride": "LogisticsQuest_rescue_001",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::Start",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::MayLeaveBoundVehicle",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::StandardDelivery",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::MustStayInVehicle",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::Handover",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::None",
+            "bInitializeCargoDurability": false
+          }
+        ],
+        "RequiredVehicleRuleId": "None",
+        "bRequiresPersonalCompletionForDispatch": true,
+        "bHasFirstCompletionReward": true,
+        "FirstCompletionRewardDropId": "drop_Logistics_SpecialOrderFirst",
+        "CompletionReputationScoreChanges": [],
+        "StarsByJourney": [
+          {
+            "Key": "EHTLogisticsJourneyType::Short",
+            "Value": 3
+          },
+          {
+            "Key": "EHTLogisticsJourneyType::Long",
+            "Value": 5
+          },
+          {
+            "Key": "EHTLogisticsJourneyType::ExtraLong",
+            "Value": 5
+          }
+        ],
+        "RequiredCompanyLevel": 0,
+        "bAllowDispatch": true,
+        "bIsSpecialFurnitureOrder": false,
+        "GradeRules": [
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 10,
+            "StandardRewardDropCount": 135,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 8,
+            "StandardRewardDropCount": 108,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 6,
+            "StandardRewardDropCount": 81,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 4,
+            "StandardRewardDropCount": 54,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 20,
+            "StandardRewardDropCount": 540,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 16,
+            "StandardRewardDropCount": 432,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 12,
+            "StandardRewardDropCount": 324,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 8,
+            "StandardRewardDropCount": 216,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 40,
+            "StandardRewardDropCount": 1350,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 32,
+            "StandardRewardDropCount": 1080,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 24,
+            "StandardRewardDropCount": 810,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 16,
+            "StandardRewardDropCount": 540,
+            "SpecialFurnitureDropId": "None"
+          }
+        ]
+      },
+      "LogisticsOrder_rescue_002": {
+        "bEnabled": true,
+        "OrderName": {
+          "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
+          "Key": "Rescue001_name",
+          "SourceString": "道路救援服务",
+          "LocalizedString": "道路救援服务"
+        },
+        "ConsigneeText": {
+          "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
+          "Key": "Rescue001_text",
+          "SourceString": "库霸快递配送员",
+          "LocalizedString": "库霸快递配送员"
+        },
+        "OrderDesc": {
+          "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
+          "Key": "Rescue001_desc",
+          "SourceString": "托运事故车辆，清除交通阻塞。\r\n「不管是谁都好，为海特洛路政献出一份力，成为公路英雄吧！」",
+          "LocalizedString": "托运事故车辆，清除交通阻塞。\r\n「不管是谁都好，为海特洛路政献出一份力，成为公路英雄吧！」"
+        },
+        "Channel": "EHTLogisticsChannel::Company",
+        "ClientOrgId": "None",
+        "GoodsType": "RoadsideAssistanceService",
+        "PersonalStages": [
+          {
+            "StageType": "EHTLogisticsStageType::Preparation",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::None",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::ExternalGameplay",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "LogisticsQuest_rescue_002",
+            "CompletionQuestIdOverride": "LogisticsQuest_rescue_002",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::Start",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::MayLeaveBoundVehicle",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::StandardDelivery",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::MustStayInVehicle",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::Handover",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::None",
+            "bInitializeCargoDurability": false
+          }
+        ],
+        "RequiredVehicleRuleId": "None",
+        "bRequiresPersonalCompletionForDispatch": true,
+        "bHasFirstCompletionReward": true,
+        "FirstCompletionRewardDropId": "drop_Logistics_SpecialOrderFirst",
+        "CompletionReputationScoreChanges": [],
+        "StarsByJourney": [
+          {
+            "Key": "EHTLogisticsJourneyType::Short",
+            "Value": 3
+          },
+          {
+            "Key": "EHTLogisticsJourneyType::Long",
+            "Value": 5
+          },
+          {
+            "Key": "EHTLogisticsJourneyType::ExtraLong",
+            "Value": 5
+          }
+        ],
+        "RequiredCompanyLevel": 0,
+        "bAllowDispatch": true,
+        "bIsSpecialFurnitureOrder": false,
+        "GradeRules": [
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 10,
+            "StandardRewardDropCount": 135,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 8,
+            "StandardRewardDropCount": 108,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 6,
+            "StandardRewardDropCount": 81,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 4,
+            "StandardRewardDropCount": 54,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 20,
+            "StandardRewardDropCount": 540,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 16,
+            "StandardRewardDropCount": 432,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 12,
+            "StandardRewardDropCount": 324,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 8,
+            "StandardRewardDropCount": 216,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 40,
+            "StandardRewardDropCount": 1350,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 32,
+            "StandardRewardDropCount": 1080,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 24,
+            "StandardRewardDropCount": 810,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 16,
+            "StandardRewardDropCount": 540,
+            "SpecialFurnitureDropId": "None"
+          }
+        ]
+      },
+      "LogisticsOrder_rescue_003": {
+        "bEnabled": true,
+        "OrderName": {
+          "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
+          "Key": "Rescue001_name",
+          "SourceString": "道路救援服务",
+          "LocalizedString": "道路救援服务"
+        },
+        "ConsigneeText": {
+          "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
+          "Key": "Rescue001_text",
+          "SourceString": "库霸快递配送员",
+          "LocalizedString": "库霸快递配送员"
+        },
+        "OrderDesc": {
+          "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
+          "Key": "Rescue001_desc",
+          "SourceString": "托运事故车辆，清除交通阻塞。\r\n「不管是谁都好，为海特洛路政献出一份力，成为公路英雄吧！」",
+          "LocalizedString": "托运事故车辆，清除交通阻塞。\r\n「不管是谁都好，为海特洛路政献出一份力，成为公路英雄吧！」"
+        },
+        "Channel": "EHTLogisticsChannel::Company",
+        "ClientOrgId": "None",
+        "GoodsType": "RoadsideAssistanceService",
+        "PersonalStages": [
+          {
+            "StageType": "EHTLogisticsStageType::Preparation",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::None",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::ExternalGameplay",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "LogisticsQuest_rescue_003",
+            "CompletionQuestIdOverride": "LogisticsQuest_rescue_003",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::Start",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::MayLeaveBoundVehicle",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::StandardDelivery",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::MustStayInVehicle",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::Handover",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::None",
+            "bInitializeCargoDurability": false
+          }
+        ],
+        "RequiredVehicleRuleId": "None",
+        "bRequiresPersonalCompletionForDispatch": true,
+        "bHasFirstCompletionReward": true,
+        "FirstCompletionRewardDropId": "drop_Logistics_SpecialOrderFirst",
+        "CompletionReputationScoreChanges": [],
+        "StarsByJourney": [
+          {
+            "Key": "EHTLogisticsJourneyType::Short",
+            "Value": 3
+          },
+          {
+            "Key": "EHTLogisticsJourneyType::Long",
+            "Value": 5
+          },
+          {
+            "Key": "EHTLogisticsJourneyType::ExtraLong",
+            "Value": 5
+          }
+        ],
+        "RequiredCompanyLevel": 0,
+        "bAllowDispatch": true,
+        "bIsSpecialFurnitureOrder": false,
+        "GradeRules": [
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 10,
+            "StandardRewardDropCount": 135,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 8,
+            "StandardRewardDropCount": 108,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 6,
+            "StandardRewardDropCount": 81,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 4,
+            "StandardRewardDropCount": 54,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 20,
+            "StandardRewardDropCount": 540,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 16,
+            "StandardRewardDropCount": 432,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 12,
+            "StandardRewardDropCount": 324,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 8,
+            "StandardRewardDropCount": 216,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 40,
+            "StandardRewardDropCount": 1350,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 32,
+            "StandardRewardDropCount": 1080,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 24,
+            "StandardRewardDropCount": 810,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 16,
+            "StandardRewardDropCount": 540,
+            "SpecialFurnitureDropId": "None"
+          }
+        ]
+      },
+      "LogisticsOrder_rescue_004": {
+        "bEnabled": true,
+        "OrderName": {
+          "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
+          "Key": "Rescue001_name",
+          "SourceString": "道路救援服务",
+          "LocalizedString": "道路救援服务"
+        },
+        "ConsigneeText": {
+          "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
+          "Key": "Rescue001_text",
+          "SourceString": "库霸快递配送员",
+          "LocalizedString": "库霸快递配送员"
+        },
+        "OrderDesc": {
+          "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
+          "Key": "Rescue001_desc",
+          "SourceString": "托运事故车辆，清除交通阻塞。\r\n「不管是谁都好，为海特洛路政献出一份力，成为公路英雄吧！」",
+          "LocalizedString": "托运事故车辆，清除交通阻塞。\r\n「不管是谁都好，为海特洛路政献出一份力，成为公路英雄吧！」"
+        },
+        "Channel": "EHTLogisticsChannel::Company",
+        "ClientOrgId": "None",
+        "GoodsType": "RoadsideAssistanceService",
+        "PersonalStages": [
+          {
+            "StageType": "EHTLogisticsStageType::Preparation",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::None",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::ExternalGameplay",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "LogisticsQuest_rescue_004",
+            "CompletionQuestIdOverride": "LogisticsQuest_rescue_004",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::Start",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::MayLeaveBoundVehicle",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::StandardDelivery",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::MustStayInVehicle",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::Handover",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::None",
+            "bInitializeCargoDurability": false
+          }
+        ],
+        "RequiredVehicleRuleId": "None",
+        "bRequiresPersonalCompletionForDispatch": true,
+        "bHasFirstCompletionReward": true,
+        "FirstCompletionRewardDropId": "drop_Logistics_SpecialOrderFirst",
+        "CompletionReputationScoreChanges": [],
+        "StarsByJourney": [
+          {
+            "Key": "EHTLogisticsJourneyType::Short",
+            "Value": 3
+          },
+          {
+            "Key": "EHTLogisticsJourneyType::Long",
+            "Value": 5
+          },
+          {
+            "Key": "EHTLogisticsJourneyType::ExtraLong",
+            "Value": 5
+          }
+        ],
+        "RequiredCompanyLevel": 0,
+        "bAllowDispatch": true,
+        "bIsSpecialFurnitureOrder": false,
+        "GradeRules": [
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 10,
+            "StandardRewardDropCount": 135,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 8,
+            "StandardRewardDropCount": 108,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 6,
+            "StandardRewardDropCount": 81,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 4,
+            "StandardRewardDropCount": 54,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 20,
+            "StandardRewardDropCount": 540,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 16,
+            "StandardRewardDropCount": 432,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 12,
+            "StandardRewardDropCount": 324,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 8,
+            "StandardRewardDropCount": 216,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 40,
+            "StandardRewardDropCount": 1350,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 32,
+            "StandardRewardDropCount": 1080,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 24,
+            "StandardRewardDropCount": 810,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 16,
+            "StandardRewardDropCount": 540,
+            "SpecialFurnitureDropId": "None"
+          }
+        ]
+      },
+      "LogisticsOrder_rescue_005": {
+        "bEnabled": true,
+        "OrderName": {
+          "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
+          "Key": "Rescue001_name",
+          "SourceString": "道路救援服务",
+          "LocalizedString": "道路救援服务"
+        },
+        "ConsigneeText": {
+          "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
+          "Key": "Rescue001_text",
+          "SourceString": "库霸快递配送员",
+          "LocalizedString": "库霸快递配送员"
+        },
+        "OrderDesc": {
+          "TableId": "/Game/Text/TakeOrders/ST_TakeOrders.ST_TakeOrders",
+          "Key": "Rescue001_desc",
+          "SourceString": "托运事故车辆，清除交通阻塞。\r\n「不管是谁都好，为海特洛路政献出一份力，成为公路英雄吧！」",
+          "LocalizedString": "托运事故车辆，清除交通阻塞。\r\n「不管是谁都好，为海特洛路政献出一份力，成为公路英雄吧！」"
+        },
+        "Channel": "EHTLogisticsChannel::Company",
+        "ClientOrgId": "None",
+        "GoodsType": "RoadsideAssistanceService",
+        "PersonalStages": [
+          {
+            "StageType": "EHTLogisticsStageType::Preparation",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::None",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::ExternalGameplay",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "LogisticsQuest_rescue_005",
+            "CompletionQuestIdOverride": "LogisticsQuest_rescue_005",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::Start",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::MayLeaveBoundVehicle",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::StandardDelivery",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::MustStayInVehicle",
+            "bInitializeCargoDurability": false
+          },
+          {
+            "StageType": "EHTLogisticsStageType::Handover",
+            "CompletionType": "EHTLogisticsStageCompletionType::QuestCompleted",
+            "BeginQuestIdOverride": "None",
+            "CompletionQuestIdOverride": "None",
+            "CompletionHandlerId": "None",
+            "TimerAction": "EHTLogisticsStageTimerAction::None",
+            "VehiclePolicy": "EHTLogisticsVehiclePolicy::None",
+            "bInitializeCargoDurability": false
+          }
+        ],
+        "RequiredVehicleRuleId": "None",
+        "bRequiresPersonalCompletionForDispatch": true,
+        "bHasFirstCompletionReward": true,
+        "FirstCompletionRewardDropId": "drop_Logistics_SpecialOrderFirst",
+        "CompletionReputationScoreChanges": [],
+        "StarsByJourney": [
+          {
+            "Key": "EHTLogisticsJourneyType::Short",
+            "Value": 3
+          },
+          {
+            "Key": "EHTLogisticsJourneyType::Long",
+            "Value": 5
+          },
+          {
+            "Key": "EHTLogisticsJourneyType::ExtraLong",
+            "Value": 5
+          }
+        ],
+        "RequiredCompanyLevel": 0,
+        "bAllowDispatch": true,
+        "bIsSpecialFurnitureOrder": false,
+        "GradeRules": [
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 10,
+            "StandardRewardDropCount": 135,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 8,
+            "StandardRewardDropCount": 108,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 6,
+            "StandardRewardDropCount": 81,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Short",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 4,
+            "StandardRewardDropCount": 54,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 20,
+            "StandardRewardDropCount": 540,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 16,
+            "StandardRewardDropCount": 432,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 12,
+            "StandardRewardDropCount": 324,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::Long",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 8,
+            "StandardRewardDropCount": 216,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::S",
+            "StaminaSettlementValue": 40,
+            "StandardRewardDropCount": 1350,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::A",
+            "StaminaSettlementValue": 32,
+            "StandardRewardDropCount": 1080,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::B",
+            "StaminaSettlementValue": 24,
+            "StandardRewardDropCount": 810,
+            "SpecialFurnitureDropId": "None"
+          },
+          {
+            "JourneyType": "EHTLogisticsJourneyType::ExtraLong",
+            "Grade": "EHTLogisticsSettleGrade::C",
+            "StaminaSettlementValue": 16,
+            "StandardRewardDropCount": 540,
             "SpecialFurnitureDropId": "None"
           }
         ]
