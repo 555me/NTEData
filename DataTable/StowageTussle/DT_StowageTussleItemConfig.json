@@ -157,8 +157,8 @@
           "Description": {
             "TableId": "/Game/DataTable/StowageTussle/ST_StowageTussle.ST_StowageTussle",
             "Key": "Item_D01_Desc2",
-            "SourceString": "造成攻击力{0}%伤害并施加{1}层中毒。若达到橙色品质，则额外使链接的食物急速+26，并为敌方触发【浊燃】，每场最多3次。",
-            "LocalizedString": "造成攻击力{0}%伤害并施加{1}层中毒。若达到橙色品质，则额外使链接的食物急速+26，并为敌方触发【浊燃】，每场最多3次。"
+            "SourceString": "造成攻击力{0}%伤害并施加{1}层中毒。若达到橙色品质，则释放后额外使链接的食物急速+26，并对敌方施加【浊燃】，每场最多3次。",
+            "LocalizedString": "造成攻击力{0}%伤害并施加{1}层中毒。若达到橙色品质，则释放后额外使链接的食物急速+26，并对敌方施加【浊燃】，每场最多3次。"
           },
           "DescParams": [
             {
@@ -314,7 +314,7 @@
               }
             ],
             "bActiveImmediately": false,
-            "CanActiveCount": -1
+            "CanActiveCount": 3
           },
           {
             "BuffID": [
@@ -1164,8 +1164,8 @@
           "Description": {
             "TableId": "/Game/DataTable/StowageTussle/ST_StowageTussle.ST_StowageTussle",
             "Key": "Item_D04_Desc2",
-            "SourceString": "造成14段攻击力{0}%的伤害。引爆：移除敌方至多{1}层中毒，并额外造成{2}点伤害。若达到橙色品质，则引爆后重新施加8层中毒。",
-            "LocalizedString": "造成14段攻击力{0}%的伤害。引爆：移除敌方至多{1}层中毒，并额外造成{2}点伤害。若达到橙色品质，则引爆后重新施加8层中毒。"
+            "SourceString": "造成15段攻击力{0}%的伤害。引爆：移除敌方至多{1}层中毒，并额外造成{2}点伤害。若达到橙色品质，则引爆后重新施加8层中毒。",
+            "LocalizedString": "造成15段攻击力{0}%的伤害。引爆：移除敌方至多{1}层中毒，并额外造成{2}点伤害。若达到橙色品质，则引爆后重新施加8层中毒。"
           },
           "DescParams": [
             {
@@ -3026,8 +3026,8 @@
           "Description": {
             "TableId": "/Game/DataTable/StowageTussle/ST_StowageTussle.ST_StowageTussle",
             "Key": "Item_K05_Desc2",
-            "SourceString": "造成4段攻击力{0}%的伤害。卸甲：移除自身至多{1}层荆棘，并额外造成{2}点伤害。每链接1件装备，移除上限增加2层，额外伤害增加20点。若达到橙色品质，则卸甲后获得6层减伤。",
-            "LocalizedString": "造成4段攻击力{0}%的伤害。卸甲：移除自身至多{1}层荆棘，并额外造成{2}点伤害。每链接1件装备，移除上限增加2层，额外伤害增加20点。若达到橙色品质，则卸甲后获得6层减伤。"
+            "SourceString": "造成4段攻击力{0}%的伤害。卸甲：移除自身至多{1}层荆棘，并额外造成{2}点伤害。每链接1件装备，伤害额外增加20点。若达到橙色品质，则卸甲后获得6层减伤。",
+            "LocalizedString": "造成4段攻击力{0}%的伤害。卸甲：移除自身至多{1}层荆棘，并额外造成{2}点伤害。每链接1件装备，伤害额外增加20点。若达到橙色品质，则卸甲后获得6层减伤。"
           },
           "DescParams": [
             {
@@ -3123,29 +3123,8 @@
                 "Value": 4
               }
             ],
-            "LinkItemType": "EStowageTussleItemType::Equipment",
-            "OneLinkAddValueMap": [
-              {
-                "Key": "ITEM_QUALITY_ORANGE",
-                "Value": 2.0
-              },
-              {
-                "Key": "ITEM_QUALITY_PURPLE",
-                "Value": 2.0
-              },
-              {
-                "Key": "ITEM_QUALITY_BLUE",
-                "Value": 2.0
-              },
-              {
-                "Key": "ITEM_QUALITY_GREEN",
-                "Value": 2.0
-              },
-              {
-                "Key": "ITEM_QUALITY_WHITE",
-                "Value": 2.0
-              }
-            ],
+            "LinkItemType": "EStowageTussleItemType::None",
+            "OneLinkAddValueMap": [],
             "bActiveImmediately": false,
             "CanActiveCount": -1
           },
@@ -11676,8 +11655,8 @@
           "Description": {
             "TableId": "/Game/DataTable/StowageTussle/ST_StowageTussle.ST_StowageTussle",
             "Key": "Item_M02_Desc2",
-            "SourceString": "造成6段攻击力{0}%的伤害，并施加{1}层易伤。若达到橙色品质，则为敌方触发【覆纹】。",
-            "LocalizedString": "造成6段攻击力{0}%的伤害，并施加{1}层易伤。若达到橙色品质，则为敌方触发【覆纹】。"
+            "SourceString": "造成7段攻击力{0}%的伤害，并施加{1}层易伤。若达到橙色品质，则为敌方触发【覆纹】。",
+            "LocalizedString": "造成7段攻击力{0}%的伤害，并施加{1}层易伤。若达到橙色品质，则为敌方触发【覆纹】。"
           },
           "DescParams": [
             {

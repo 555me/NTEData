@@ -40055,8 +40055,8 @@
         "ModuleName": {
           "TableId": "/Game/Text/ST_UI_C.ST_UI_C",
           "Key": "SF_0014_name_2",
-          "SourceString": null,
-          "LocalizedString": ""
+          "SourceString": "午夜幽灵",
+          "LocalizedString": "午夜幽灵"
         },
         "ModuleProps": null,
         "ModuleProperties": {
@@ -40095,8 +40095,8 @@
               "UnlockGuide": {
                 "TableId": "/Game/Text/ST_Ui.ST_Ui",
                 "Key": "Vehicle_069",
-                "SourceString": null,
-                "LocalizedString": ""
+                "SourceString": "异象家具：仿制幽灵车升到6级解锁。",
+                "LocalizedString": "异象家具：仿制幽灵车升到6级解锁。"
               },
               "ID": "SF_0014"
             }
@@ -40237,7 +40237,7 @@
         "CurrencyID": "Fons",
         "ModulePrice": 0,
         "ModifyCostId": "Fons",
-        "ModifyPrice": 0,
+        "ModifyPrice": 1200,
         "BasePropsScore": [],
         "UnLockNormalIcon": {
           "AssetPathName": "",
@@ -77087,8 +77087,8 @@
               "UnlockGuide": {
                 "TableId": "/Game/Text/ST_Ui.ST_Ui",
                 "Key": "MangHe_005_name",
-                "SourceString": null,
-                "LocalizedString": ""
+                "SourceString": "盲盒「所行皆坦途」",
+                "LocalizedString": "盲盒「所行皆坦途」"
               },
               "ID": "Vehicle045_Skin_3"
             }
@@ -81475,7 +81475,7 @@
           "LocalizedString": ""
         },
         "ModuleType": "EVehicleModuleType::EVMT_Engine",
-        "bWasDefault": true,
+        "bWasDefault": false,
         "CurrencyID": "Fons",
         "ModulePrice": 160000,
         "ModifyCostId": "Fons",
@@ -82136,7 +82136,7 @@
         "ModuleType": "EVehicleModuleType::EVMT_Decal",
         "bWasDefault": false,
         "CurrencyID": "Fons",
-        "ModulePrice": 67200,
+        "ModulePrice": 0,
         "ModifyCostId": "Fons",
         "ModifyPrice": 1900,
         "BasePropsScore": [],
@@ -82149,7 +82149,22 @@
           "SubPathString": ""
         },
         "CityShopExtensionData": null,
-        "FeatureActiveData": null,
+        "FeatureActiveData": {
+          "FeatureId": "None",
+          "Requires": [
+            {
+              "ActiveType": "EFeatureActiveType::EFAT_Item",
+              "MaxValue": 1,
+              "UnlockGuide": {
+                "TableId": "/Game/Text/ST_Output.ST_Output",
+                "Key": "CardDraw_name",
+                "SourceString": null,
+                "LocalizedString": ""
+              },
+              "ID": "Fashion_vehicle_1078_V027"
+            }
+          ]
+        },
         "JumpToUISourceId": "None",
         "RegionShowType": "ETitleDisplayRegion::All",
         "IsLockHide": false,
@@ -84358,6 +84373,55 @@
         "IsLockHide": false,
         "ExtraModuleIds": []
       },
+      "V027_Hook_02": {
+        "ModuleID": "V027_Hook_02",
+        "VehicleID": "Vehicle027",
+        "ModuleName": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "Vehicle_Common_Hook_01_name",
+          "SourceString": null,
+          "LocalizedString": ""
+        },
+        "ModuleProps": {
+          "HookActorClass": {
+            "AssetPathName": "/Game/Blueprints/Vehicle/CommonModules/Hook/BP_VehicleHook_01.BP_VehicleHook_01_C",
+            "SubPathString": ""
+          },
+          "HookSocketName": "HookSocket"
+        },
+        "ModuleProperties": {
+          "ModuleType": "EVehicleModuleType::EVMT_VehicleHook",
+          "Priority": 0,
+          "PropertyList": []
+        },
+        "Description": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "Vehicle_Common_Hook_01_desc",
+          "SourceString": null,
+          "LocalizedString": ""
+        },
+        "ModuleType": "EVehicleModuleType::EVMT_VehicleHook",
+        "bWasDefault": false,
+        "CurrencyID": "Fons",
+        "ModulePrice": 17500,
+        "ModifyCostId": "Fons",
+        "ModifyPrice": 1900,
+        "BasePropsScore": [],
+        "UnLockNormalIcon": {
+          "AssetPathName": "/Game/UI/UI/Vehicle/icon/YH_UI_car_icon_guagou.YH_UI_car_icon_guagou",
+          "SubPathString": ""
+        },
+        "UnLockSelectedIcon": {
+          "AssetPathName": "/Game/UI/UI/Vehicle/icon/YH_UI_car_icon_guagou.YH_UI_car_icon_guagou",
+          "SubPathString": ""
+        },
+        "CityShopExtensionData": null,
+        "FeatureActiveData": null,
+        "JumpToUISourceId": "None",
+        "RegionShowType": "ETitleDisplayRegion::All",
+        "IsLockHide": false,
+        "ExtraModuleIds": []
+      },
       "V027_Engine_01": {
         "ModuleID": "V027_Engine_01",
         "VehicleID": "Vehicle027",
@@ -84430,6 +84494,73 @@
         "VehicleID": "Vehicle027",
         "ModuleName": {
           "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "V018_Engine_003_name",
+          "SourceString": null,
+          "LocalizedString": ""
+        },
+        "ModuleProps": {
+          "MaxRPM": 7800,
+          "IdleRPM": 800,
+          "MaxTorque": 680,
+          "TopSpeed": 172.0,
+          "MobileTopSpeedInKmH": 174.0,
+          "RPM_TorqueCurve": {
+            "EditorCurveData": {
+              "Keys": [],
+              "DefaultValue": 3.4028235E+38,
+              "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+              "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "ExternalCurve": null
+          }
+        },
+        "ModuleProperties": {
+          "ModuleType": "EVehicleModuleType::EVMT_Engine",
+          "Priority": 0,
+          "PropertyList": []
+        },
+        "Description": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "V018_Engine_003_desc",
+          "SourceString": null,
+          "LocalizedString": ""
+        },
+        "ModuleType": "EVehicleModuleType::EVMT_Engine",
+        "bWasDefault": false,
+        "CurrencyID": "Fons",
+        "ModulePrice": 139500,
+        "ModifyCostId": "Fons",
+        "ModifyPrice": 1900,
+        "BasePropsScore": [
+          {
+            "Key": "EVehicleModuleScoreType::UI_TopSpeed",
+            "Value": 172.0
+          },
+          {
+            "Key": "EVehicleModuleScoreType::UI_SpeedUp",
+            "Value": 7.0
+          }
+        ],
+        "UnLockNormalIcon": {
+          "AssetPathName": "/Game/UI/UI/Vehicle/icon/YH_UI_CarComponent_yinqing.YH_UI_CarComponent_yinqing",
+          "SubPathString": ""
+        },
+        "UnLockSelectedIcon": {
+          "AssetPathName": "/Game/UI/UI/Vehicle/icon/YH_UI_CarComponent_yinqing.YH_UI_CarComponent_yinqing",
+          "SubPathString": ""
+        },
+        "CityShopExtensionData": null,
+        "FeatureActiveData": null,
+        "JumpToUISourceId": "None",
+        "RegionShowType": "ETitleDisplayRegion::All",
+        "IsLockHide": false,
+        "ExtraModuleIds": []
+      },
+      "V027_Engine_03": {
+        "ModuleID": "V027_Engine_03",
+        "VehicleID": "Vehicle027",
+        "ModuleName": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
           "Key": "V017_Engine_002_name",
           "SourceString": null,
           "LocalizedString": ""
@@ -84464,7 +84595,7 @@
         "ModuleType": "EVehicleModuleType::EVMT_Engine",
         "bWasDefault": false,
         "CurrencyID": "Fons",
-        "ModulePrice": 139500,
+        "ModulePrice": 425000,
         "ModifyCostId": "Fons",
         "ModifyPrice": 1900,
         "BasePropsScore": [
@@ -85166,7 +85297,7 @@
         "BasePropsScore": [
           {
             "Key": "EVehicleModuleScoreType::UI_TopSpeed",
-            "Value": 80.0
+            "Value": 115.0
           },
           {
             "Key": "EVehicleModuleScoreType::UI_SpeedUp",
@@ -85304,6 +85435,193 @@
             }
           ]
         },
+        "JumpToUISourceId": "None",
+        "RegionShowType": "ETitleDisplayRegion::All",
+        "IsLockHide": false,
+        "ExtraModuleIds": []
+      },
+      "V059_Engine_01": {
+        "ModuleID": "V059_Engine_01",
+        "VehicleID": "Vehicle059",
+        "ModuleName": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "Vehicle_Default_Original",
+          "SourceString": null,
+          "LocalizedString": ""
+        },
+        "ModuleProps": {
+          "MaxRPM": 7500,
+          "IdleRPM": 800,
+          "MaxTorque": 280,
+          "TopSpeed": 45.0,
+          "MobileTopSpeedInKmH": 45.0,
+          "RPM_TorqueCurve": {
+            "EditorCurveData": {
+              "Keys": [
+                {
+                  "InterpMode": "RCIM_Cubic",
+                  "TangentMode": "RCTM_User",
+                  "TangentWeightMode": "RCTWM_WeightedNone",
+                  "Time": 1000.0,
+                  "Value": 150.0,
+                  "ArriveTangent": 0.09563,
+                  "ArriveTangentWeight": 0.0,
+                  "LeaveTangent": 0.09563,
+                  "LeaveTangentWeight": 0.0
+                },
+                {
+                  "InterpMode": "RCIM_Cubic",
+                  "TangentMode": "RCTM_Auto",
+                  "TangentWeightMode": "RCTWM_WeightedNone",
+                  "Time": 1487.0443,
+                  "Value": 195.3933,
+                  "ArriveTangent": 0.096483,
+                  "ArriveTangentWeight": 0.0,
+                  "LeaveTangent": 0.096483,
+                  "LeaveTangentWeight": 0.0
+                },
+                {
+                  "InterpMode": "RCIM_Cubic",
+                  "TangentMode": "RCTM_User",
+                  "TangentWeightMode": "RCTWM_WeightedNone",
+                  "Time": 1945.8657,
+                  "Value": 241.25964,
+                  "ArriveTangent": 0.112924,
+                  "ArriveTangentWeight": 0.0,
+                  "LeaveTangent": 0.112924,
+                  "LeaveTangentWeight": 0.0
+                },
+                {
+                  "InterpMode": "RCIM_Cubic",
+                  "TangentMode": "RCTM_Auto",
+                  "TangentWeightMode": "RCTWM_WeightedNone",
+                  "Time": 2777.8845,
+                  "Value": 321.95984,
+                  "ArriveTangent": 0.072079,
+                  "ArriveTangentWeight": 0.0,
+                  "LeaveTangent": 0.072079,
+                  "LeaveTangentWeight": 0.0
+                },
+                {
+                  "InterpMode": "RCIM_Cubic",
+                  "TangentMode": "RCTM_Auto",
+                  "TangentWeightMode": "RCTWM_WeightedNone",
+                  "Time": 3260.2766,
+                  "Value": 336.00165,
+                  "ArriveTangent": -0.009802,
+                  "ArriveTangentWeight": 0.0,
+                  "LeaveTangent": -0.009802,
+                  "LeaveTangentWeight": 0.0
+                },
+                {
+                  "InterpMode": "RCIM_Cubic",
+                  "TangentMode": "RCTM_Auto",
+                  "TangentWeightMode": "RCTWM_WeightedNone",
+                  "Time": 4295.971,
+                  "Value": 307.0802,
+                  "ArriveTangent": -0.052463,
+                  "ArriveTangentWeight": 0.0,
+                  "LeaveTangent": -0.052463,
+                  "LeaveTangentWeight": 0.0
+                },
+                {
+                  "InterpMode": "RCIM_Cubic",
+                  "TangentMode": "RCTM_Auto",
+                  "TangentWeightMode": "RCTWM_WeightedNone",
+                  "Time": 4792.1714,
+                  "Value": 255.63385,
+                  "ArriveTangent": -0.185427,
+                  "ArriveTangentWeight": 0.337726,
+                  "LeaveTangent": -0.185427,
+                  "LeaveTangentWeight": 0.337726
+                },
+                {
+                  "InterpMode": "RCIM_Cubic",
+                  "TangentMode": "RCTM_User",
+                  "TangentWeightMode": "RCTWM_WeightedNone",
+                  "Time": 5006.344,
+                  "Value": 175.3582,
+                  "ArriveTangent": -0.710636,
+                  "ArriveTangentWeight": 0.0,
+                  "LeaveTangent": -0.710636,
+                  "LeaveTangentWeight": 0.0
+                },
+                {
+                  "InterpMode": "RCIM_Linear",
+                  "TangentMode": "RCTM_Auto",
+                  "TangentWeightMode": "RCTWM_WeightedNone",
+                  "Time": 5481.5,
+                  "Value": 0.0,
+                  "ArriveTangent": 0.0,
+                  "ArriveTangentWeight": 0.0,
+                  "LeaveTangent": 0.0,
+                  "LeaveTangentWeight": 0.0
+                }
+              ],
+              "DefaultValue": 3.4028235E+38,
+              "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+              "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+            },
+            "ExternalCurve": null
+          }
+        },
+        "ModuleProperties": {
+          "ModuleType": "EVehicleModuleType::EVMT_Engine",
+          "Priority": 0,
+          "PropertyList": []
+        },
+        "Description": {
+          "TableId": "/Game/Text/ST_VehicleData.ST_VehicleData",
+          "Key": "Vehicle_059_desc",
+          "SourceString": null,
+          "LocalizedString": ""
+        },
+        "ModuleType": "EVehicleModuleType::EVMT_Engine",
+        "bWasDefault": true,
+        "CurrencyID": "Fons",
+        "ModulePrice": 0,
+        "ModifyCostId": "Fons",
+        "ModifyPrice": 1000,
+        "BasePropsScore": [
+          {
+            "Key": "EVehicleModuleScoreType::UI_TopSpeed",
+            "Value": 45.0
+          },
+          {
+            "Key": "EVehicleModuleScoreType::UI_SpeedUp",
+            "Value": 4.0
+          },
+          {
+            "Key": "EVehicleModuleScoreType::UI_ShiftTime",
+            "Value": 5.0
+          },
+          {
+            "Key": "EVehicleModuleScoreType::UI_SuspensionHeight",
+            "Value": 5.0
+          },
+          {
+            "Key": "EVehicleModuleScoreType::UI_SuspensionDamp",
+            "Value": 5.0
+          },
+          {
+            "Key": "EVehicleModuleScoreType::UI_Drift",
+            "Value": 5.0
+          },
+          {
+            "Key": "EVehicleModuleScoreType::UI_Brake",
+            "Value": 5.0
+          }
+        ],
+        "UnLockNormalIcon": {
+          "AssetPathName": "/Game/UI/UI/Vehicle/icon/YH_UI_CarComponent_yinqing.YH_UI_CarComponent_yinqing",
+          "SubPathString": ""
+        },
+        "UnLockSelectedIcon": {
+          "AssetPathName": "/Game/UI/UI/Vehicle/icon/YH_UI_CarComponent_yinqing.YH_UI_CarComponent_yinqing",
+          "SubPathString": ""
+        },
+        "CityShopExtensionData": null,
+        "FeatureActiveData": null,
         "JumpToUISourceId": "None",
         "RegionShowType": "ETitleDisplayRegion::All",
         "IsLockHide": false,
