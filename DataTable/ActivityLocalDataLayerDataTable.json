@@ -1384,6 +1384,50 @@
           "ActivityType": "BalatroLike",
           "bNeedOpen": false
         }
+      },
+      "Vision_FadedGallery_01": {
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/WorldDataLayer/UnloadDataLayer/WorldAnomaly/FadedGallery/W_Unload_WorldAnomaly_FadedGallery.W_Unload_WorldAnomaly_FadedGallery",
+            "SubPathString": ""
+          }
+        ],
+        "AutoActive": false,
+        "OnlyInHybridMode": true,
+        "AreaIds": [
+          "012"
+        ],
+        "bOnlyLoadNotActive": false,
+        "ActiveCondition": {
+          "VisionID": "Vision_FadedGallery",
+          "bNeedComplete": false
+        },
+        "UnLoadCondition": {
+          "VisionID": "Vision_FadedGallery",
+          "bNeedComplete": true
+        }
+      },
+      "Vision_ChasingDeer": {
+        "DataLayerAssets": [
+          {
+            "AssetPathName": "/Game/Maps/Map_bigworld/DataLayer/WorldDataLayer/UnloadDataLayer/W_Unload_WorldAnomaly_ChasingDeer.W_Unload_WorldAnomaly_ChasingDeer",
+            "SubPathString": ""
+          }
+        ],
+        "AutoActive": false,
+        "OnlyInHybridMode": true,
+        "AreaIds": [
+          "006"
+        ],
+        "bOnlyLoadNotActive": false,
+        "ActiveCondition": {
+          "VisionID": "Vision_ChasingDeer",
+          "bNeedComplete": false
+        },
+        "UnLoadCondition": {
+          "VisionID": "Vision_ChasingDeer",
+          "bNeedComplete": true
+        }
       }
     }
   }
