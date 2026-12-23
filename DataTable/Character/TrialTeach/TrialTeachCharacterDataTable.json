@@ -21090,7 +21090,37 @@
                     }
                   ]
                 },
-                null
+                {
+                  "SourceAbilities": [],
+                  "IndependentShowUI": false,
+                  "SlotContent": {
+                    "Title": {
+                      "TableId": "/Game/Text/ST_CharacterTeachGuide.ST_CharacterTeachGuide",
+                      "Key": "Trial_Exe_5_2",
+                      "SourceString": "普攻命中敌人并导出1个「数字残像」",
+                      "LocalizedString": "普攻命中敌人并导出1个「数字残像」"
+                    },
+                    "SlotClass": {
+                      "AssetPathName": "",
+                      "SubPathString": ""
+                    }
+                  },
+                  "StageFinishWaitTime": 0.0,
+                  "TeachApplyEffects": [
+                    {
+                      "GuideID": "Teach_Exe_5_2",
+                      "ApplyTargetType": "ETeachApplyTargetType::Player",
+                      "ApplyOperation": "ETeachApplyOperation::Add",
+                      "ApplyTime": 1,
+                      "ApplyTime_GEClass": "None",
+                      "ApplyNetPolicy": "ETeachApplyNetPolicy::Client",
+                      "ConditionClass": {
+                        "AssetPathName": "",
+                        "SubPathString": ""
+                      }
+                    }
+                  ]
+                }
               ],
               "IndependentShowUI": true,
               "SlotContent": {
@@ -21904,6 +21934,18 @@
                       "ApplyTargetType": "ETeachApplyTargetType::Player",
                       "ApplyOperation": "ETeachApplyOperation::Add",
                       "ApplyTime": 1,
+                      "ApplyTime_GEClass": "None",
+                      "ApplyNetPolicy": "ETeachApplyNetPolicy::Client",
+                      "ConditionClass": {
+                        "AssetPathName": "",
+                        "SubPathString": ""
+                      }
+                    },
+                    {
+                      "GuideID": "Teach_Nitsa_5_3",
+                      "ApplyTargetType": "ETeachApplyTargetType::Player",
+                      "ApplyOperation": "ETeachApplyOperation::Add",
+                      "ApplyTime": 2,
                       "ApplyTime_GEClass": "None",
                       "ApplyNetPolicy": "ETeachApplyNetPolicy::Client",
                       "ConditionClass": {
